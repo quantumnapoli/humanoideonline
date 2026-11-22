@@ -218,6 +218,14 @@ html.ferma .c-onda, html.ferma .iscr-simbolo { animation-play-state: paused !imp
 .passo h3 { font-size: clamp(24px, 2.2vw, 32px); line-height: 1.1; margin-top: auto; padding-top: 24px; }
 .passo p { margin: 0; color: var(--muto-c); font-size: 16.5px; }
 .come-barra { display: none; }
+/* il volto: ultimo pannello del percorso, scuro come una notte */
+.come-volto { position: relative; margin: clamp(20px, 3vw, 36px) 0 0; border-radius: 28px; overflow: hidden; isolation: isolate; aspect-ratio: 1 / 1.05;
+  background: radial-gradient(70% 60% at 45% 40%, #17305a, var(--navy) 70%); box-shadow: 0 40px 80px -40px rgba(11,29,58,.6); }
+.come-volto canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.come-volto figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 26px; color: var(--bianco); font-size: clamp(18px, 1.6vw, 22px); font-weight: 600; letter-spacing: -.02em; line-height: 1.2;
+  background: linear-gradient(transparent, rgba(6,18,39,.85)); }
+.come-volto figcaption em { font-style: normal; color: var(--oro); }
+.come-volto small { display: block; margin-top: 6px; font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--muto); }
 
 /* scorrimento orizzontale: lo attiva app.js (classe .orizz) solo su schermi ampi con movimento */
 .orizz .come-pin { height: 100vh; height: 100svh; padding: 0; display: flex; flex-direction: column; justify-content: center; }
@@ -227,6 +235,8 @@ html.ferma .c-onda, html.ferma .iscr-simbolo { animation-play-state: paused !imp
 .orizz .come-guida .freccia { color: var(--oro-s); font-size: 22px; }
 .orizz .passi { display: flex; margin: 0; gap: clamp(28px, 3vw, 48px); }
 .orizz .passo { width: min(460px, 36vw); min-height: min(500px, 62vh); flex: none; }
+.orizz .come-volto { width: min(560px, 44vw); aspect-ratio: auto; margin: 0; flex: none; align-self: stretch; }
+.orizz .passi { perspective: 1400px; }
 .orizz .come-barra { display: block; position: absolute; left: max(var(--gut), calc((100vw - 1240px) / 2)); right: max(var(--gut), calc((100vw - 1240px) / 2)); bottom: clamp(28px, 6vh, 56px); height: 2px; background: var(--linea-c); border-radius: 2px; }
 .orizz .come-barra i { display: block; height: 100%; background: var(--navy); transform-origin: 0 50%; transform: scaleX(0); border-radius: 2px; }
 

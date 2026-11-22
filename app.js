@@ -435,17 +435,20 @@
       scrollTrigger: { trigger: come, pin: '.come-pin', start: 'top top', end: function () { return '+=' + distanza(); },
         scrub: 1, invalidateOnRefresh: true, anticipatePin: 1,
         onUpdate: function (s) { gsap.set('#come-barra', { scaleX: s.progress }); } } });
-    $$('.passo', come).forEach(function (p) {
-      gsap.from(p, { y: 80, rotate: 4, opacity: .2, ease: 'none',
-        scrollTrigger: { containerAnimation: oriz, trigger: p, start: 'left 95%', end: 'left 55%', scrub: true } });
+    // le schede arrivano in 3D: ruotate sul bordo, lontane, e si raddrizzano davanti a chi legge
+    $$('.passo, .come-volto', come).forEach(function (p) {
+      gsap.fromTo(p, { rotateY: -48, z: -260, x: 90, opacity: .15, transformPerspective: 1300, transformOrigin: '0% 50%' },
+        { rotateY: 0, z: 0, x: 0, opacity: 1, ease: 'none',
+          scrollTrigger: { containerAnimation: oriz, trigger: p, start: 'left 100%', end: p.classList.contains('passo') ? 'left 50%' : 'right 100%', scrub: true } });
+      if (!p.classList.contains('passo')) return;
       disegnaIcona(p, { containerAnimation: oriz, trigger: p, start: 'left 80%' });
     });
     return function () { come.classList.remove('orizz'); gsap.set(comePista, { clearProps: 'transform' }); };
   });
   mm.add('(max-width: 980px)', function () {
-    $$('.passo', come).forEach(function (p) {
-      gsap.from(p, { y: 50, opacity: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: p, start: 'top 88%', once: true } });
-      disegnaIcona(p, { trigger: p, start: 'top 80%' });
+    $$('.passo, .come-volto', come).forEach(function (p) {
+      gsap.from(p, { y: 60, rotateX: 28, opacity: 0, transformPerspective: 1000, transformOrigin: '50% 100%', duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: p, start: 'top 90%', once: true } });
+      if (p.classList.contains('passo')) disegnaIcona(p, { trigger: p, start: 'top 80%' });
     });
   });
   function disegnaIcona(p, st) {

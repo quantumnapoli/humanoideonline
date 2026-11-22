@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="apple-icon.png">
 <link rel="preload" href="fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="rivista-copertina.webp" as="image" fetchpriority="high">
-<link rel="stylesheet" href="stile.css?v=2711d9189b">
+<link rel="stylesheet" href="stile.css?v=b3c35902be">
 <style>
   /* caricamento: deve comparire prima del foglio di stile */
   .carica { display: none; }
@@ -288,6 +288,11 @@
                <span lang="en">The journal is multilingual, with automatic AI translation on the Speaqi platform. The original remains available and prevails in case of discrepancies.</span></p>
           </li>
         </ol>
+        <figure class="come-volto" data-volto-box>
+          <canvas data-volto data-scala="0.31" data-centro="0.45" aria-hidden="true"></canvas>
+          <figcaption><span lang="it">Umano e umanoide, <em>nello stesso volto.</em></span><span lang="en">Human and humanoid, <em>in one face.</em></span>
+            <small><span lang="it">Ti segue con lo sguardo</span><span lang="en">Its eyes follow you</span></small></figcaption>
+        </figure>
       </div>
       <div class="come-barra" aria-hidden="true"><i id="come-barra"></i></div>
     </div>
@@ -533,6 +538,8 @@
 <script src="vendor/gsap.min.js?v=fa1aeabcea" defer></script>
 <script src="vendor/ScrollTrigger.min.js?v=ecd3242f5d" defer></script>
 <script src="vendor/lenis.min.js?v=33626d7a69" defer></script>
-<script src="app.js?v=9c6cedf100" defer></script>
+<script src="vendor/motion.min.js?v=9bc4a783c2" defer></script>
+<script src="app.js?v=715ff9dca5" defer></script>
+<script src="volto.js?v=a27bb5610d" defer></script>
 </body>
 </html>
