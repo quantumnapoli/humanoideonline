@@ -1,0 +1,9 @@
+# Humanoide — la rivista di AssoUmanoidi
+# Tutto il sito pubblico può essere letto e indicizzato.
+# L'area /digest è in prova e riservata: risponde con noindex ed è volutamente
+# NON bloccata qui, perché un crawler deve poter leggere il noindex.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://humanoideonline.com/sitemap.xml
