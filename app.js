@@ -209,69 +209,128 @@
     somm.addEventListener('pointerleave', function () { vis = false; ant.classList.remove('vis'); });
   }
 
-  /* ---------------------------------------------------------------- rete di punti nell'hero */
+  /* ---------------------------------------------------------------- scheletro umanoide nell'hero
+     Una figura umanoide fatta di giunti e segmenti (cinematica diretta): respira, oscilla le braccia,
+     gira la testa verso il cursore, e una scansione luminosa la attraversa dall'alto in basso. */
   var tela = $('#rete');
   if (tela && tela.getContext) {
-    var cx = tela.getContext('2d'), W = 0, H = 0, nodi = [], dpr = Math.min(2, window.devicePixelRatio || 1);
-    var punt = { x: -999, y: -999 }, visibile = true, ultimo = 0;
-    var hero = tela.parentElement;
+    var cx = tela.getContext('2d'), W = 0, H = 0, dpr = Math.min(2, window.devicePixelRatio || 1);
+    var punt = { x: 0, y: 0, ok: false }, visibile = true, ultimo = 0, hero = tela.parentElement;
+    var piccolo = false, polvere = [];
     var misura = function () {
       var r = hero.getBoundingClientRect();
-      W = r.width; H = r.height;
+      W = r.width; H = r.height; piccolo = W < 820;
       tela.width = W * dpr; tela.height = H * dpr;
       cx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      var n = Math.max(30, Math.min(80, Math.round(W * H / (fine ? 16000 : 8500))));
-      nodi = [];
-      for (var i = 0; i < n; i++) nodi.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3, r: Math.random() * 1.4 + .7 });
+      polvere = [];
+      for (var i = 0; i < (piccolo ? 18 : 36); i++) polvere.push({ x: Math.random(), y: Math.random(), v: .00006 + Math.random() * .00012, r: Math.random() * 1.2 + .4 });
     };
-    var disegna = function (muovi) {
+    var ORO = '212,168,67', BIA = '246,244,238';
+    var rot = function (len, a) { return [Math.sin(a) * len, Math.cos(a) * len]; };
+    var disegna = function (t) {
+      var k = t / 1000;
       cx.clearRect(0, 0, W, H);
-      var D = 150, D2 = D * D;
-      for (var i = 0; i < nodi.length; i++) {
-        var a = nodi[i];
-        if (muovi) {
-          a.x += a.vx; a.y += a.vy;
-          if (a.x < 0 || a.x > W) a.vx *= -1;
-          if (a.y < 0 || a.y > H) a.vy *= -1;
-          var dx = punt.x - a.x, dy = punt.y - a.y, d2 = dx * dx + dy * dy;
-          if (d2 < 24000 && d2 > 1) { a.x += dx * 0.005; a.y += dy * 0.005; }
+      var U = H * (piccolo ? .6 : .70), ox = W * (piccolo ? .5 : .535), oy = H * (piccolo ? .2 : .1);
+      var respiro = Math.sin(k * 1.3) * .0035, osc = Math.sin(k * .8);
+      var P = function (x, y) { return [ox + x * U, oy + y * U]; };
+      // giunti (coordinate normalizzate: 0 = cima della testa, 1 = piedi)
+      var spL = [-.105, .185 + respiro], spR = [.105, .185 + respiro];
+      var braccio = function (sp, lato, fase) {
+        var a1 = lato * (.11 + .05 * Math.sin(k * .8 + fase)), a2 = lato * (.03) + .14 * Math.sin(k * .8 + fase - .7);
+        var g1 = rot(.15, a1), el = [sp[0] + g1[0], sp[1] + g1[1]];
+        var g2 = rot(.14, a1 + a2 * .6), ma = [el[0] + g2[0], el[1] + g2[1]];
+        return [el, ma];
+      };
+      var gamba = function (an, lato, fase) {
+        var a1 = lato * .025 + .05 * Math.sin(k * .8 + fase), g1 = rot(.215, a1), gi = [an[0] + g1[0], an[1] + g1[1]];
+        var g2 = rot(.225, a1 - .02 * Math.sin(k * .8 + fase)), pi = [gi[0] + g2[0], gi[1] + g2[1]];
+        return [gi, pi];
+      };
+      var brL = braccio(spL, -1, 0), brR = braccio(spR, 1, Math.PI);
+      var anL = [-.06, .50], anR = [.06, .50];
+      var gaL = gamba(anL, -1, Math.PI), gaR = gamba(anR, 1, 0);
+      // la testa segue il cursore (o, senza mouse, un lieve andirivieni)
+      var dx = punt.ok ? Math.max(-1, Math.min(1, (punt.x - (ox)) / (W * .5))) : Math.sin(k * .5) * .6;
+      var dy = punt.ok ? Math.max(-1, Math.min(1, (punt.y - (oy + .07 * U)) / (H * .5))) : 0;
+      var testa = [dx * .012, .075 + dy * .004 + respiro], coll = [dx * .004, .142 + respiro];
+      var torace = [0, .27 + respiro], bacino = [0, .5];
+      var nodi = [
+        ['neck', coll], ['spL', spL], ['spR', spR], ['elL', brL[0]], ['elR', brR[0]], ['haL', brL[1]], ['haR', brR[1]],
+        ['chest', torace], ['pel', bacino], ['hiL', anL], ['hiR', anR], ['knL', gaL[0]], ['knR', gaR[0]], ['ftL', gaL[1]], ['ftR', gaR[1]]
+      ];
+      var scan = ((k * .18) % 1.5) - .25;   // altezza (0-1) della scansione
+      var luce = function (y) { var d = y - scan; return Math.exp(-d * d / .006); };
+      var linea = function (p, q, spess) {
+        var A = P(p[0], p[1]), B = P(q[0], q[1]), my = (p[1] + q[1]) / 2;
+        var al = .26 + .7 * luce(my);
+        cx.strokeStyle = 'rgba(' + (luce(my) > .35 ? BIA : ORO) + ',' + al.toFixed(3) + ')';
+        cx.lineWidth = spess || 1.2; cx.beginPath(); cx.moveTo(A[0], A[1]); cx.lineTo(B[0], B[1]); cx.stroke();
+      };
+      // busto: un poligono tenue tra spalle e bacino
+      var s1 = P(spL[0], spL[1]), s2 = P(spR[0], spR[1]), p2 = P(.075, .5), p1 = P(-.075, .5);
+      var g = cx.createLinearGradient(0, s1[1], 0, p1[1]); g.addColorStop(0, 'rgba(' + ORO + ',.10)'); g.addColorStop(1, 'rgba(' + ORO + ',0)');
+      cx.fillStyle = g; cx.beginPath(); cx.moveTo(s1[0], s1[1]); cx.lineTo(s2[0], s2[1]); cx.lineTo(p2[0], p2[1]); cx.lineTo(p1[0], p1[1]); cx.closePath(); cx.fill();
+      // scheletro
+      linea(coll, torace, 1.6); linea(torace, bacino, 1.6); linea(spL, spR, 1.4);
+      linea(spL, coll); linea(spR, coll);
+      linea(spL, brL[0]); linea(brL[0], brL[1]); linea(spR, brR[0]); linea(brR[0], brR[1]);
+      linea(anL, anR, 1.4); linea(anL, gaL[0]); linea(gaL[0], gaL[1]); linea(anR, gaR[0]); linea(gaR[0], gaR[1]);
+      linea(spL, anL, .7); linea(spR, anR, .7); linea(spL, anR, .5); linea(spR, anL, .5);   // traliccio del busto
+      // piedi
+      [[gaL[1], -1], [gaR[1], 1]].forEach(function (f) { var q = [f[0][0] + f[1] * .045, f[0][1] + .012]; linea(f[0], q, 1.4); });
+      // testa: cerchio, visiera e occhi che seguono lo sguardo
+      var T = P(testa[0], testa[1]), rT = .052 * U;
+      var lt = luce(testa[1]);
+      cx.strokeStyle = 'rgba(' + (lt > .35 ? BIA : ORO) + ',' + (.5 + .5 * lt).toFixed(3) + ')'; cx.lineWidth = 1.5;
+      cx.beginPath(); cx.arc(T[0], T[1], rT, 0, 6.2832); cx.stroke();
+      cx.beginPath(); cx.arc(T[0], T[1], rT * 1.35, -2.4, -.7); cx.strokeStyle = 'rgba(' + ORO + ',.25)'; cx.lineWidth = 1; cx.stroke();
+      cx.fillStyle = 'rgba(' + ORO + ',.14)'; cx.beginPath(); cx.roundRect ? cx.roundRect(T[0] - rT * .7 + dx * 3, T[1] - rT * .28, rT * 1.4, rT * .56, rT * .28) : cx.rect(T[0] - rT * .7, T[1] - rT * .28, rT * 1.4, rT * .56); cx.fill();
+      cx.fillStyle = 'rgba(' + BIA + ',.95)';
+      [-1, 1].forEach(function (l) { cx.beginPath(); cx.arc(T[0] + l * rT * .3 + dx * rT * .22, T[1] + dy * rT * .12, Math.max(1.6, rT * .075), 0, 6.2832); cx.fill(); });
+      linea(testa, coll, 1.2);
+      // giunti: anello + punto, con una piccola etichetta tecnica sui principali
+      var ang = { elL: 'ELBOW_L', knL: 'KNEE_L', spL: 'SHOULDER_L' };
+      cx.font = '10px ui-monospace, SFMono-Regular, Menlo, monospace'; cx.textBaseline = 'middle';
+      nodi.forEach(function (n, i) {
+        var q = P(n[1][0], n[1][1]), l = luce(n[1][1]);
+        cx.strokeStyle = 'rgba(' + ORO + ',' + (.55 + .4 * l).toFixed(3) + ')'; cx.lineWidth = 1.2;
+        cx.beginPath(); cx.arc(q[0], q[1], 5 + 2 * l, 0, 6.2832); cx.stroke();
+        cx.fillStyle = 'rgba(' + (l > .35 ? BIA : ORO) + ',.95)'; cx.beginPath(); cx.arc(q[0], q[1], 2, 0, 6.2832); cx.fill();
+        if (!piccolo && ang[n[0]]) {
+          var lato = n[1][0] < 0 ? -1 : 1, deg = (Math.sin(k * .8 + i) * 24 + 40).toFixed(1);
+          cx.fillStyle = 'rgba(' + ORO + ',' + (.45 + .5 * l).toFixed(3) + ')';
+          cx.textAlign = lato < 0 ? 'right' : 'left';
+          cx.fillText(ang[n[0]] + ' ' + deg + '°', q[0] + lato * 14, q[1]);
         }
-        for (var j = i + 1; j < nodi.length; j++) {
-          var b = nodi[j], ex = a.x - b.x, ey = a.y - b.y, e2 = ex * ex + ey * ey;
-          if (e2 < D2) { cx.strokeStyle = 'rgba(212,168,67,' + (0.15 * (1 - e2 / D2)).toFixed(3) + ')'; cx.lineWidth = 1; cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(b.x, b.y); cx.stroke(); }
-        }
-        var px = punt.x - a.x, py = punt.y - a.y, p2 = px * px + py * py;
-        if (p2 < 28000) { cx.strokeStyle = 'rgba(246,244,238,' + (0.3 * (1 - p2 / 28000)).toFixed(3) + ')'; cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(punt.x, punt.y); cx.stroke(); }
-        cx.fillStyle = 'rgba(212,168,67,.75)'; cx.beginPath(); cx.arc(a.x, a.y, a.r, 0, 6.2832); cx.fill();
+      });
+      // linea di scansione
+      var sy = oy + scan * U;
+      if (scan > -.05 && scan < 1.05) {
+        var gs = cx.createLinearGradient(ox - .3 * U, 0, ox + .3 * U, 0);
+        gs.addColorStop(0, 'rgba(' + BIA + ',0)'); gs.addColorStop(.5, 'rgba(' + BIA + ',.55)'); gs.addColorStop(1, 'rgba(' + BIA + ',0)');
+        cx.fillStyle = gs; cx.fillRect(ox - .3 * U, sy - .5, .6 * U, 1);
       }
+      // pulviscolo di dati che sale
+      polvere.forEach(function (d) {
+        d.y -= d.v * 16; if (d.y < -.02) { d.y = 1.02; d.x = Math.random(); }
+        cx.fillStyle = 'rgba(' + ORO + ',.35)'; cx.beginPath(); cx.arc(d.x * W, d.y * H, d.r, 0, 6.2832); cx.fill();
+      });
     };
-    // senza mouse un punto luminoso gira da solo nella scena; un tocco lo sposta per qualche secondo
-    var tocco = 0;
     var giro = function (t) {
       requestAnimationFrame(giro);
       if (!visibile || document.hidden || root.classList.contains('ferma') || t - ultimo < 30) return;
-      ultimo = t;
-      if (!fine && t - tocco > 2500) {
-        var k = t / 1000;
-        punt.x = W * (.5 + .36 * Math.sin(k * .45)); punt.y = H * (.42 + .3 * Math.sin(k * .7 + 1.3));
-      }
-      disegna(true);
+      ultimo = t; disegna(t);
     };
-    if (!fine) {
-      var aTocco = function (e) { var q = e.touches ? e.touches[0] : e, r = hero.getBoundingClientRect(); punt.x = q.clientX - r.left; punt.y = q.clientY - r.top; tocco = performance.now(); };
-      hero.addEventListener('touchstart', aTocco, { passive: true });
-      hero.addEventListener('touchmove', aTocco, { passive: true });
-    }
     misura();
-    if (reduce) { disegna(false); }
+    if (reduce) { disegna(1400); }
     else {
-      hero.addEventListener('pointermove', function (e) { var r = hero.getBoundingClientRect(); punt.x = e.clientX - r.left; punt.y = e.clientY - r.top; });
-      hero.addEventListener('pointerleave', function () { punt.x = punt.y = -999; });
+      hero.addEventListener('pointermove', function (e) { var r = hero.getBoundingClientRect(); punt.x = e.clientX - r.left; punt.y = e.clientY - r.top; punt.ok = true; });
+      hero.addEventListener('pointerleave', function () { punt.ok = false; });
       if ('IntersectionObserver' in window) new IntersectionObserver(function (v) { visibile = v[0].isIntersecting; }).observe(hero);
       requestAnimationFrame(giro);
     }
     var tmr;
-    window.addEventListener('resize', function () { clearTimeout(tmr); tmr = setTimeout(function () { misura(); if (reduce) disegna(false); }, 200); });
+    window.addEventListener('resize', function () { clearTimeout(tmr); tmr = setTimeout(function () { misura(); if (reduce) disegna(1400); }, 200); });
   }
 
   /* =======================================================================
