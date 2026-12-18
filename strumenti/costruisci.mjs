@@ -42,6 +42,7 @@ const citta = [
   ['budapest', 'Budapest', 'Budapest', 19.04, 47.5],
   ['tbilisi', 'Tbilisi', 'Tbilisi', 44.79, 41.72],
   ['ankara', 'Ankara', 'Ankara', 32.86, 39.93],
+  ['lubiana', 'Lubiana', 'Ljubljana', 14.51, 46.06],
   // Dhaka è oltre il bordo della carta: sta sul margine destro, con la freccia, nella direzione giusta (a sud-est)
   ['dhaka', 'Dhaka →', 'Dhaka →', 90.41, 23.81, [968, 520]],
 ].map(([id, it, en, lon, lat, fisso]) => { const [x, y] = fisso ?? proj([lon, lat]); return { id, it, en, x: +x.toFixed(1), y: +y.toFixed(1) }; });
