@@ -425,3 +425,11 @@ footer .logo img { width: 150px; }
   .testa, .btn, .voce::before, .v-tit, .ruoli li::after, .membro { transition: none; }
   .anteprima { display: none !important; }
 }
+
+/* Pagine editoriali (codice etico, peer review, termini, norme, privacy) */
+.pag-hero h1.lungo { font-size: clamp(40px, 7vw, 96px); line-height: 1; letter-spacing: -.045em; }
+.pag-corpo .blocco ol, .pag-corpo .blocco ul { margin: 0 0 22px; padding-left: 1.4em; color: var(--muto-c); font-size: 17.5px; }
+.pag-corpo .blocco li { margin: 0 0 10px; }
+.pag-corpo .blocco li strong { color: var(--navy); }
+.pag-corpo .blocco a, .pag-corpo dd a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.pag-corpo .blocco { overflow-wrap: break-word; }
