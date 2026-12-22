@@ -85,7 +85,7 @@ fs.writeFileSync(new URL('../index.html', qui), tpl.replace('<!--MAPPA-->', svg)
 import { createHash } from 'node:crypto';
 const impronta = (f) => createHash('sha1').update(fs.readFileSync(new URL('../' + f, qui))).digest('hex').slice(0, 10);
 const file = ['stile.css', 'app.js', 'volto.js', 'vendor/motion.min.js', 'vendor/gsap.min.js', 'vendor/ScrollTrigger.min.js', 'vendor/lenis.min.js'];
-for (const pagina of ['../index.html', '../colophon.html']) {
+for (const pagina of ['../index.html', '../colophon.html', '../codice-etico.html', '../peer-review.html', '../termini-autori.html', '../norme.html', '../privacy.html']) {
   let h = fs.readFileSync(new URL(pagina, qui), 'utf8');
   for (const f of file) {
     const esc = f.replace(/[.\/]/g, (c) => '\\' + c);
