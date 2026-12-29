@@ -42,6 +42,31 @@
   status = 200
   force = true
 
+# Podcast Human Daily: stesse regole del Digest (le pagine le genera la stessa app).
+[[redirects]]
+  from = "/podcast"
+  to = "https://web-production-5f011.up.railway.app/podcast"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/podcast/*"
+  to = "https://web-production-5f011.up.railway.app/podcast/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/en/podcast"
+  to = "https://web-production-5f011.up.railway.app/en/podcast"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/en/podcast/*"
+  to = "https://web-production-5f011.up.railway.app/en/podcast/:splat"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "/_next/*"
   to = "https://web-production-5f011.up.railway.app/_next/:splat"
