@@ -2,7 +2,10 @@
 """Aggiorna la pagina /digest con l'ultima puntata di Human Daily.
 
   python3 strumenti/digest.py controlla            # dice se c'è una puntata nuova (exit 0 = sì, 3 = no)
-  python3 strumenti/digest.py pubblica FOTO "alt it" "alt en"   # scarica i testi, converte la foto, scrive digest.html
+  python3 strumenti/digest.py pubblica             # scarica i testi e scrive digest.html
+  python3 strumenti/digest.py rifai                # riscrive solo la pagina (dopo una modifica alla grafica)
+
+La copertina è fissa: digest-foto/copertina.webp. Ogni mattina lo lancia .github/workflows/human-daily.yml.
 
 Fonte: https://human-daily.netlify.app/ (articolo, trascrizione e MP3 in italiano e in inglese).
 Il testo arriva da fuori: si tengono solo testo, titoli e link https, tutto il resto si scarta.
@@ -13,6 +16,8 @@ from html.parser import HTMLParser
 FONTE = "https://human-daily.netlify.app/"
 QUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATI = os.path.join(QUI, "digest-dati", "ultima.json")
+COPERTINA = {"foto": "digest-foto/copertina.webp", "alt_it": "Copertina di Human Daily: Ada e Alan, due teste di robot umanoidi, una con le cuffie",
+             "alt_en": "Human Daily cover: Ada and Alan, two humanoid robot heads, one wearing headphones"}
 MESI = {"it": "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(),
         "en": "January February March April May June July August September October November December".split()}
 
@@ -77,9 +82,9 @@ def attuale():
 
 E_ = html.escape
 T = {"it": {"occh": "Human Daily – il podcast di Humanoide", "ascolta": "Ascolta la puntata", "con": "Con Ada e Alan, voci generate con l’AI", "fonti": "Fonti", "tr": "Trascrizione completa", "scarica": "Scarica l’MP3",
-            "disc": "Podcast, articolo e immagine sono realizzati con l’intelligenza artificiale. L’immagine è un’illustrazione: non ritrae robot o persone reali.", "min": "minuti"},
+            "disc": "Podcast e articolo sono realizzati con l’intelligenza artificiale. I personaggi in copertina sono immaginari.", "min": "minuti"},
      "en": {"occh": "Human Daily – the Humanoide podcast", "ascolta": "Listen to the episode", "con": "With Ada and Alan, AI-generated voices", "fonti": "Sources", "tr": "Full transcript", "scarica": "Download the MP3",
-            "disc": "Podcast, article and image are produced with artificial intelligence. The image is an illustration: it does not show real robots or people.", "min": "minutes"}}
+            "disc": "Podcast and article are produced with artificial intelligence. The cover characters are fictional.", "min": "minutes"}}
 
 
 def blocco(l, d, n):
@@ -91,20 +96,18 @@ def blocco(l, d, n):
     return f'''
   <div lang="{l}">
     <section class="hd-hero">
-      <div class="wrap">
-        <p class="occhiello">{t["occh"]}</p>
-        <h1>{E_(e["titolo"])}</h1>
-        <p class="hd-data"><time datetime="{d["data"]}">{giorno}</time></p>
+      <div class="wrap hd-griglia">
+        <div>
+          <p class="occhiello">{t["occh"]}</p>
+          <h1>{E_(e["titolo"])}</h1>
+          <p class="hd-data"><time datetime="{d["data"]}">{giorno}</time> · {e["durata"]} {t["min"]}</p>
+          <audio controls preload="none" src="{E_(e["audio"])}" aria-label="{t["ascolta"]}: {E_(e["titolo_audio"])}"></audio>
+          <p class="hd-con">{t["con"]}</p>
+        </div>
+        <img class="hd-cop" src="/{d["foto"]}" width="1400" height="1400" alt="{E_(d["alt_"+l])}"{' fetchpriority="high"' if l=="it" else ' loading="lazy"'}>
       </div>
     </section>
     <section class="carta hd-corpo">
-      <div class="wrap">
-        <figure class="hd-foto"><img src="/{d["foto"]}" width="1600" height="900" alt="{E_(d["alt_"+l])}"{' fetchpriority="high"' if l=="it" else ' loading="lazy"'}></figure>
-        <div class="hd-player">
-          <div class="hd-p-testo"><p class="hd-p-et">{t["ascolta"]} · {e["durata"]}</p><p class="hd-p-tit">{E_(e["titolo_audio"])}</p><p class="hd-p-con">{t["con"]}</p></div>
-          <audio controls preload="none" src="{E_(e["audio"])}" aria-label="{E_(e["titolo_audio"])}"></audio>
-        </div>
-      </div>
       <article class="wrap-s hd-art">
         {f'<p class="hd-sommario">{E_(e["sommario"])}</p>' if e["sommario"] else ''}
         {corpo}
@@ -117,15 +120,12 @@ def blocco(l, d, n):
 
 
 CSS = '''
-.hd-hero{padding:calc(var(--testa-h) + clamp(44px,7vw,92px)) 0 clamp(150px,19vw,270px)}
-.hd-hero h1{font-size:clamp(34px,5.4vw,74px);line-height:1.03;letter-spacing:-.045em;margin:22px 0 20px;max-width:17em;text-wrap:balance}
-.hd-data{color:var(--muto);margin:0;font-size:17px}
-.hd-corpo{display:flow-root;overflow:visible;position:relative;padding:0 0 clamp(72px,10vw,128px)}
-.hd-foto{margin:calc(-1*clamp(110px,15vw,210px)) 0 0;border-radius:clamp(14px,2vw,24px);overflow:hidden;background:var(--navy-2);aspect-ratio:16/9}
-.hd-foto img{width:100%;height:100%;object-fit:cover;display:block}
-.hd-player{display:grid;grid-template-columns:1fr minmax(300px,1fr);gap:20px 40px;align-items:center;background:var(--navy);color:var(--bianco);border-radius:clamp(14px,2vw,24px);padding:clamp(22px,3vw,36px);margin-top:18px}
-.hd-player p{margin:0}.hd-p-et{color:var(--oro-l);font-weight:600;font-size:15px}.hd-p-tit{font-size:clamp(18px,1.8vw,22px);font-weight:600;line-height:1.3;letter-spacing:-.015em;margin:8px 0!important}.hd-p-con{color:var(--muto);font-size:15px}
-.hd-player audio{width:100%;color-scheme:dark}
+.hd-hero{padding:calc(var(--testa-h) + clamp(36px,5vw,72px)) 0 clamp(48px,6vw,88px)}
+.hd-griglia{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.hd-hero h1{font-size:clamp(34px,4.3vw,62px);line-height:1.05;letter-spacing:-.042em;margin:20px 0 18px;text-wrap:balance}
+.hd-data{color:var(--muto);margin:0 0 26px;font-size:17px}.hd-hero audio{display:block;width:100%;color-scheme:dark}.hd-con{color:var(--muto);font-size:15px;margin:12px 0 0}
+.hd-cop{width:100%;height:auto;display:block;border-radius:clamp(14px,2vw,24px);box-shadow:0 0 0 1px var(--linea)}
+.hd-corpo{display:flow-root;padding:0 0 clamp(72px,10vw,128px)}
 .hd-art{margin-top:clamp(44px,6vw,80px);max-width:720px}
 .hd-art p{font-size:clamp(17.5px,1.4vw,19px);line-height:1.68;color:#27324e;margin:0 0 1.15em}
 .hd-art .hd-sommario{font-size:clamp(21px,2.1vw,26px);line-height:1.42;letter-spacing:-.015em;color:var(--navy);font-weight:500;margin-bottom:1.4em}
@@ -135,7 +135,7 @@ CSS = '''
 .hd-tr{border-top:1px solid var(--linea-c);border-bottom:1px solid var(--linea-c);margin:36px 0 28px}
 .hd-tr summary{cursor:pointer;padding:20px 0;font-weight:600;font-size:18px;color:var(--navy)}.hd-tr p{font-size:17px}.hd-tr b{color:var(--oro-s);margin-right:.35em}
 .hd-art .hd-disc{font-size:15px;color:var(--muto-c);line-height:1.5}.hd-disc a{color:inherit}
-@media (max-width:760px){.hd-player{grid-template-columns:1fr}.hd-foto{aspect-ratio:4/3}}
+@media (max-width:860px){.hd-griglia{grid-template-columns:1fr}.hd-cop{order:-1;max-width:440px;margin:0 auto}}
 '''
 
 
@@ -161,11 +161,9 @@ def main():
         d = leggi(); nuova = d["data"] > attuale()
         print(json.dumps({"nuova": nuova, "data": d["data"], "online": attuale(), "titolo": d["it"]["titolo"], "sommario": d["it"]["sommario"]}, ensure_ascii=False, indent=1)); sys.exit(0 if nuova else 3)
     if sys.argv[1:2] == ["rifai"]:
-        d = json.load(open(DATI, encoding="utf-8"))
-    elif sys.argv[1:2] == ["pubblica"] and len(sys.argv) == 5:
-        from PIL import Image, ImageOps
-        d = leggi(); d["foto"] = f"digest-foto/{d['data']}.webp"; d["alt_it"], d["alt_en"] = sys.argv[3:5]
-        ImageOps.fit(Image.open(sys.argv[2]).convert("RGB"), (1600, 900)).save(os.path.join(QUI, d["foto"]), quality=82)
+        d = {**json.load(open(DATI, encoding="utf-8")), **COPERTINA}
+    elif sys.argv[1:2] == ["pubblica"]:
+        d = leggi(); d.update(COPERTINA)
         json.dump(d, open(DATI, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     else: raise SystemExit(__doc__)
     open(os.path.join(QUI, "digest.html"), "w", encoding="utf-8").write(pagina(d)); print("scritto digest.html", d["data"])
