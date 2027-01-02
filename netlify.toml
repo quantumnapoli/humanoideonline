@@ -16,30 +16,48 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
-# Digest di Humanoide: le pagine le genera l'app del Digest (Railway) e Netlify le serve da humanoideonline.com.
-# Proxy (status 200): l'indirizzo resta humanoideonline.com/digest. /_next/* sono i file dell'app (CSS, script, font).
+# /digest è la pagina di Human Daily (digest.html, generata da strumenti/digest.py): in prova, fuori dai motori.
+# L'accesso alla piattaforma non passa più da qui: la redazione usa l'area riservata.
+[[headers]]
+  for = "/digest"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "public, max-age=300, must-revalidate"
+
+[[headers]]
+  for = "/digest.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 [[redirects]]
   from = "/digest"
-  to = "https://web-production-5f011.up.railway.app/digest"
+  to = "/digest.html"
+  status = 200
+  force = true
+
+# File statici dell'app (icone, immagini) usati ancora dalle pagine /podcast.
+[[redirects]]
+  from = "/digest/static/*"
+  to = "https://web-production-5f011.up.railway.app/digest/static/:splat"
   status = 200
   force = true
 
 [[redirects]]
   from = "/digest/*"
-  to = "https://web-production-5f011.up.railway.app/digest/:splat"
-  status = 200
+  to = "/digest"
+  status = 302
   force = true
 
 [[redirects]]
   from = "/en/digest"
-  to = "https://web-production-5f011.up.railway.app/en/digest"
-  status = 200
+  to = "/digest"
+  status = 302
   force = true
 
 [[redirects]]
   from = "/en/digest/*"
-  to = "https://web-production-5f011.up.railway.app/en/digest/:splat"
-  status = 200
+  to = "/digest"
+  status = 302
   force = true
 
 # Podcast Human Daily: stesse regole del Digest (le pagine le genera la stessa app).
