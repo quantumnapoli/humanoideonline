@@ -1,0 +1,384 @@
+{
+ "data": "2026-12-29",
+ "it": {
+  "titolo": "Gli umanoidi escono dal laboratorio: la prova decisiva è tra scale mobili, dogane e negozi",
+  "titolo_audio": "Umanoidi sulle scale mobili, licenze cinesi all'export e un negozio di tè robotico",
+  "sommario": "Un video di EngineAI mostra robot sulle scale mobili, la Cina introduce licenze per esportare alcune categorie di macchine e componenti, UBTECH porta gli umanoidi in un negozio di tè. Tre segnali della stessa transizione: dalla dimostrazione tecnologica alla complessità dell’impiego commerciale.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "Una scala mobile può essere un ostacolo tecnico. Una licenza d’esportazione può diventare un vincolo di fornitura. Un negozio di tè può funzionare da banco di prova per capire quali compiti affidare davvero ai robot. Le tre notizie al centro di Human Daily del 29 dicembre 2026 raccontano una robotica umanoide che cerca spazio fuori dai laboratori, ma deve ancora dimostrare affidabilità, sostenibilità economica e continuità operativa."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per imprenditori e professionisti, il punto non è soltanto ciò che queste macchine riescono a fare davanti a una telecamera. È ciò che possono ripetere in sicurezza, a quali condizioni e con quale supporto umano."
+   },
+   {
+    "tipo": "h",
+    "testo": "EngineAI sulle scale mobili: un passaggio tecnico, non ancora una garanzia commerciale"
+   },
+   {
+    "tipo": "p",
+    "testo": "Salire su un gradino in movimento e scenderne al momento giusto richiede più che mantenere l’equilibrio. Nel video aziendale diffuso il 25 dicembre e raccontato da *The Robotics Media* il 28 dicembre, gli umanoidi di EngineAI affrontano scale mobili in entrambe le direzioni senza assistenza umana visibile."
+   },
+   {
+    "tipo": "p",
+    "testo": "Secondo la descrizione riportata dalla testata, il sistema AWKN combina memoria spaziale e previsione del punto d’appoggio. La prima permette di seguire i gradini anche quando escono dal campo visivo della telecamera; la seconda aiuta a pianificare ingresso e uscita."
+   },
+   {
+    "tipo": "p",
+    "testo": "La capacità è rilevante per ambienti come centri commerciali, aeroporti, ospedali e uffici su più livelli. Poter utilizzare le scale mobili potrebbe ridurre la dipendenza da percorsi alternativi o da integrazioni dedicate con gli ascensori. Non dimostra, però, che questi robot siano già pronti a muoversi tra passeggeri, bagagli e ostacoli imprevedibili."
+   },
+   {
+    "tipo": "p",
+    "testo": "EngineAI non ha reso pubblici, nel materiale riportato, il tasso di successo, il numero di prove, il modello impiegato o il comportamento in presenza di folla. Il video documenta dunque una dimostrazione, non una misura dell’affidabilità commerciale. Per chi valuta applicazioni nel commercio, nell’ospitalità o nella logistica, le verifiche decisive restano la gestione degli errori, l’arresto sicuro e la capacità di ripetere il compito nelle condizioni reali del servizio."
+   },
+   {
+    "tipo": "h",
+    "testo": "Le licenze cinesi portano la filiera al centro delle decisioni"
+   },
+   {
+    "tipo": "p",
+    "testo": "Alla capacità tecnica si affianca un’altra condizione: poter acquistare e ricevere le macchine. Secondo quanto riferisce *Forwarder News*, dal 29 dicembre 2026 l’esportazione dalla Cina di alcune categorie di robot con gambe, piattaforme ibride con ruote e gambe e giunti ad alta coppia richiede una licenza del Ministero del Commercio."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il provvedimento, ricondotto all’Annuncio n. 63 del 30 novembre, introduce controlli per beni a duplice uso: non equivale quindi a un divieto generale di esportazione. Tra i parametri tecnici riportati figurano peso, velocità, autonomia e capacità di superare ostacoli. Le soglie citate comprendono 80 chilogrammi con batteria a pieno carico, 20 chilometri orari, 15 chilometri di autonomia, un salto di 60 centimetri e una salita di 30 centimetri. Non vanno però lette isolatamente come una classificazione sufficiente di ogni prodotto."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il perimetro descritto comprende anche software e dieci aree tecnologiche, fra cui mani destre e controllo multi-robot. Per le aziende europee diventa quindi importante verificare non soltanto il robot finito, ma anche componenti e tecnologie coinvolte nella fornitura. Secondo la ricostruzione della testata, anche i prodotti vicini alle soglie devono dichiarare i propri parametri, con possibili ritardi in dogana."
+   },
+   {
+    "tipo": "p",
+    "testo": "La dimensione industriale rende il tema particolarmente sensibile. *TechNode*, citando l’istituto cinese CCID, riporta una stima superiore al 90% per la quota cinese delle spedizioni mondiali di umanoidi nel 2026, una produzione nazionale attesa oltre le 100.000 unità e più di 400 modelli nel primo semestre. Sono stime attribuite a un istituto cinese, non dati qui verificati indipendentemente."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per chi investe o pianifica installazioni, la conseguenza è concreta: schede tecniche, classificazione dei prodotti, tempi autorizzativi e disponibilità di alternative devono entrare nella valutazione prima dell’ordine."
+   },
+   {
+    "tipo": "h",
+    "testo": "A Shenzhen il negozio robotico resta un lavoro di squadra"
+   },
+   {
+    "tipo": "p",
+    "testo": "Il terzo segnale arriva dal banco del tè. Il 28 dicembre UBTECH e Molly Tea hanno aperto a Shenzhen un flagship presentato dalle aziende come il primo negozio di bevande al tè con intelligenza artificiale incarnata. Il primato resta una dichiarazione aziendale."
+   },
+   {
+    "tipo": "p",
+    "testo": "Secondo *The Robotics Media* e *The Robot Daily*, il progetto distribuisce i compiti tra macchine diverse. Walker C1 accoglie e guida i clienti; U1 Pro, dotato del modello linguistico emotivo Resonance-LM, presenta le bevande e conversa. Cruzr 1S opera all’ingresso, mentre Wukong intrattiene ai tavoli. La preparazione è affidata a tre bracci fissi di Youhai Innovation, con tracciabilità delle bevande."
+   },
+   {
+    "tipo": "p",
+    "testo": "Le persone restano necessarie per rifornimenti, manutenzione ed eccezioni. È proprio questa divisione a rendere interessante l’esperimento: gli umanoidi presidiano l’interazione, mentre i bracci fissi eseguono la produzione ripetitiva."
+   },
+   {
+    "tipo": "p",
+    "testo": "Mancano però i numeri necessari per giudicarne la replicabilità. Non sono stati dichiarati costi di allestimento, bevande prodotte all’ora, disponibilità operativa o piani di espansione. Inoltre, il flagship si trova nell’edificio UBTECH: un contesto da considerare prima di confrontarlo con un normale punto vendita."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il filo comune delle tre notizie è qui. Una capacità spettacolare non coincide ancora con un servizio affidabile, una macchina disponibile a catalogo non è automaticamente semplice da importare e un’apertura dimostrativa non prova la redditività di una catena. La prossima selezione commerciale degli umanoidi passerà dalla qualità delle misure: sicurezza, continuità delle forniture, tempi di servizio e costi reali."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "The Robotics Media — EngineAI e AWKN sulle scale mobili, 28 dicembre 2026, aggiornato il 29 dicembre",
+    "url": "https://theroboticsmedia.com/article/engineai-robots-ride-escalators-autonomously-awkn"
+   },
+   {
+    "testo": "Forwarder News — Licenze cinesi all’esportazione di robot con le gambe, 28 dicembre 2026",
+    "url": "https://www.forwardernews.com/news/2026-12-28-china-robot-export-licences-start"
+   },
+   {
+    "testo": "TechNode — Le stime CCID sulle spedizioni mondiali di umanoidi, 28 dicembre 2026",
+    "url": "https://technode.com/2026/12/28/china-accounts-for-over-90-of-global-humanoid-robot-shipments/"
+   },
+   {
+    "testo": "The Robotics Media — Il flagship UBTECH e Molly Tea a Shenzhen, 28 dicembre 2026",
+    "url": "https://theroboticsmedia.com/article/ubtech-molly-tea-robot-flagship-store-shenzhen"
+   },
+   {
+    "testo": "The Robot Daily — Umanoidi in sala e bracci fissi dietro il banco, 28 dicembre 2026",
+    "url": "https://therobotdaily.com/ubtech-molly-tea-robot-flagship-shenzhen-walker-c1-u1-pro"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Buongiorno da Human Daily. Questa è la puntata di oggi, ventinove dicembre duemilaventisei. Io sono Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E io sono Alan. Tre notizie: un umanoide che sale e scende dalle scale mobili da solo, le licenze cinesi all'esportazione di robot con le gambe che entrano in vigore proprio oggi, e un negozio di tè a Shenzhen dove gli umanoidi accolgono i clienti, ma le bevande le preparano tre bracci fissi."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Partiamo dalla tecnologia. La cinese EngineAI ha mostrato il venticinque dicembre, in un video dell'azienda ripreso ieri dalla stampa di settore, robot umanoidi che salgono e scendono da scale mobili in movimento senza aiuto umano. Il sistema si chiama AWKN, un nome che in inglese richiama il risveglio."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il problema è più difficile di una scala normale, perché gradini e zona di arrivo si muovono continuamente. AWKN combina due capacità. La memoria spaziale segue posizione e velocità dei gradini anche quando una gamba copre la visuale della telecamera. La previsione del punto d'appoggio calcola dove posare il piede all'ingresso e all'uscita, quando i gradini si appiattiscono e bisogna scegliere il momento giusto."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Nel video il robot prova il primo gradino prima di caricarci tutto il peso, poi corregge passo ed equilibrio mentre la superficie si muove. È un segnale importante: centri commerciali, aeroporti, ospedali e uffici su più piani usano scale mobili e ascensori. Un robot che dipende solo da rampe o ascensori resta fuori da gran parte degli edifici, o deve integrarsi con i sistemi dell'edificio."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Ma distinguiamo i fatti dalle promesse. EngineAI non ha pubblicato tasso di successo, numero di prove, modello usato, né comportamento con una scala affollata. Quindi è una tappa tecnica dimostrata dall'azienda, non ancora la prova di un servizio affidabile. Nei prossimi dodici o ventiquattro mesi, chi vende umanoidi per retail, hotel e logistica dovrà mostrare proprio questi numeri: errori, recuperi e sicurezza tra le persone."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Seconda notizia, industriale e geopolitica. Da oggi, ventinove dicembre, esportare dalla Cina alcuni robot con le gambe, robot con ruote e gambe e giunti ad alta coppia richiede una licenza del Ministero del Commercio cinese. La misura, annunciata il trenta novembre, non è un divieto, ma un regime di licenza per beni a duplice uso, civile e militare."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Un robot con le gambe è controllato se supera anche una sola soglia: per esempio ottanta chilogrammi con batteria a pieno carico, venti chilometri orari, quindici chilometri di autonomia, un salto di sessanta centimetri o una salita di trenta centimetri. Sono coperti anche software e tecnologie specializzate, dalle mani destre al controllo di più robot insieme. Gli umanoidi bipedi che non possono essere assemblati in un sistema controllato sono esclusi dal controllo sul prodotto finito, ma software e tecnologie restano un tema delicato."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Il contesto spiega il peso della decisione. Secondo il centro cinese CCID, riportato ieri da TechNode, nel duemilaventisei la Cina rappresenterebbe oltre il novanta per cento delle spedizioni mondiali di umanoidi, con produzione interna attesa sopra centomila unità e più di quattrocento modelli già nel primo semestre. Sono stime di un istituto cinese, da leggere con cautela, ma indicano scala e concentrazione della filiera."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Per imprenditori e investitori europei la lezione è concreta: comprare robot, giunti o software dalla Cina richiederà schede tecniche precise, tempi di licenza e piani alternativi di fornitura. Anche prodotti non controllati ma vicini alle soglie dovranno dichiarare i parametri, con rischio di fermi doganali. Nei prossimi mesi vincerà chi progetta la catena di fornitura prima dell'ordine, non dopo il blocco alla frontiera."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Terza notizia, dal fronte commerciale. Ieri, ventotto dicembre, UBTECH e la catena Molly Tea hanno aperto a Shenzhen quello che le aziende chiamano il primo flagship di bevande al tè con intelligenza artificiale incarnata. Walker C1 accoglie e guida i clienti. U1 Pro, umanoide dall'aspetto realistico con un modello linguistico emotivo, presenta le bevande, conversa durante l'attesa e aiuta al ritiro. Un robot su ruote gestisce l'ingresso e un piccolo umanoide da tavolo intrattiene chi è seduto."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E qui sta la parte più onesta: nessuno degli umanoidi prepara le bevande. Dietro il banco lavorano tre bracci robotici fissi di Youhai Innovation, partner dell'ecosistema UBTECH, con preparazione standardizzata e tracciabilità digitale. Le persone restano per rifornimenti, manutenzione ed eccezioni. Ogni macchina fa il compito che sa già fare meglio: gli umanoidi attraggono, parlano e fotografano bene; i bracci fissi producono in modo ripetibile."
+   },
+   {
+    "voce": "Ada",
+    "testo": "UBTECH presenta il negozio come un modello replicabile per catene che vogliono servizio standardizzato e controllo qualità. Però non ha detto quanto costa allestirlo, quante bevande produce all'ora, quanto resta operativo, né se aprirà altri punti vendita. E il flagship si trova nell'edificio stesso di UBTECH: l'effetto novità della prima settimana non prova i conti del sesto mese."
+   },
+   {
+    "voce": "Alan",
+    "testo": "L'opportunità, per chi fa retail e hospitality anche in Europa, è copiare il metodo, non la scenografia: dividere i compiti, misurare code, tempi, guasti e ricavi, e usare l'umanoide dove crea valore visibile per il cliente. Se i numeri reggeranno, nei prossimi dodici o ventiquattro mesi vedremo formati ibridi, non negozi senza persone."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Ricapitoliamo. EngineAI mostra che la mobilità verticale può sbloccare edifici reali, ma deve ancora provare affidabilità. La Cina mette una licenza sulla sua scala produttiva, e la filiera diventa strategia. UBTECH e Molly Tea mostrano un retail ibrido dove l'umanoide è in sala e la produzione resta ai bracci fissi."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il filo comune è chiaro: la rivoluzione non si misura più solo in video spettacolari, ma in sicurezza, permessi, costi e lavoro ripetuto ogni giorno."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Comprendere oggi la rivoluzione degli umanoidi per essere protagonisti delle opportunità di domani: questo è Human Daily. A domani, con Ada e Alan."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-29.mp3",
+  "durata": "7:20"
+ },
+ "en": {
+  "titolo": "Humanoid Robots Face Their Real Test: Buildings, Borders and Business Models",
+  "titolo_audio": "Humanoids on escalators, China's export licences and a robot tea shop",
+  "sommario": "EngineAI’s escalator demonstration, China’s new export-licensing requirements and a robotic tea shop in Shenzhen expose three challenges beyond the humanoid showcase. For businesses, the question is no longer simply what a robot can do, but whether it can operate reliably, arrive on time and justify its cost.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "A robot stepping onto a moving escalator makes a compelling demonstration. Getting that robot into a shop, importing its components and keeping it useful through a working day is a different proposition."
+   },
+   {
+    "tipo": "p",
+    "testo": "Three developments in the closing days of 2026 bring that distinction into focus. EngineAI has shown humanoids navigating escalators, China is introducing licensing requirements for certain robot exports, and UBTECH and Molly Tea have opened a store that divides work between humanoids, fixed robotic arms and people."
+   },
+   {
+    "tipo": "p",
+    "testo": "Together, they offer a more grounded picture of commercial robotics: technical progress is real, but deployment depends on evidence, supply chains and carefully chosen tasks."
+   },
+   {
+    "tipo": "h",
+    "testo": "EngineAI Takes on the Moving Staircase"
+   },
+   {
+    "tipo": "p",
+    "testo": "EngineAI footage released on December 25 shows humanoid robots boarding, riding and exiting moving escalators without human assistance, according to The Robotics Media’s December 28 report, updated December 29."
+   },
+   {
+    "tipo": "p",
+    "testo": "The system, called AWKN, combines spatial memory with foothold prediction. As described in the report, it tracks escalator steps even when they move outside the camera’s view and predicts where the robot should place its feet when entering and leaving."
+   },
+   {
+    "tipo": "p",
+    "testo": "That capability addresses a practical obstacle. Shopping centres, airports, hospitals and office towers are built around infrastructure designed for people. A robot able to use escalators could reduce its dependence on accessible ramp routes or integration with building elevators."
+   },
+   {
+    "tipo": "p",
+    "testo": "But the footage establishes a demonstrated capability, not dependable commercial operation. EngineAI did not disclose a success rate, the number of trials, the robot model or performance on crowded escalators. Those omissions leave important questions about repeatability and safety unanswered."
+   },
+   {
+    "tipo": "p",
+    "testo": "For property operators, retailers and logistics businesses, the next purchasing criterion should therefore be evidence rather than spectacle. Repeated trials, safe error recovery and behaviour around passengers will matter more than a successful demonstration. Over the next 12 to 24 months, the commercial opportunity lies in proving that the capability survives ordinary operating conditions."
+   },
+   {
+    "tipo": "h",
+    "testo": "China’s Export Rules Turn Procurement Into Strategy"
+   },
+   {
+    "tipo": "p",
+    "testo": "China’s new licensing requirements add another consideration for companies building or buying robots."
+   },
+   {
+    "tipo": "p",
+    "testo": "According to Forwarder News, exports of certain legged robots, wheel-legged robots and high-torque joints require a Ministry of Commerce licence from December 29 under Announcement No. 63, dated November 30. The reported measure is a dual-use licensing regime, not an outright export ban."
+   },
+   {
+    "tipo": "p",
+    "testo": "The coverage depends on technical specifications. The report cites criteria involving weight, speed, range, jumping and climbing performance, alongside controls covering software and ten technology areas, including dexterous hands and multi-robot control. It also describes a finished-product carve-out for bipeds that cannot be assembled into a controlled system."
+   },
+   {
+    "tipo": "p",
+    "testo": "Those distinctions make precise classification essential. Buyers should not assume that every humanoid is restricted—or that a product outside an obvious headline category can move without scrutiny. Forwarder News reports that even near-threshold products must declare parameters, creating a risk of customs holds."
+   },
+   {
+    "tipo": "p",
+    "testo": "The potential exposure is substantial. TechNode, citing China’s CCID institute, reported estimates that China would account for more than 90% of global humanoid shipments in 2026, with domestic output expected to exceed 100,000 units. It also cited more than 400 models in the first half. These are institute estimates, not independently established global totals."
+   },
+   {
+    "tipo": "p",
+    "testo": "For European founders, manufacturers and investors, the implication is practical: technical specifications, licensing lead times and alternative suppliers belong in commercial planning. A sourcing assumption can become a deployment constraint."
+   },
+   {
+    "tipo": "h",
+    "testo": "Shenzhen’s Robot Tea Shop Bets on a Division of Labour"
+   },
+   {
+    "tipo": "p",
+    "testo": "In Shenzhen, UBTECH and Molly Tea are testing a different proposition: robots do not all need to perform the same kind of work."
+   },
+   {
+    "tipo": "p",
+    "testo": "The companies opened a flagship on December 28 that they describe as the first embodied-AI robotic tea beverage store, according to The Robotics Media. That “first” remains a company claim."
+   },
+   {
+    "tipo": "p",
+    "testo": "Inside, Walker C1 greets and guides visitors. U1 Pro uses the Resonance-LM emotional language model to introduce drinks and converse, while Cruzr 1S works at the entrance and desktop Wukong provides entertainment."
+   },
+   {
+    "tipo": "p",
+    "testo": "Drink production is assigned to three fixed Youhai Innovation robotic arms, with traceability, rather than to the humanoids. People remain responsible for supplies, maintenance and exceptions."
+   },
+   {
+    "tipo": "p",
+    "testo": "The arrangement is commercially instructive. Humanoids handle visibility and interaction; fixed arms perform repetitive production. It is a hybrid service model, not a demonstration that an entire shop can operate without people."
+   },
+   {
+    "tipo": "p",
+    "testo": "Its economics remain unproven publicly. Fit-out costs, drinks per hour, uptime and expansion plans were not disclosed, and the flagship sits inside UBTECH’s own building. That setting limits what can be inferred about performance in an independently operated retail location."
+   },
+   {
+    "tipo": "p",
+    "testo": "For hospitality and retail operators, the useful idea is the division of labour—not an assumption that the format is ready to replicate. Queue lengths, service times, failures and revenue need to be measured before novelty can be treated as a business case."
+   },
+   {
+    "tipo": "p",
+    "testo": "Across all three stories, the same standard applies: a capability must become a reliable operation. Escalator access needs safety evidence, international supply needs regulatory planning, and robot service needs measurable economics. That is where humanoid robotics will earn—or fail to earn—its place in business."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "The Robotics Media: EngineAI robots ride escalators autonomously with AWKN",
+    "url": "https://theroboticsmedia.com/article/engineai-robots-ride-escalators-autonomously-awkn"
+   },
+   {
+    "testo": "Forwarder News: China’s robot export licences start December 29",
+    "url": "https://www.forwardernews.com/news/2026-12-28-china-robot-export-licences-start"
+   },
+   {
+    "testo": "TechNode: China accounts for over 90% of global humanoid robot shipments, according to CCID",
+    "url": "https://technode.com/2026/12/28/china-accounts-for-over-90-of-global-humanoid-robot-shipments/"
+   },
+   {
+    "testo": "The Robotics Media: UBTECH and Molly Tea open a robot flagship store in Shenzhen",
+    "url": "https://theroboticsmedia.com/article/ubtech-molly-tea-robot-flagship-store-shenzhen"
+   },
+   {
+    "testo": "The Robot Daily: Humanoids front of house, fixed arms behind the counter",
+    "url": "https://therobotdaily.com/ubtech-molly-tea-robot-flagship-shenzhen-walker-c1-u1-pro"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Good morning from Human Daily. This is today's episode, December twenty-ninth, twenty twenty-six. I'm Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And I'm Alan. Three stories: a humanoid that gets on and off escalators by itself, Chinese export licenses for legged robots taking effect today, and a tea shop in Shenzhen where humanoids welcome customers, but three fixed arms make the drinks."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Let's start with technology. In a company video shown on December twenty-fifth and picked up yesterday by the trade press, China's EngineAI demonstrated humanoid robots getting on and off moving escalators without human help. The system is called AWKN, a name that evokes awakening in English."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The challenge is harder than a normal staircase, because the steps and landing area are constantly moving. AWKN combines two capabilities. Spatial memory tracks the steps' position and speed even when a leg blocks the camera's view. Foothold prediction calculates where to place the foot when getting on and off, as the steps flatten and timing becomes crucial."
+   },
+   {
+    "voce": "Ada",
+    "testo": "In the video, the robot tests the first step before putting its full weight on it, then adjusts its stride and balance as the surface moves. It's an important signal: shopping centers, airports, hospitals, and multistory offices use escalators and elevators. A robot that relies only on ramps or elevators is shut out of much of the built environment, or has to integrate with the building's systems."
+   },
+   {
+    "voce": "Alan",
+    "testo": "But let's separate facts from promises. EngineAI hasn't published a success rate, number of trials, the model used, or how it behaves on a crowded escalator. So this is a technical milestone demonstrated by the company, not yet proof of a reliable service. Over the next twelve to twenty-four months, sellers of humanoids for retail, hotels, and logistics will have to show exactly these numbers: errors, recoveries, and safety around people."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our second story is industrial and geopolitical. Starting today, December twenty-ninth, exporting certain legged robots, wheel-legged robots, and high-torque joints from China requires a license from China's Ministry of Commerce. The measure, announced on November thirtieth, isn't a ban, but a licensing system for goods with both civilian and military uses."
+   },
+   {
+    "voce": "Alan",
+    "testo": "A legged robot is subject to controls if it exceeds even one threshold: for example, eighty kilograms including the battery at full load, twenty kilometers per hour, fifteen kilometers of range, a sixty-centimeter jump, or a thirty-centimeter step climb. Specialized software and technologies are covered too, from dexterous hands to controlling several robots together. Bipedal humanoids that cannot be assembled into a controlled system are excluded from controls on the finished product, but software and technology remain sensitive issues."
+   },
+   {
+    "voce": "Ada",
+    "testo": "The context explains the decision's significance. According to China's CCID center, cited yesterday by TechNode, China is estimated to account for more than ninety percent of global humanoid shipments in twenty twenty-six, with domestic production expected to exceed one hundred thousand units and more than four hundred models already in the first half of the year. These are estimates from a Chinese institute and should be treated cautiously, but they indicate the supply chain's scale and concentration."
+   },
+   {
+    "voce": "Alan",
+    "testo": "For European entrepreneurs and investors, the lesson is concrete: buying robots, joints, or software from China will require precise technical specifications, time for licensing, and alternative supply plans. Even products outside the controls but close to the thresholds will need their parameters declared, with a risk of customs delays. Over the coming months, the winners will be those who plan their supply chain before ordering, not after a shipment is stopped at the border."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our third story comes from the commercial front. Yesterday, December twenty-eighth, UBTECH and the Molly Tea chain opened what the companies call the first embodied-AI tea-drink flagship store in Shenzhen. Walker C one welcomes and guides customers. U one Pro, a realistic-looking humanoid with an emotional language model, introduces the drinks, chats while people wait, and helps at pickup. A wheeled robot manages the entrance, and a small tabletop humanoid entertains seated customers."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And here's the most honest part: none of the humanoids makes the drinks. Behind the counter, three fixed robotic arms from Youhai Innovation, a partner in UBTECH's ecosystem, handle standardized preparation with digital traceability. People remain responsible for restocking, maintenance, and exceptions. Each machine does the job it's already best at: humanoids attract, talk, and look good in photos; fixed arms deliver repeatable production."
+   },
+   {
+    "voce": "Ada",
+    "testo": "UBTECH presents the shop as a replicable model for chains seeking standardized service and quality control. But it hasn't said how much the setup costs, how many drinks it produces per hour, how much uptime it achieves, or whether more outlets will open. And the flagship is in UBTECH's own building: the first week's novelty effect doesn't prove the economics of month six."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The opportunity for retail and hospitality operators, including in Europe, is to copy the method, not the scenery: divide the tasks, measure queues, times, breakdowns, and revenue, and use the humanoid where it creates visible value for the customer. If the numbers hold up, over the next twelve to twenty-four months we'll see hybrid formats, not shops without people."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Let's recap. EngineAI shows that vertical mobility can open up real buildings, but still has to prove reliability. China is putting a licensing requirement on its manufacturing scale, making the supply chain a strategic issue. UBTECH and Molly Tea show a hybrid retail model where the humanoid is out front and production stays with fixed arms."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The common thread is clear: the revolution is no longer measured only in spectacular videos, but in safety, permits, costs, and work repeated every day."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Understanding the humanoid revolution today so we can take an active role in tomorrow's opportunities: that's Human Daily. Join Ada and Alan tomorrow."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-29-en.mp3",
+  "durata": "7:04"
+ },
+ "foto": "digest-foto/2026-12-29.webp",
+ "alt_it": "Un robot umanoide su una scala mobile in un centro commerciale",
+ "alt_en": "A humanoid robot on an escalator in a shopping mall"
+}

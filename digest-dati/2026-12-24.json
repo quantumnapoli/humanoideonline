@@ -1,0 +1,335 @@
+{
+ "data": "2026-12-24",
+ "it": {
+  "titolo": "Umanoidi, la sfida diventa industriale: forza estrema, precisione e turni da pagare",
+  "titolo_audio": "Un gigante da seicento chili, Tesla compra precisione tedesca e l'Europa conta duecentoventiduemila compiti",
+  "sommario": "Il gigante di KNR Systems punta a sollevare 600 chili, Tesla ottiene il via libera per acquisire alcuni beni di EMAG e la britannica Humanoid dichiara oltre 222.000 compiti eseguiti. Tre segnali di una corsa che si sposta dalle dimostrazioni alla produzione, ma con risultati commerciali ancora da provare.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "Un robot può impressionare sollevando un carico. Per convincere un’impresa, però, deve dimostrare di poter lavorare in sicurezza, con continuità e a un costo sostenibile. È su questa distanza tra dimostrazione e impiego produttivo che si misurano tre notizie della robotica umanoide: il prototipo pesante della sudcoreana KNR Systems, l’operazione Tesla–EMAG in Germania e i dati operativi diffusi dalla britannica Humanoid."
+   },
+   {
+    "tipo": "p",
+    "testo": "Sono tre strade diverse verso lo stesso obiettivo: trasformare capacità tecniche in lavoro utile. E mostrano perché, accanto all’intelligenza artificiale, contino sempre di più meccanica, manutenzione e integrazione negli stabilimenti."
+   },
+   {
+    "tipo": "h",
+    "testo": "KNR Systems porta l’umanoide nella categoria dei pesi massimi"
+   },
+   {
+    "tipo": "p",
+    "testo": "Secondo le ricostruzioni pubblicate da The Robotics Media e Mechsen, il 23 dicembre KNR Systems ha presentato il prototipo completo di Super Humanoid: 2,9 metri di altezza e due tonnellate di peso. La capacità di sollevamento dichiarata è di 300 chilogrammi per braccio, 600 utilizzando entrambi. La parte inferiore è progettata per sostenere fino a tre tonnellate, robot compreso."
+   },
+   {
+    "tipo": "p",
+    "testo": "Sono specifiche dichiarate, non la dimostrazione di prestazioni continuative in un impianto industriale. La distinzione è decisiva per una macchina che punta a lavorare in cantieri navali, acciaierie, costruzioni, smantellamento nucleare e interventi in scenari di disastro."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il progetto cambia la domanda posta agli umanoidi: non soltanto manipolare oggetti con destrezza, ma applicare grande forza in ambienti pericolosi. Anche il percorso previsto per il controllo della macchina è graduale: prima comando remoto, poi operatore a bordo, infine autonomia basata sulla cosiddetta Physical AI. Quest’ultima resta dunque un obiettivo, non una capacità già dimostrata."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per imprese e professionisti, le opportunità potenziali riguardano sicurezza, manutenzione, formazione degli operatori e integrazione nei cantieri. Prima di costruire un’offerta commerciale attorno a questa piattaforma, però, serviranno informazioni oggi non pubblicate: prezzo, produzione, clienti e prove a pieno carico. La possibile nascita di una nicchia di umanoidi pesanti dipenderà da questi riscontri, non soltanto dalla forza annunciata."
+   },
+   {
+    "tipo": "h",
+    "testo": "Tesla–EMAG, la partita si gioca nelle macchine che costruiscono i robot"
+   },
+   {
+    "tipo": "p",
+    "testo": "La seconda notizia riguarda un passaggio meno spettacolare, ma centrale per l’industrializzazione. Secondo TSN e The Robot Daily, il 23 dicembre l’autorità tedesca per la concorrenza ha autorizzato Tesla ad acquistare alcuni beni di EMAG a Salach. Il perimetro riportato comprende sistemi di produzione, macchine utensili di alta precisione, proprietà intellettuale e personale."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il via libera non equivale al perfezionamento dell’acquisizione. Prezzo, data di chiusura e numero dei dipendenti coinvolti non sono stati resi noti nelle informazioni disponibili. L’operazione, inoltre, non coincide con l’annuncio di un nuovo Optimus."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il collegamento con gli umanoidi passa dalla filiera. Le fonti riferiscono che Tesla utilizza già macchine EMAG anche per componenti destinati ai robot e che le lavorazioni di precisione dell’azienda tedesca interessano parti di attuatori e giunti. Portare internamente queste competenze può offrire maggiore controllo su qualità, tempi e costi; non dimostra, da solo, che la produzione su larga scala sia già raggiunta."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per la manifattura europea è un segnale ambivalente. La precisione meccanica resta strategica, ma il suo valore potrebbe essere assorbito soprattutto nelle strutture di un gruppo estero. Attorno a Salach potrebbero aprirsi opportunità per fornitori, manutentori e specialisti. Resta da capire quanto l’operazione alimenterà un ecosistema aperto e quanto servirà invece una filiera interna a Tesla."
+   },
+   {
+    "tipo": "h",
+    "testo": "Humanoid conta i compiti: ora servono turni misurabili"
+   },
+   {
+    "tipo": "p",
+    "testo": "La britannica Humanoid porta al centro della discussione un’altra metrica: il lavoro ripetuto. Nell’annuncio del 22 dicembre, ripreso da Humanoids Daily e Interesting Engineering, l’azienda dichiara oltre 222.000 compiti reali eseguiti dai robot Alpha su ruote da settembre 2025, con una flotta di ricerca e sviluppo di dodici unità."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il dettaglio comprende oltre 100.000 bottiglie, più di 91.000 anelli metallici e oltre 31.000 contenitori metallici. Per le bottiglie, più di 10.000 operazioni vengono indicate come interamente gestite dall’AI. Sono dati aziendali e non includono un tasso di successo complessivo: il volume dei compiti, da solo, non permette quindi di stabilire affidabilità, autonomia o convenienza economica."
+   },
+   {
+    "tipo": "p",
+    "testo": "Humanoid prevede una nuova generazione su ruote e i primi impieghi commerciali nel primo trimestre del 2027. A questo si affianca un accordo graduale con Schaeffler che punta a un numero di robot a quattro cifre entro il 2032; Schaeffler figura anche come fornitore di attuatori. Si tratta di programmi e obiettivi, non di consegne già completate."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per integratori e clienti industriali, il passaggio decisivo sarà dai compiti contati ai turni pagati: occorrerà conoscere interventi umani necessari, continuità operativa e risultati presso i clienti. La vicinanza tra sviluppatori, componentisti e fabbriche può essere un vantaggio europeo, purché produca prestazioni verificabili."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il filo comune delle tre notizie è qui. La forza di KNR, la precisione ricercata da Tesla e l’esperienza operativa dichiarata da Humanoid rappresentano tasselli diversi dell’industrializzazione. Nessuno, da solo, basta: il vero salto arriverà quando capacità, affidabilità e costi potranno essere misurati nello stesso turno di lavoro."
+   }
+  ],
+  "fonti": [],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Buongiorno da Human Daily. Questa è la puntata di oggi, ventiquattro dicembre duemilaventisei. Io sono Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E io sono Alan. Tre segnali molto diversi: un gigante coreano che solleva seicento chili, Tesla che si assicura macchine di precisione tedesche per i suoi robot, e l'Europa che conta duecentoventiduemila compiti reali prima dei primi impianti commerciali."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Partiamo dalla Corea del Sud. Il ventitré dicembre K N R Systems ha presentato per intero il suo Super Humanoid: due metri e novanta di altezza, due tonnellate di peso, trecento chili sollevabili con ciascun braccio e seicento con entrambi, secondo i dati dichiarati dall'azienda. La parte inferiore è progettata per sostenere fino a tre tonnellate, robot compreso."
+   },
+   {
+    "voce": "Alan",
+    "testo": "È un cambio di scala. Molti umanoidi di cui parliamo ogni giorno sollevano tra venti e cinquanta chili, perché devono muovere scatole e componenti. Qui l'obiettivo dichiarato sono cantieri navali, acciaierie, costruzioni, smantellamento nucleare e soccorso nei disastri: luoghi dove il problema non è la destrezza, ma la forza in ambienti pericolosi."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Attenzione, però, a distinguere prototipo e prodotto. K N R ha completato le mani a luglio, le gambe a settembre e le prove di camminata a novembre, ma non ha pubblicato prezzo, tempi di produzione, clienti firmati, autonomia né le condizioni di una prova di sollevamento a pieno carico. E la sequenza è netta: prima il controllo remoto, poi un operatore a bordo, solo alla fine l'autonomia con l'intelligenza artificiale fisica."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il significato strategico è proprio questo. Nei prossimi dodici o ventiquattro mesi la competizione potrebbe dividersi: umanoidi leggeri e destri per fabbriche e servizi, e macchine pesanti comandate a distanza per lavori che oggi espongono le persone a rischi estremi. Per imprenditori e investitori l'opportunità non è solo il robot, ma sicurezza, manutenzione, formazione degli operatori e integrazione nei cantieri."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Seconda notizia, industriale e molto europea. Il ventitré dicembre l'autorità tedesca per la concorrenza ha autorizzato Tesla ad acquistare alcuni beni del gruppo EMAG, a Salach, vicino a Stoccarda: sistemi di produzione, macchine utensili di alta precisione, proprietà intellettuale e personale. Prezzo, data di chiusura e numero di dipendenti non sono stati resi noti, e l'autorizzazione non significa che l'acquisizione sia già chiusa."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il punto è nelle parole dell'autorità: Tesla usa già quelle macchine per produrre componenti dei suoi prodotti, inclusi i robot umanoidi. EMAG costruisce macchine per parti metalliche di precisione che finiscono negli attuatori, cioè nei giunti motorizzati che fanno muovere braccia e mani di un umanoide."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Qui la notizia non è un nuovo Optimus, che non è stato annunciato. È la filiera. Un umanoide ha decine di giunti e ogni ingranaggio deve essere preciso, durevole e producibile in grandi quantità. Chi controlla le macchine che fanno le parti controlla tempi, qualità e costi quando si passa alla produzione su larga scala."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Per l'Europa è un segnale ambivalente. Da un lato, le competenze meccaniche tedesche diventano centrali nella corsa americana agli umanoidi. Dall'altro, se le aziende europee vendono beni e talenti invece di costruire i robot finali, rischiano di restare fornitrici eccellenti di una rivoluzione guidata altrove. Nei prossimi mesi conterà capire se attorno a Salach nascerà un ecosistema di fornitori o solo una fabbrica interna Tesla."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Terza notizia, e restiamo in Europa. La britannica Humanoid ha annunciato il ventidue dicembre che i suoi robot Alpha su ruote hanno superato duecentoventiduemila compiti nel mondo reale da settembre duemilaventicinque: oltre centomila prese di bottiglie, novantunomila anelli metallici e trentunomila contenitori metallici, con una flotta di ricerca di dodici robot."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Numeri da leggere con cura. Sono dati dell'azienda, senza una percentuale complessiva di successo. Solo per le bottiglie sappiamo che più di diecimila prese, circa una su dieci, sono state eseguite interamente dall'intelligenza artificiale. Quindi duecentoventiduemila non significa duecentoventiduemila compiti autonomi venduti a clienti."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Però la direzione è evidente. Humanoid annuncia una nuova generazione su ruote e i primi impianti commerciali nel primo trimestre duemilaventisette. Ha già un accordo graduale con la tedesca Schaeffler, che punta a un numero di robot a quattro cifre entro il duemilatrentadue, e Schaeffler fornisce anche attuatori: cliente e fornitore nella stessa alleanza."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Questa è la scommessa europea: meno volume della Cina, meno capitali degli Stati Uniti, ma fabbriche, componenti e clienti industriali vicini. Se nel duemilaventisette Alpha passerà dai compiti contati ai turni pagati e misurati, l'Europa avrà una prova concreta. Se invece le date slitteranno e le percentuali di successo resteranno segrete, sarà un'altra promessa."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Sintesi di oggi: la forza estrema apre una nicchia nuova, la precisione meccanica decide chi può crescere su larga scala, e l'Europa deve trasformare ripetizioni e alleanze industriali in impianti commerciali verificabili."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Comprendere oggi la rivoluzione degli umanoidi significa guardare oltre il video spettacolare: chiedere chi solleva, chi produce i giunti e chi paga il primo turno di lavoro. È così che si diventa protagonisti delle opportunità di domani. A domani, con Human Daily."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-24.mp3",
+  "durata": "6:29"
+ },
+ "en": {
+  "titolo": "Humanoid Robots Face Their Factory Test: Heavy Lifting, Precision Parts and Paid Work",
+  "titolo_audio": "A six-hundred-kilogram giant, Tesla buys German precision and Europe counts two hundred twenty-two thousand tasks",
+  "sommario": "A South Korean heavyweight, Tesla’s planned purchase of German manufacturing assets and a British developer’s growing task count point to three different routes into industrial robotics. The next test is whether engineering claims become reliable, commercially useful work.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "A robot rated to lift 600 kilograms makes an arresting headline. The harder questions begin after the demonstration: how long can it work, who operates it, what does it cost—and will a customer pay?"
+   },
+   {
+    "tipo": "p",
+    "testo": "Three developments reported this week bring those questions into focus. KNR Systems is pursuing extreme strength, Tesla is moving closer to the machinery behind precision components, and Britain’s Humanoid is preparing to turn repeated industrial tasks into commercial deployments. Each addresses a different obstacle between a promising prototype and a productive machine."
+   },
+   {
+    "tipo": "h",
+    "testo": "KNR’s Heavyweight Targets Work Too Dangerous for People"
+   },
+   {
+    "tipo": "p",
+    "testo": "South Korea’s KNR Systems unveiled its full Super Humanoid prototype on December 23, according to reports from The Robotics Media and Mechsen. At 2.9 metres tall and weighing two metric tonnes, it occupies a different category from lighter humanoids intended for factory handling or service work."
+   },
+   {
+    "tipo": "p",
+    "testo": "The reported specifications are substantial: a stated lifting capacity of 300 kilograms per arm and 600 kilograms using both, with the lower body designed to support up to three metric tonnes including the robot itself. Those are stated capabilities, not a substitute for independently documented, full-load operating tests."
+   },
+   {
+    "tipo": "p",
+    "testo": "The development sequence also matters. The reports describe hands completed in July, legs in September and walking tests in November. Remote control comes first, followed by an onboard operator, with AI-based autonomy positioned as a later ambition. This is not yet a claim of autonomous heavy industrial labour."
+   },
+   {
+    "tipo": "p",
+    "testo": "Its proposed applications include shipyards, steel plants, construction, nuclear decommissioning and disaster response. In such environments, keeping people away from hazardous loads or conditions could matter more than reproducing human dexterity."
+   },
+   {
+    "tipo": "p",
+    "testo": "For entrepreneurs and industrial specialists, the opportunity would extend beyond the robot to safety engineering, maintenance, operator training and site integration. But price, production plans, customers, runtime and full-load test results remain unpublished in the supplied reporting. Until those gaps close, Super Humanoid is an ambitious prototype rather than an established industrial product."
+   },
+   {
+    "tipo": "h",
+    "testo": "Tesla’s German Deal Puts Manufacturing Machinery in Focus"
+   },
+   {
+    "tipo": "p",
+    "testo": "Germany’s competition authority cleared Tesla’s proposed acquisition of selected EMAG assets in Salach on December 23, according to TSN and The Robot Daily. The reported package includes production systems, high-precision machine tools, intellectual property and staff."
+   },
+   {
+    "tipo": "p",
+    "testo": "The distinction is important: regulatory clearance is not completion of the transaction. The reports disclose neither the price nor a closing date or headcount, and the development was not an announcement of a new Optimus robot."
+   },
+   {
+    "tipo": "p",
+    "testo": "Its significance lies further upstream. Tesla reportedly already uses EMAG machines to manufacture components, including parts for humanoid robots. EMAG’s precision-manufacturing technology is relevant to actuator and joint components—hardware whose consistency can affect a robot’s performance and production economics."
+   },
+   {
+    "tipo": "p",
+    "testo": "Owning manufacturing equipment and expertise can give a company greater control over quality, delivery schedules and the cost of scaling. It does not, by itself, establish that large-scale humanoid production is imminent."
+   },
+   {
+    "tipo": "p",
+    "testo": "For European manufacturers, the proposed purchase illustrates both an opportunity and a strategic tension. Precision engineering can give the region an important role in robotics supply chains, while ownership and product leadership may sit elsewhere. Around Salach, the practical question is whether Tesla’s investment supports a wider network of suppliers, service businesses and skilled employment, or primarily serves an internal production operation."
+   },
+   {
+    "tipo": "h",
+    "testo": "Humanoid’s Task Count Approaches the Commercial Test"
+   },
+   {
+    "tipo": "p",
+    "testo": "Britain’s Humanoid reported on December 22 that its wheeled Alpha robots had completed more than 222,000 real-world task runs since September 2025, using a 12-robot research-and-development fleet."
+   },
+   {
+    "tipo": "p",
+    "testo": "The company’s figures include more than 100,000 bottle-handling runs, 91,000 metal-ring runs and 31,000 metal-tote runs, alongside more than 10,000 runs described as fully AI-controlled. These figures document reported activity; they do not establish an overall success rate, which was not provided."
+   },
+   {
+    "tipo": "p",
+    "testo": "Humanoid is targeting a new wheeled generation and its first commercial deployments in the first quarter of 2027. A phased agreement with Schaeffler targets a four-digit robot total by 2032, with Schaeffler also supplying actuators. Those are forward-looking plans, not completed deliveries."
+   },
+   {
+    "tipo": "p",
+    "testo": "The combination of an industrial customer and a component supplier offers a potential route from development to deployment. For integrators and factory managers, however, task totals are only a starting point. Successful completion rates, operator intervention, availability and performance across a working shift will determine whether the machines justify adoption."
+   },
+   {
+    "tipo": "p",
+    "testo": "Across all three stories, the common thread is industrial credibility. Strength must survive load testing, precision must translate into repeatable production, and accumulated tasks must become dependable paid work. That is where humanoid robotics will have to earn its place."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "The Robotics Media — KNR Systems Super Humanoid unveiling",
+    "url": "https://theroboticsmedia.com/article/knr-systems-super-humanoid-lifts-1323-pounds"
+   },
+   {
+    "testo": "Mechsen — KNR Super Humanoid specifications and limitations",
+    "url": "https://www.mechsen.com/knr-super-humanoid-industrial-robot/"
+   },
+   {
+    "testo": "TSN — Report on German competition clearance for Tesla–EMAG",
+    "url": "https://tsnmedia.org/bundeskartellamt-clears-tesla-emag/"
+   },
+   {
+    "testo": "The Robot Daily — Tesla–EMAG assets and the humanoid supply chain",
+    "url": "https://therobotdaily.com/tesla-emag-asset-purchase-cleared-germany-optimus"
+   },
+   {
+    "testo": "Interesting Engineering — Humanoid Alpha task runs and planned 2027 generation",
+    "url": "https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027"
+   },
+   {
+    "testo": "Humanoids Daily — Alpha task figures and Schaeffler agreement",
+    "url": "https://www.humanoidsdaily.com/news/humanoid-alpha-wheeled-222000-task-runs-new-robot-q1-2027"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Good morning from Human Daily. This is today's episode, December twenty-fourth, twenty twenty-six. I'm Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And I'm Alan. Three very different signals: a Korean giant that lifts six hundred kilograms, Tesla securing German precision machinery for its robots, and Europe counting two hundred and twenty-two thousand real-world tasks ahead of its first commercial deployments."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Let's start in South Korea. On December twenty-third, K N R Systems fully unveiled its Super Humanoid: two meters ninety tall, weighing two metric tons, and able to lift three hundred kilograms with each arm and six hundred with both, according to the company's stated figures. Its lower body is designed to support up to three metric tons, including the robot itself."
+   },
+   {
+    "voce": "Alan",
+    "testo": "That's a change of scale. Many humanoids we discuss every day lift between twenty and fifty kilograms, because they're meant to move boxes and components. Here, the stated targets are shipyards, steelworks, construction, nuclear decommissioning, and disaster response: places where the challenge isn't dexterity, but strength in dangerous environments."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Be careful, though, to distinguish a prototype from a product. K N R completed the hands in July, the legs in September, and walking tests in November, but hasn't published a price, production timeline, signed customers, operating time, or the conditions of a full-load lifting test. And the sequence is clear: remote control first, then an onboard operator, and only at the end, autonomy powered by physical AI."
+   },
+   {
+    "voce": "Alan",
+    "testo": "That's precisely the strategic significance. Over the next twelve to twenty-four months, competition could split into two tracks: light, dexterous humanoids for factories and services, and heavy, remotely controlled machines for jobs that currently expose people to extreme risks. For entrepreneurs and investors, the opportunity isn't just the robot, but safety, maintenance, operator training, and integration at worksites."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our second story is industrial, and very European. On December twenty-third, Germany's competition authority authorized Tesla to buy certain assets from the EMAG group in Salach, near Stuttgart: production systems, high-precision machine tools, intellectual property, and personnel. The price, closing date, and number of employees weren't disclosed, and approval doesn't mean the acquisition has already closed."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The key lies in the authority's wording: Tesla already uses those machines to produce components for its products, including humanoid robots. EMAG builds machines for precision metal parts that go into actuators, the powered joints that move a humanoid's arms and hands."
+   },
+   {
+    "voce": "Ada",
+    "testo": "The story here isn't a new Optimus. None has been announced. It's the supply chain. A humanoid has dozens of joints, and every gear must be precise, durable, and suitable for high-volume manufacturing. Whoever controls the machines that make the parts controls timing, quality, and costs when production scales up."
+   },
+   {
+    "voce": "Alan",
+    "testo": "For Europe, it's a mixed signal. On one hand, German mechanical engineering expertise is becoming central to America's humanoid race. On the other, if European companies sell assets and talent instead of building the finished robots, they risk remaining excellent suppliers to a revolution led elsewhere. Over the coming months, the question will be whether a supplier ecosystem develops around Salach, or just an in-house Tesla factory."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our third story keeps us in Europe. Britain's Humanoid announced on December twenty-second that its wheeled Alpha robots had completed more than two hundred and twenty-two thousand real-world tasks since September twenty twenty-five: over one hundred thousand bottle picks, ninety-one thousand metal rings, and thirty-one thousand metal containers, with a research fleet of twelve robots."
+   },
+   {
+    "voce": "Alan",
+    "testo": "These numbers need careful reading. They're company figures, with no overall success rate. Only for bottles do we know that more than ten thousand picks, about one in ten, were performed entirely by AI. So two hundred and twenty-two thousand doesn't mean two hundred and twenty-two thousand autonomous tasks sold to customers."
+   },
+   {
+    "voce": "Ada",
+    "testo": "But the direction is clear. Humanoid is announcing a new wheeled generation and its first commercial deployments in the first quarter of twenty twenty-seven. It already has a phased agreement with Germany's Schaeffler, targeting a four-digit number of robots by twenty thirty-two, and Schaeffler also supplies actuators: customer and supplier in the same alliance."
+   },
+   {
+    "voce": "Alan",
+    "testo": "That's Europe's bet: less volume than China, less capital than the United States, but factories, components, and industrial customers close at hand. If Alpha moves from counted tasks to paid, measured shifts in twenty twenty-seven, Europe will have concrete evidence. But if the dates slip and success rates remain secret, it will be another promise."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Today's summary: extreme strength opens a new niche, mechanical precision determines who can scale up, and Europe must turn repetitions and industrial alliances into verifiable commercial deployments."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Understanding the humanoid revolution today means looking beyond the spectacular video: asking who does the lifting, who makes the joints, and who pays for the first working shift. That's how we take an active role in tomorrow's opportunities. See you tomorrow, on Human Daily."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-24-en.mp3",
+  "durata": "5:59"
+ },
+ "foto": "digest-foto/2026-12-24.webp",
+ "alt_it": "Un grande robot umanoide solleva una trave d'acciaio in un capannone industriale",
+ "alt_en": "A large humanoid robot lifts a steel beam in an industrial hall"
+}

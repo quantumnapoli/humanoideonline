@@ -1,0 +1,348 @@
+{
+ "data": "2026-12-27",
+ "it": {
+  "titolo": "Cervelli aperti, fabbriche e mani bioniche: gli umanoidi cercano la prova del lavoro",
+  "titolo_audio": "Un cervello aperto per i robot, cinquemila umanoidi UBTECH e mani bioniche italiane",
+  "sommario": "Un pianificatore scaricabile, il traguardo produttivo annunciato da UBTECH e i nuovi capitali per l’italiana BionIT Labs raccontano tre fronti della robotica umanoide. La sfida comune è trasformare modelli, macchine e componenti in sistemi affidabili, con costi e risultati misurabili.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "Un robot può saper pianificare un compito senza riuscire a completarlo. Può uscire da una fabbrica senza trovare un impiego continuativo. E può avere un’intelligenza sofisticata, ma fermarsi davanti a un oggetto difficile da afferrare. Le notizie di questa settimana mettono a fuoco proprio queste distanze: tra capacità dichiarata e lavoro svolto, tra produzione e adozione, tra dimostrazione e servizio."
+   },
+   {
+    "tipo": "p",
+    "testo": "Phancy punta su un pianificatore aperto che funziona sul dispositivo; UBTECH annuncia di aver superato quota cinquemila robot prodotti; BionIT Labs raccoglie risorse per portare la propria tecnologia di presa dalle protesi alla robotica. Per imprese e professionisti, il punto non è soltanto quale umanoide arriverà prima, ma quali parti della sua filiera sapranno generare valore."
+   },
+   {
+    "tipo": "h",
+    "testo": "Phai-E1, un pianificatore aperto che non sostituisce l’esecutore"
+   },
+   {
+    "tipo": "p",
+    "testo": "Il 25 dicembre Phancy, già 4Paradigm, ha reso disponibile Phai-E1, un modello di pianificazione da quattro miliardi di parametri progettato per funzionare sul dispositivo, anziché dipendere dal cloud. Secondo quanto riportato da The Robot Daily, il sistema interpreta immagini, istruzioni e riscontri dell’esecutore, scompone il compito in passaggi e riformula il piano quando qualcosa non funziona."
+   },
+   {
+    "tipo": "p",
+    "testo": "La distinzione decisiva è che **Phai-E1 non controlla direttamente i motori**. Affida le azioni a un modello visione-linguaggio-azione, a un pianificatore di movimento o a una libreria di abilità. È dunque un componente di un’architettura più ampia, non un’intelligenza autosufficiente da installare per ottenere un robot operativo."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il modello deriva da Qwen3.5-4B Instruct. Phancy dichiara un addestramento su oltre centomila traiettorie di robot reali, integrate con simulazioni. I pesi scaricabili occupano circa 9,1 GB; la licenza indicata è Apache-2.0, subordinata ai termini del modello di base."
+   },
+   {
+    "tipo": "p",
+    "testo": "I risultati pubblicati dall’azienda suggeriscono un miglioramento, ma ne mostrano anche i limiti. Sul benchmark LIBERO-Pro, aggiungendo il pianificatore e lasciando invariato l’esecutore Pi0.5, il successo medio passa da 0,53 a 0,75. Nei compiti lunghi resta però intorno a 0,49–0,50. Sono misure aziendali, prive di verifica indipendente nelle fonti disponibili; non sono inoltre dichiarati dati di latenza."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per startup e integratori, l’opportunità è sperimentare separando pianificazione, esecuzione e sicurezza, sostituendo un componente senza riprogettare tutto il sistema. Non equivale, però, ad avere una soluzione pronta per la produzione: la stessa Phancy raccomanda supervisione umana e protezioni di sicurezza. Il valore commerciale dipenderà dall’integrazione e dalla validazione, non dalla sola disponibilità dei pesi."
+   },
+   {
+    "tipo": "h",
+    "testo": "UBTECH supera quota cinquemila, ma produzione non significa utilizzo"
+   },
+   {
+    "tipo": "p",
+    "testo": "Il 26 dicembre UBTECH ha annunciato di aver prodotto cumulativamente oltre cinquemila robot della propria gamma industriale. A rappresentare il traguardo, sul palco di Liuzhou, è stato un Walker S3 entrato correndo."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il numero richiede una precisazione: secondo The Robot Daily, il conteggio comprende sia la serie Walker S sia i modelli su ruote Cruzr S2 e Cruzr Y1. Non descrive quindi cinquemila umanoidi bipedi identici. Mancano inoltre una ripartizione per modello e dati su consegne, installazioni o macchine effettivamente operative presso i clienti."
+   },
+   {
+    "tipo": "p",
+    "testo": "La progressione produttiva resta significativa: circa un anno prima l’azienda aveva raggiunto la millesima unità. Lo stabilimento di Liuzhou, avviato a settembre 2026, è progettato per superare diecimila unità annue, con un ritmo dichiarato a regime di circa una macchina ogni dieci minuti. È capacità prevista, non produzione annuale già realizzata."
+   },
+   {
+    "tipo": "p",
+    "testo": "Anche le caratteristiche del Walker S3 vanno lette come specifiche aziendali: 51 gradi di libertà, cammino fino a due metri al secondo e sostituzione delle batterie in trenta secondi, nel quadro di un impiego dichiarato su turni di otto ore. Non sono, da sole, una prova di prestazioni continuative in fabbrica."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per chi acquista, **il dato determinante sarà il costo per ora di lavoro utile**, insieme a fermi, manutenzione e necessità di assistenza umana. Per i fornitori europei, l’espansione produttiva cinese può aprire spazi nei componenti, nell’integrazione e nei servizi, ma anche aumentare la pressione competitiva sui robot completi. La conferma della domanda arriverà soprattutto dall’utilizzo continuativo e dai riordini."
+   },
+   {
+    "tipo": "h",
+    "testo": "BionIT Labs porta la presa italiana verso gli umanoidi"
+   },
+   {
+    "tipo": "p",
+    "testo": "La notizia italiana arriva dal finanziamento annunciato il 23 dicembre da CDP Venture Capital: BionIT Labs, con sede a Soleto, in provincia di Lecce, ha raccolto 6,7 milioni di euro tramite uno strumento convertibile SAFE nell’ambito del round di Serie A."
+   },
+   {
+    "tipo": "p",
+    "testo": "Accanto agli investitori già presenti entrano Eureka! Venture SGR, RIF-T e tre investitori legati al gruppo industriale Faro. Il rapporto con quest’ultimo comprende un progetto pilota di presa e posizionamento di precisione nei suoi stabilimenti meccanici: un banco di prova concreto, il cui esito industriale resta da dimostrare."
+   },
+   {
+    "tipo": "p",
+    "testo": "La base tecnologica è Adam’s Hand, mano mioelettrica utilizzata, secondo la comunicazione, da circa trecento persone in oltre dieci Paesi. Un unico motore aziona quattro dita adattive. La versione destinata a bracci robotici e umanoidi, Adam’s Hand Plus, ha debuttato a IEEE Humanoids 2026, a Santa Clara."
+   },
+   {
+    "tipo": "p",
+    "testo": "L’azienda riferisce valutazioni tecniche con produttori europei di umanoidi, una partnership con Tactile Robots per la logistica ospedaliera e un memorandum con STMicroelectronics, sottoscritto a ottobre, per sensori nelle dita ed elaborazione di intelligenza artificiale sul dispositivo. La presentazione di una versione montata su braccio è attesa al CES 2027: resta quindi un appuntamento futuro, non un risultato già conseguito."
+   },
+   {
+    "tipo": "p",
+    "testo": "La prospettiva è rilevante perché la presa affidabile è uno dei passaggi più difficili tra una dimostrazione e un’applicazione ripetibile. Durata, manutenzione e capacità di manipolare oggetti diversi contano quanto la destrezza mostrata in pubblico. Per l’industria italiana, il caso indica una possibile strada: competere su un componente critico senza dover costruire l’intero umanoide."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il filo comune delle tre notizie è questo: l’avanzamento della robotica non si misura con un unico annuncio. Servono pianificatori capaci di gestire gli errori, macchine effettivamente utilizzate e mani che lavorino con continuità. Per imprenditori e professionisti, la prossima selezione passerà dalla distanza tra ciò che viene promesso e ciò che un cliente può verificare sul campo."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "The Robot Daily — Phancy Phai-E1, 26 dicembre 2026",
+    "url": "https://therobotdaily.com/phancy-phai-e1-open-weights-robot-planner-libero-pro"
+   },
+   {
+    "testo": "The Robot Daily — UBTECH e il traguardo delle 5.000 unità, 26 dicembre 2026",
+    "url": "https://therobotdaily.com/ubtech-5000th-industrial-humanoid-walker-s3"
+   },
+   {
+    "testo": "CDP Venture Capital — BionIT Labs, 23 dicembre 2026",
+    "url": "https://www.cdpventurecapital.it/it/news.page?contentId=COM53168"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Buongiorno da Human Daily. Questa è la puntata di oggi, ventisette dicembre duemilaventisei. Io sono Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E io sono Alan. Tre segnali molto concreti: un cervello aperto che gira sul robot, cinquemila umanoidi industriali usciti dalle linee UBTECH, e mani bioniche italiane finanziate per passare dalle persone ai robot."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Partiamo dalla tecnologia. Il venticinque dicembre Phancy, azienda cinese di intelligenza artificiale già nota come 4Paradigm, ha reso disponibile con codice aperto Phai E uno, un modello di pianificazione da quattro miliardi di parametri pensato per funzionare sul dispositivo, non nel cloud. Attenzione: non comanda direttamente i motori. Legge immagini delle telecamere, istruzioni e risposte dell'esecutore, divide il compito in passaggi e li affida a un modello visione linguaggio azione, a un pianificatore di movimento o a una libreria di abilità. Se un passaggio fallisce, rivede il piano invece di ricominciare da capo."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il modello deriva da Qwen tre punto cinque e, secondo Phancy, è stato addestrato su oltre centomila traiettorie di robot reali, più dati simulati. Nei test aziendali, aggiungendolo sopra Pi zero punto cinque senza modificarlo, il successo medio in un test di riferimento chiamato LIBERO Pro sale da zero virgola cinquantatré a zero virgola settantacinque. Ma sui compiti più lunghi resta quasi fermo, da zero virgola quarantanove a zero virgola cinquanta. E non c'è ancora una verifica indipendente."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Proprio qui sta la lezione per chi fa impresa. Il cervello del robot potrebbe non essere un unico modello gigante, ma strati separati e sostituibili: uno pianifica, un altro esegue, un altro controlla la sicurezza. Per le giovani imprese tecnologiche e gli integratori europei significa poter sperimentare senza costruire tutto da zero, ma anche dover verificare licenze, tempi di risposta e protezioni prima di usarlo su macchine vere. Nei prossimi dodici mesi vincerà chi trasforma questi componenti aperti in sistemi affidabili, non chi colleziona dimostrazioni."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Seconda notizia, industriale. Il ventisei dicembre UBTECH ha annunciato di aver superato cinquemila robot umanoidi industriali prodotti complessivamente. L'unità numero cinquemila, un Walker S tre, è entrata correndo sul palco a Liuzhou, mentre decine di robot uscivano da soli dalle casse. Il totale però mescola la serie Walker S e i modelli su ruote Cruzr S due e Cruzr Y uno. UBTECH non ha detto quanti siano stati consegnati, installati o stiano ancora lavorando dai clienti."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Il ritmo resta impressionante. Circa un anno fa era arrivata all'unità mille. La fabbrica di Liuzhou, avviata a settembre duemilaventisei, è progettata per più di diecimila unità l'anno, circa una ogni dieci minuti a regime. Il Walker S tre dichiara cinquantuno gradi di libertà, cammino fino a due metri al secondo e batterie sostituibili in trenta secondi per turni di otto ore. Sono specifiche aziendali, non prove indipendenti."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Per il mercato, questo sposta la domanda. Non basta più chiedersi se un umanoide cammina. Bisogna chiedere quanto costa un'ora di lavoro utile, quanto si ferma, chi lo mantiene e se il cliente ne ordina altri. La Cina sta costruendo capacità produttiva prima che la domanda sia pienamente dimostrata. Per l'Europa è insieme una minaccia sui prezzi e un'opportunità: componenti, integrazione, sicurezza, manutenzione e applicazioni verticali possono valere quanto il corpo del robot."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Terza notizia, e guardiamo all'Italia. Il ventitré dicembre CDP Venture Capital ha annunciato che BionIT Labs, di Soleto in provincia di Lecce, ha raccolto sei virgola sette milioni di euro con uno strumento convertibile, nell'ambito del suo giro di finanziamento di Serie A. Accanto ai soci storici, tra cui CDP, Simest e Sefea Impact, entrano Eureka Venture, RIF T e investitori legati al gruppo industriale Faro. Con Faro partirà un progetto pilota di presa e posizionamento di precisione nei suoi stabilimenti meccanici."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il cuore è Adam's Hand, mano mioelettrica usata ogni giorno da circa trecento persone in più di dieci Paesi. Un solo motore aziona quattro dita che si adattano alla forma degli oggetti: semplice da controllare e pensata per durare. La versione Plus, per bracci robotici e umanoidi, ha debuttato a dicembre a IEEE Humanoids a Santa Clara. BionIT valuta integrazioni con produttori europei e lavora con Tactile Robots sulla logistica ospedaliera, mentre con STMicroelectronics sviluppa sensori nelle dita e visione elaborata sul dispositivo. Una versione su braccio robotico è attesa al CES di gennaio duemilaventisette."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Questa è forse la notizia con più potenziale per l'Italia. Le mani sono uno dei colli di bottiglia degli umanoidi: devono afferrare oggetti diversi, senza romperli, per migliaia di volte, e farsi riparare in fretta. Se una tecnologia nata per le protesi diventa un componente standard per robot, l'Europa non deve vincere solo sul robot completo. Può vincere sui pezzi critici, dove precisione, affidabilità e fiducia contano più dello spettacolo."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Ricapitolando: cervelli aperti e modulari, produzione cinese che accelera, e componenti italiani che cercano il loro posto nella catena del valore. Il filo comune è la maturità. Meno miracoli annunciati, più domande su costi, sicurezza, manutenzione e ordini ripetuti."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Ed è esattamente lì che si aprono le opportunità per chi fa impresa. Comprendere oggi la rivoluzione degli umanoidi significa essere protagonisti delle opportunità di domani. Chi costruisce oggi cervelli, corpi e mani affidabili, domani non comprerà la rivoluzione: la guiderà. Grazie per aver ascoltato Human Daily, a domani."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-27.mp3",
+  "durata": "6:58"
+ },
+ "en": {
+  "titolo": "Open Robot Brains, 5,000 UBTECH Machines and Italy’s Bet on Bionic Hands",
+  "titolo_audio": "An open brain for robots, five thousand UBTECH humanoids and Italian bionic hands",
+  "sommario": "Humanoid robotics is moving beyond the demonstration stage—but production milestones and promising benchmarks are not yet proof of dependable work. An open planning model, UBTECH’s manufacturing expansion and fresh funding for Italy’s BionIT Labs reveal where the industry’s next commercial tests will come.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "A robot can have a capable brain, a factory ready to build its body and a sophisticated hand—and still struggle to earn its place on a production line. The gap between technical capability and useful, repeatable work is becoming the central business question for humanoid robotics."
+   },
+   {
+    "tipo": "p",
+    "testo": "Three developments this week bring that gap into focus. Phancy has released an open-weight robot planner designed to run locally. UBTECH says its cumulative industrial humanoid production has passed 5,000 units. And Italy’s BionIT Labs has secured financing as it takes technology developed for prosthetic hands into robotics."
+   },
+   {
+    "tipo": "p",
+    "testo": "Together, they point to an industry becoming more modular and industrialised. They also expose the distinction investors and customers must keep making: between what has been released or manufactured and what has been independently shown to work reliably."
+   },
+   {
+    "tipo": "h",
+    "testo": "An Open Robot Brain—with Reliability Still to Prove"
+   },
+   {
+    "tipo": "p",
+    "testo": "Phancy, formerly 4Paradigm, released Phai-E1 on December 25, according to reporting by The Robot Daily. The four-billion-parameter model is designed to plan tasks on the robot itself rather than depend on cloud processing."
+   },
+   {
+    "tipo": "p",
+    "testo": "Its role is not to control motors directly. Instead, it interprets images, instructions and feedback from an execution system, divides a task into steps and revises the plan when something fails. Those steps can be passed to a vision-language-action model, a motion planner or a library of established skills."
+   },
+   {
+    "tipo": "p",
+    "testo": "That separation matters. It allows developers to treat planning, execution and safety as distinct engineering layers rather than expecting a single model to handle everything. For startups and integrators, an accessible planner offers a starting point for experimentation without requiring them to build the entire software stack."
+   },
+   {
+    "tipo": "p",
+    "testo": "Derived from Qwen3.5-4B Instruct, Phai-E1 was trained, the company says, on more than 100,000 real-robot trajectories alongside simulation data. Its downloadable weights total approximately 9.1 GB, with an Apache-2.0 release subject to the underlying model’s terms."
+   },
+   {
+    "tipo": "p",
+    "testo": "The performance claims require more caution. In company tests using Phai-E1 above an unmodified Pi0.5 executor, average success on LIBERO-Pro increased from 0.53 to 0.75. Results on long tasks remained around 0.49–0.50. No independent reproduction or latency measurements were disclosed in the supplied reporting."
+   },
+   {
+    "tipo": "p",
+    "testo": "The release therefore establishes access to a planning architecture, not proven readiness for unattended work. Phancy itself recommends human checks and safety safeguards. For European robotics businesses, the opportunity extends beyond downloading weights: integration, validation and safety engineering will determine whether an open planner becomes a useful product."
+   },
+   {
+    "tipo": "h",
+    "testo": "UBTECH’s 5,000-Unit Milestone Is a Production Story, Not Yet a Deployment Story"
+   },
+   {
+    "tipo": "p",
+    "testo": "UBTECH said on December 26 that cumulative production of its industrial humanoid robots had exceeded 5,000 units. A Walker S3 identified as the 5,000th machine ran on stage in Liuzhou, according to The Robot Daily."
+   },
+   {
+    "tipo": "p",
+    "testo": "The headline figure needs careful reading. It combines the Walker S series with the wheeled Cruzr S2 and Cruzr Y1 models. UBTECH did not provide a model-by-model breakdown, nor figures for deliveries, customer installations or machines still operating at customer sites."
+   },
+   {
+    "tipo": "p",
+    "testo": "Those distinctions are commercially significant. Building a robot demonstrates manufacturing capability. Keeping it productively employed demonstrates customer value."
+   },
+   {
+    "tipo": "p",
+    "testo": "The milestone comes about a year after the company’s 1,000th unit. Its Liuzhou factory, which started operations in September 2026, is designed for annual production above 10,000 units—roughly one machine every ten minutes at its stated production tempo. That is designed capacity, not evidence that the factory is sustaining that output."
+   },
+   {
+    "tipo": "p",
+    "testo": "Walker S3’s advertised capabilities include 51 degrees of freedom, walking speeds of up to two metres per second and 30-second battery swaps intended to support eight-hour shifts. These remain company specifications rather than independently verified operating results."
+   },
+   {
+    "tipo": "p",
+    "testo": "For buyers, the decisive measures are less theatrical: cost per useful hour, downtime, maintenance requirements and repeat orders. Production scale may help bring costs down, but the disclosed figures do not establish the depth of customer demand."
+   },
+   {
+    "tipo": "p",
+    "testo": "European suppliers and integrators have potential roles in components, deployment, maintenance and specialised applications. Manufacturers of complete robots face a different challenge: expanding Chinese capacity could intensify price competition, although the timing and extent remain uncertain."
+   },
+   {
+    "tipo": "h",
+    "testo": "Italy’s BionIT Labs Targets the Hand, Not the Whole Humanoid"
+   },
+   {
+    "tipo": "p",
+    "testo": "BionIT Labs offers a more specialised route into the humanoid market. The company, based in Soleto near Lecce, raised €6.7 million through a SAFE convertible instrument as part of its Series A, CDP Venture Capital announced on December 23."
+   },
+   {
+    "tipo": "p",
+    "testo": "The financing brings together existing backers and new investors, including Eureka! Venture SGR, RIF-T and three investors linked to industrial group Faro. A precision pick-and-place pilot is planned in Faro’s mechanical plants, providing a concrete setting in which to test the technology."
+   },
+   {
+    "tipo": "p",
+    "testo": "BionIT Labs enters robotics with experience in prosthetics. According to the announcement, its myoelectric Adam’s Hand is used by about 300 people across more than ten countries. The design uses one motor to drive four adaptive fingers."
+   },
+   {
+    "tipo": "p",
+    "testo": "Its robotics offering, Adam’s Hand Plus, was presented at IEEE Humanoids 2026 in Santa Clara for use with robotic arms and humanoids. The company reports technical evaluations with European humanoid manufacturers and a partnership with Tactile Robots for hospital logistics. An October memorandum with STMicroelectronics covers fingertip sensors and edge AI, while an arm version is expected at CES 2027."
+   },
+   {
+    "tipo": "p",
+    "testo": "These developments represent different stages of maturity. Prosthetic use is an existing application; evaluations, partnerships and a planned product appearance do not yet establish commercial adoption in humanoid robots. Nor does success in prosthetics automatically demonstrate industrial durability or manipulation performance."
+   },
+   {
+    "tipo": "p",
+    "testo": "Nevertheless, the strategy addresses a fundamental challenge: robots need hands that can grip reliably, withstand repeated use and be maintained economically. For Italian and European businesses, supplying a critical component may offer a viable market position without the cost and complexity of developing an entire humanoid."
+   },
+   {
+    "tipo": "p",
+    "testo": "The common thread across all three stories is that capability is becoming available in separate layers: planning software, manufactured platforms and specialised manipulation hardware. The next commercial test is whether those layers can work together reliably—and deliver enough useful work for customers to keep paying."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "The Robot Daily — Phancy Phai-E1, December 26, 2026",
+    "url": "https://therobotdaily.com/phancy-phai-e1-open-weights-robot-planner-libero-pro"
+   },
+   {
+    "testo": "The Robot Daily — UBTECH’s 5,000th Industrial Humanoid, December 26, 2026",
+    "url": "https://therobotdaily.com/ubtech-5000th-industrial-humanoid-walker-s3"
+   },
+   {
+    "testo": "CDP Venture Capital — BionIT Labs Financing Announcement, December 23, 2026",
+    "url": "https://www.cdpventurecapital.it/en/news.page?contentId=COM53168"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Good morning from Human Daily. This is today's episode, December twenty-seventh, twenty twenty-six. I'm Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And I'm Alan. Three very concrete signals: an open-source brain running on the robot itself, five thousand industrial humanoids off UBTECH's production lines, and Italian bionic hands receiving funding to make the leap from people to robots."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Let's start with technology. On December twenty-fifth, Phancy, the Chinese AI company formerly known as Four Paradigm, released Phai E one as open source. It's a four-billion-parameter planning model designed to run on the device, not in the cloud. To be clear: it doesn't control the motors directly. It reads camera images, instructions, and feedback from the execution system, breaks the task into steps, and assigns them to a vision-language-action model, a motion planner, or a skills library. If a step fails, it revises the plan instead of starting over."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The model is derived from Qwen three point five and, according to Phancy, was trained on more than one hundred thousand real-robot trajectories, plus simulated data. In company tests, adding it on top of an unchanged Pi zero point five raises the average success score on a benchmark called LIBERO Pro from zero point five three to zero point seven five. But on longer tasks it barely moves, from zero point four nine to zero point five zero. And there's no independent verification yet."
+   },
+   {
+    "voce": "Ada",
+    "testo": "That's precisely the lesson for business. The robot's brain may not be a single giant model, but separate, replaceable layers: one plans, another executes, and another oversees safety. For European tech startups and integrators, that means being able to experiment without building everything from scratch, but also having to check licenses, response times, and safeguards before using it on real machines. Over the next twelve months, the winners will be those who turn these open components into reliable systems, not those who collect demonstrations."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Our second story is industrial. On December twenty-sixth, UBTECH announced that its cumulative production had passed five thousand industrial humanoid robots. Unit number five thousand, a Walker S three, ran onto the stage in Liuzhou, while dozens of robots emerged from their crates on their own. The total, however, combines the Walker S series with the wheeled Cruzr S two and Cruzr Y one models. UBTECH hasn't said how many have been delivered, installed, or are still working at customer sites."
+   },
+   {
+    "voce": "Ada",
+    "testo": "The pace is still impressive. About a year ago, it reached unit one thousand. The Liuzhou factory, which started up in September twenty twenty-six, is designed for more than ten thousand units a year, about one every ten minutes at full capacity. The Walker S three claims fifty-one degrees of freedom, walking speeds of up to two meters per second, and batteries that can be swapped in thirty seconds for eight-hour shifts. Those are company specifications, not independent tests."
+   },
+   {
+    "voce": "Alan",
+    "testo": "For the market, this changes the question. It's no longer enough to ask whether a humanoid can walk. We need to ask how much an hour of useful work costs, how much downtime it has, who maintains it, and whether the customer orders more. China is building production capacity before demand has been fully demonstrated. For Europe, that's both a price threat and an opportunity: components, integration, safety, maintenance, and industry-specific applications can be worth as much as the robot's body."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our third story takes us to Italy. On December twenty-third, CDP Venture Capital announced that BionIT Labs, based in Soleto in the province of Lecce, had raised six point seven million euros through a convertible instrument as part of its Series A funding round. Joining existing shareholders, including CDP, Simest, and Sefea Impact, are Eureka Venture, RIF T, and investors linked to the Faro industrial group. A precision pick-and-place pilot project with Faro will begin at its mechanical manufacturing plants."
+   },
+   {
+    "voce": "Alan",
+    "testo": "At the heart of it is Adam's Hand, a myoelectric hand used daily by about three hundred people in more than ten countries. A single motor drives four fingers that adapt to the shape of objects: simple to control and built to last. The Plus version, for robotic arms and humanoids, debuted in December at IEEE Humanoids in Santa Clara. BionIT is exploring integration with European manufacturers and working with Tactile Robots on hospital logistics, while developing finger sensors and on-device vision processing with STMicroelectronics. A version mounted on a robotic arm is expected at CES in January twenty twenty-seven."
+   },
+   {
+    "voce": "Ada",
+    "testo": "This may be the story with the greatest potential for Italy. Hands are one of the bottlenecks in humanoid robotics: they have to grasp different objects without breaking them, thousands of times, and be quick to repair. If a technology developed for prosthetics becomes a standard robot component, Europe doesn't have to win only with the complete robot. It can win with critical parts, where precision, reliability, and trust matter more than spectacle."
+   },
+   {
+    "voce": "Alan",
+    "testo": "To recap: open, modular brains, accelerating Chinese production, and Italian components looking for their place in the value chain. The common thread is maturity. Fewer promised miracles, more questions about costs, safety, maintenance, and repeat orders."
+   },
+   {
+    "voce": "Ada",
+    "testo": "And that's exactly where opportunities open up for entrepreneurs. Understanding the humanoid revolution today means taking an active role in tomorrow's opportunities. Those who build reliable brains, bodies, and hands today won't be buying the revolution tomorrow: they'll be leading it. Thank you for listening to Human Daily. See you tomorrow."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-27-en.mp3",
+  "durata": "6:32"
+ },
+ "foto": "digest-foto/2026-12-27.webp",
+ "alt_it": "Una mano bionica tiene una piccola vite tra due dita in un laboratorio artigiano",
+ "alt_en": "A bionic hand holds a small screw between two fingers in a workshop"
+}

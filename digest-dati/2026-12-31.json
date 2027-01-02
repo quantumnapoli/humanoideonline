@@ -1,0 +1,363 @@
+{
+ "data": "2026-12-31",
+ "it": {
+  "titolo": "Robot, la sfida passa dalle demo al lavoro: Xiaomi prova le venti ore, Shanghai punta a quota 20.000",
+  "titolo_audio": "Venti ore di lavoro per Xiaomi, gara UBTECH e ventimila robot a Shanghai",
+  "sommario": "Xiaomi dichiara un test continuativo in fabbrica, UBTECH si aggiudica una gara da circa 244 milioni di yuan e Shanghai fissa nuovi obiettivi per il 2028. Tre segnali di un mercato che cerca applicazioni concrete, ma nel quale risultati aziendali, contratti e promesse restano misure diverse.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "Venti ore a piegare scatole sono meno spettacolari di un salto mortale, ma per chi gestisce una fabbrica possono contare molto di più. A una condizione: sapere quante volte il robot sbaglia, quanto intervento umano richiede e quanto costa mantenerlo al lavoro."
+   },
+   {
+    "tipo": "p",
+    "testo": "Le notizie che chiudono l’anno della robotica raccontano questo passaggio. Xiaomi presenta un modello generalista accompagnato da risultati operativi; UBTECH conquista una commessa che comprende macchine e infrastrutture; Shanghai indica una scala di adozione da raggiungere entro il 2028. Non sono ancora prove di una trasformazione compiuta. Sono tre modi diversi di provare a costruirla."
+   },
+   {
+    "tipo": "h",
+    "testo": "Xiaomi, venti ore in fabbrica non bastano a dimostrare la generalità"
+   },
+   {
+    "tipo": "p",
+    "testo": "Il 30 dicembre Xiaomi ha presentato Xiaomi-Robotics-2, un modello di base generalista per robot. Secondo l’azienda, lo stesso insieme di pesi, senza ulteriore addestramento specifico, ha permesso di completare oltre 200 compiti seguendo istruzioni in linguaggio naturale, in ambienti non incontrati durante l’addestramento."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il risultato più immediatamente leggibile arriva dalla fabbrica di veicoli elettrici: due robot avrebbero lavorato per venti ore consecutive, piegando complessivamente 3.294 scatole e correggendo in tempo reale disallineamenti, variazioni di attrito e parziali occlusioni della visuale."
+   },
+   {
+    "tipo": "p",
+    "testo": "A dare contesto alla dimostrazione è però un altro dato. In una valutazione su 48 compiti, ciascuno provato due volte, Xiaomi riporta un successo del 54,2% e un avanzamento medio del 78,1%. Sono indicatori distinti: procedere verso il completamento non equivale a concludere correttamente un’attività."
+   },
+   {
+    "tipo": "p",
+    "testo": "Questi risultati restano dichiarazioni aziendali, non verificate indipendentemente. Anche l’apertura del modello è, per ora, un impegno: Xiaomi prevede un rilascio open source e API, ma all’annuncio non erano disponibili né i pesi né una data di pubblicazione."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per imprese e sviluppatori, anche europei, l’opportunità potenziale sta nell’integrazione: adattare il sistema ai processi, raccogliere dati pertinenti, gestire sicurezza ed eccezioni. Prima di costruirvi un servizio commerciale, serviranno accesso effettivo al modello e verifiche su compiti ripetibili fuori dai test del produttore."
+   },
+   {
+    "tipo": "h",
+    "testo": "UBTECH, una commessa che compra anche dati e coordinamento"
+   },
+   {
+    "tipo": "p",
+    "testo": "A Yancheng, nel Jiangsu, l’avviso di aggiudicazione pubblicato il 29 dicembre assegna a UBTECH una gara da circa 244 milioni di yuan. Il committente è Yancheng Haishu Intelligent Technology e il periodo previsto per l’esecuzione è di 365 giorni."
+   },
+   {
+    "tipo": "p",
+    "testo": "La fornitura riguarda una base per scenari di intelligenza collettiva e non si limita agli umanoidi bipedi industriali. Comprende robot industriali su ruote di diverse categorie, robot per servizi commerciali e umanoidi dall’aspetto realistico, insieme a mani robotiche, pinze, sistemi di cambio batteria, terminali per la raccolta dati, simulazione e una piattaforma di coordinamento."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il valore industriale del progetto sta proprio in questa combinazione. Far lavorare una flotta richiede strumenti per assegnare attività, raccogliere informazioni e gestire la continuità operativa, non soltanto acquistare macchine."
+   },
+   {
+    "tipo": "p",
+    "testo": "Restano tuttavia informazioni decisive non pubblicate: numero dei robot, condizioni di accettazione e modalità di pagamento. L’aggiudicazione documenta quindi una commessa, non il suo completamento né la sua redditività."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per integratori e professionisti si apre uno spazio nella progettazione dei processi, nella manutenzione e nella misurazione delle prestazioni. A chiarire la consistenza del progetto saranno consegne, collaudi e possibilità di riutilizzare i dati prodotti."
+   },
+   {
+    "tipo": "h",
+    "testo": "Shanghai, l’obiettivo dei 20.000 robot deve trovare una misura"
+   },
+   {
+    "tipo": "p",
+    "testo": "Il piano per l’economia intelligente pubblicato da Shanghai il 29 dicembre punta a promuovere l’impiego di 20.000 robot di intelligenza artificiale incarnata in contesti reali entro il 2028. La categoria è più ampia di quella degli umanoidi: il numero non va dunque letto come un obiettivo riferito esclusivamente a robot dalle sembianze umane."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il programma indica inoltre agenti AI nell’85% dei settori chiave, oltre 3.000 imprese innovative e un’industria dell’intelligenza artificiale superiore a 850 miliardi di yuan. Tra gli ambiti pilota figurano manifattura, sanità, assistenza agli anziani e commercio, con interventi lungo la filiera tecnologica."
+   },
+   {
+    "tipo": "p",
+    "testo": "L’ambizione è chiara; il criterio di misurazione meno. Il piano non precisa che cosa costituisca «uso reale», quale sia la base di partenza o se i 20.000 robot rappresentino un totale cumulativo oppure unità aggiuntive. Sono obiettivi programmatici, non installazioni già realizzate."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per le imprese, una domanda orientata su scala urbana può favorire fornitori, integrazione e formazione. Per gli operatori europei, sicurezza, conformità e metriche credibili possono diventare elementi distintivi, purché collegati a prestazioni dimostrabili."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il filo comune delle tre notizie è la distanza da colmare tra capacità annunciata e lavoro utile. Xiaomi dovrà rendere verificabili e accessibili le proprie promesse tecnologiche; la commessa UBTECH dovrà tradursi in un sistema operativo; Shanghai dovrà dare una definizione misurabile ai propri traguardi. La prova decisiva non sarà quanti robot compariranno negli annunci, ma quante ore lavoreranno davvero, con quale affidabilità e con quale ritorno economico."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "Xiaomi Robotics — Presentazione ufficiale di Xiaomi-Robotics-2, 30 dicembre 2026",
+    "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+   },
+   {
+    "testo": "The Robotics Media — Xiaomi-Robotics-2 e il test di venti ore, 31 dicembre 2026",
+    "url": "https://theroboticsmedia.com/article/xiaomi-robotics-2-foundation-model-3294-bins-20-hours"
+   },
+   {
+    "testo": "The Robot Daily — La gara UBTECH a Yancheng, 30 dicembre 2026",
+    "url": "https://therobotdaily.com/ubtech-yancheng-244-million-yuan-humanoid-cluster-tender"
+   },
+   {
+    "testo": "RobotHOT — La commessa UBTECH da 244 milioni di yuan, 29 dicembre 2026",
+    "url": "https://www.robothot.com/ubtech-wins-rmb244-mln-humanoid-robot-contract-in-yancheng"
+   },
+   {
+    "testo": "Robotics News Global — Gli obiettivi di Shanghai per la robotica entro il 2028",
+    "url": "https://roboticsnewsglobal.com/news/2026/12/shanghai-targets-use-20000-embodied-ai-robots/"
+   },
+   {
+    "testo": "TechTimes — Il piano di Shanghai e la definizione di «uso reale», 30 dicembre 2026",
+    "url": "https://www.techtimes.com/articles/333158/20261230/shanghai-releases-plan-20000-robots-real-world-use-never-defines-use.htm"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Buongiorno da Human Daily! Questa è la puntata di oggi, trentuno dicembre duemilaventisei, e io sono Ada!"
+   },
+   {
+    "voce": "Alan",
+    "testo": "E io sono Alan! Oggi abbiamo un cervello robotico che lavora venti ore di fila, una gara da duecentoquarantaquattro milioni di yuan e una città che vuole ventimila robot in uso reale. Pronti? Si parte!"
+   },
+   {
+    "voce": "Ada",
+    "testo": "Prima notizia, la tecnologia. Il trenta dicembre Xiaomi ha presentato Xiaomi-Robotics-2, un nuovo modello di base generalista per robot. Secondo l'azienda, con un unico insieme di pesi e senza addestramento aggiuntivo specifico, ha completato più di duecento compiti in ambienti mai incontrati durante l'addestramento, seguendo istruzioni in linguaggio naturale: manipolare oggetti deformabili, usare strumenti e azionare oggetti articolati."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E poi è uscito dal laboratorio. Nella fabbrica di veicoli elettrici di Xiaomi, due robot guidati dal modello hanno lavorato in autonomia per venti ore consecutive alla stazione di piegatura delle scatole, piegandone insieme tremiladuecentonovantaquattro. Xiaomi dice che il sistema corregge in tempo reale la traiettoria quando una scatola arriva disallineata, quando cambia l'attrito o quando la visuale è parzialmente bloccata."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Attenzione però ai numeri completi. In un test con quarantotto compiti, ciascuno provato due volte, il successo è stato del cinquantaquattro virgola due per cento, con un avanzamento medio del settantotto virgola uno per cento. È un progresso importante verso robot che si adattano, ma non è ancora affidabilità da linea di produzione senza supervisione. E sono risultati dichiarati da Xiaomi, non una verifica indipendente."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Xiaomi prevede di rendere il modello open source e di offrirlo tramite interfacce di programmazione, ma al momento dell'annuncio pesi e data di rilascio non erano disponibili. Per imprenditori e sviluppatori europei l'opportunità è chiara: se questi cervelli diventano accessibili, il valore si sposta su integrazione, dati di settore, sicurezza e servizi. Nei prossimi dodici mesi la domanda decisiva sarà: chi riesce a trasformare un modello generalista in un compito pagato, ripetibile e misurabile?"
+   },
+   {
+    "voce": "Ada",
+    "testo": "Seconda notizia, industria e contratti. Il ventinove dicembre è stato pubblicato l'esito di una gara a Yancheng, nella provincia cinese del Jiangsu: UBTECH l'ha vinta con un'offerta di circa duecentoquarantaquattro milioni di yuan, circa trentacinque milioni di dollari, per allestire una base di scenari di intelligenza collettiva. Il committente è Yancheng Haishu Intelligent Technology e il periodo di esecuzione è di trecentosessantacinque giorni."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Non è un semplice ordine di robot. La flotta prevista mescola umanoidi bipedi industriali, robot industriali su ruote pesanti e medi, robot di servizio commerciale e umanoidi molto realistici. Intorno ci sono mani destre, pinze, stazioni di cambio batteria, terminali per raccogliere ed etichettare dati, postazioni di simulazione e una piattaforma per coordinare l'intero gruppo."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Questo ci dice che cosa stanno comprando davvero molti enti pubblici cinesi: non solo macchine, ma un'infrastruttura dove i robot generano dati, vengono testati e imparano a lavorare insieme. Il numero di robot, i tempi di accettazione e le condizioni di pagamento non sono stati pubblicati, quindi dividere il valore per il prezzo di un singolo modello sarebbe un'invenzione."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Per le aziende europee la lezione è strategica. Il mercato iniziale degli umanoidi non sarà fatto solo di vendite al cliente finale, ma di basi dati, scenari applicativi e piattaforme di coordinamento. Chi sa progettare il processo, misurare i risultati e garantire manutenzione può entrare nella catena del valore anche senza costruire il robot. Nei prossimi ventiquattro mesi conteranno consegne a lotti, collaudi e dati davvero riutilizzabili."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Terza notizia, la scala. Il ventinove dicembre Shanghai ha pubblicato un piano per l'economia intelligente con un obiettivo forte: promuovere l'uso di ventimila robot di intelligenza artificiale incarnata in contesti reali entro il duemilaventotto. Nello stesso piano ci sono agenti di intelligenza artificiale nell'ottantacinque per cento dei settori chiave, più di tremila nuove imprese innovative e un'industria dell'intelligenza artificiale sopra gli ottocentocinquanta miliardi di yuan."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il piano indica anche dove sperimentare: manifattura intelligente, sanità e assistenza agli anziani, commercio al dettaglio. E chiede lavoro su modelli incarnati, sistemi operativi, chip, batterie ad alte prestazioni, moduli articolari e mani destre. È una politica industriale completa, non un annuncio isolato."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Ma qui serve precisione. Il piano non definisce che cosa significhi uso reale, non dice come conterà i robot, non fornisce una base di partenza e non chiarisce se ventimila sia un totale cumulativo o un numero aggiuntivo. Inoltre parla di robot di intelligenza artificiale incarnata, una categoria più ampia degli umanoidi: non tutti avranno due gambe e due braccia."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Proprio per questo l'opportunità per l'Europa è doppia. Da un lato, una città che crea domanda reale accelera fornitori, integratori e formazione. Dall'altro, chi costruisce metriche credibili, sicurezza e conformità può distinguersi quando i numeri promozionali non bastano più. Nei prossimi dodici o ventiquattro mesi, la competizione non sarà solo su quanti robot si annunciano, ma su quanti lavorano davvero, per quante ore e con quale ritorno economico."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Riassumiamo. Xiaomi mostra un modello che dura venti ore ma riesce in poco più di metà dei compiti nuovi. UBTECH vince una base dove robot e dati crescono insieme. Shanghai fissa un obiettivo di ventimila robot in uso reale, senza ancora definire la misura."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il filo è uno solo: la rivoluzione degli umanoidi entra nella fase delle prove lunghe, dei contratti infrastrutturali e dei conti da verificare."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Comprendere oggi la rivoluzione degli umanoidi significa essere protagonisti delle opportunità di domani."
+   },
+   {
+    "voce": "Alan",
+    "testo": "A domani, con Human Daily!"
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-31.mp3",
+  "durata": "6:57"
+ },
+ "en": {
+  "titolo": "Beyond the Demo: Xiaomi’s 20-Hour Run and China’s Push to Put Robots to Work",
+  "titolo_audio": "Twenty hours of work for Xiaomi, a UBTECH tender and twenty thousand robots in Shanghai",
+  "sommario": "Xiaomi reports a 20-hour factory trial, UBTECH secures a roughly 244 million yuan contract, and Shanghai targets 20,000 embodied AI robots in real-world settings by 2028. Together, they point toward a more demanding test for robotics: sustained work, measurable performance and customers willing to pay.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "A robot completing a task is a demonstration. A robot repeating useful work through changing conditions is a business proposition. The distance between the two is becoming the central question for humanoid and embodied AI robotics."
+   },
+   {
+    "tipo": "p",
+    "testo": "Three announcements at the close of 2026 bring that question into focus. Xiaomi is presenting evidence of longer-running autonomous operation. UBTECH has won a contract covering robots and the infrastructure around them. Shanghai is setting deployment ambitions at city scale. But company-reported results, procurement awards and policy targets are different kinds of evidence—and none should be mistaken for proven economic returns."
+   },
+   {
+    "tipo": "h",
+    "testo": "Xiaomi’s endurance claim comes with a revealing success rate"
+   },
+   {
+    "tipo": "p",
+    "testo": "Xiaomi unveiled Xiaomi-Robotics-2 on December 30, describing it as a generalist robot foundation model capable of performing more than 200 tasks in environments not seen during training. According to the company, the system followed natural-language instructions using a single set of model weights, without task-specific fine-tuning."
+   },
+   {
+    "tipo": "p",
+    "testo": "Its most striking reported trial took place at Xiaomi’s electric-vehicle factory. Two robots worked for 20 consecutive hours and collectively folded 3,294 boxes, adjusting to misalignment, changing friction and partial occlusion."
+   },
+   {
+    "tipo": "p",
+    "testo": "Those results are company-reported and have not been independently verified. A separate evaluation also provides an important counterweight to the endurance headline: across 48 tasks tested twice, Xiaomi reported a 54.2% success rate and average task progress of 78.1%. Making substantial progress is not the same as completing a job, especially where an unfinished task requires human intervention."
+   },
+   {
+    "tipo": "p",
+    "testo": "The significance lies in putting duration and completion metrics alongside demonstrations. For prospective customers, the next questions concern intervention frequency, output quality, downtime and cost per completed task."
+   },
+   {
+    "tipo": "p",
+    "testo": "Xiaomi says it plans an open-source release and API access, but model weights and a release date were unavailable at the announcement. For European developers and entrepreneurs, accessible models could create opportunities in integration, sector-specific data and safety engineering. That opportunity remains conditional on access—and on converting broad capabilities into repeatable, paid work."
+   },
+   {
+    "tipo": "h",
+    "testo": "UBTECH’s Yancheng contract buys more than robots"
+   },
+   {
+    "tipo": "p",
+    "testo": "An award notice published on December 29 named UBTECH as the winner of a roughly 244 million yuan contract, approximately $35 million, for a swarm-intelligence scenario base in Yancheng, Jiangsu. The buyer is Yancheng Haishu Intelligent Technology, and the stated performance period is 365 days."
+   },
+   {
+    "tipo": "p",
+    "testo": "The scope extends well beyond a fleet of humanoids. It includes industrial bipedal humanoids, heavy and medium wheeled industrial robots, commercial service robots and lifelike humanoids. Dexterous hands, grippers, battery-swapping equipment, data terminals, simulation and a coordination platform are also included."
+   },
+   {
+    "tipo": "p",
+    "testo": "That mix matters. It suggests a procurement approach built around operating environments, data and coordination rather than a single robot design. A functioning multi-robot installation requires workflows, maintenance and software capable of managing different machines—not merely hardware delivery."
+   },
+   {
+    "tipo": "p",
+    "testo": "The award nevertheless leaves important commercial questions unanswered. Robot quantities, the acceptance schedule and payment terms were not disclosed in the supplied reporting. The contract value therefore cannot establish a per-robot price or show how quickly the installation will become operational."
+   },
+   {
+    "tipo": "p",
+    "testo": "For integrators and professional service providers, the potential market includes process design, performance measurement, maintenance and platform integration. Over the next 12 to 24 months, deliveries and acceptance tests will provide stronger evidence than the award alone of whether the base becomes a productive operating environment or primarily a demonstration facility."
+   },
+   {
+    "tipo": "h",
+    "testo": "Shanghai sets a deployment target—and leaves “use” undefined"
+   },
+   {
+    "tipo": "p",
+    "testo": "Shanghai’s intelligent-economy plan, published on December 29, calls for promoting 20,000 embodied AI robots in real-world settings by 2028. The category is broader than humanoids, making it misleading to read the target as a commitment to deploy 20,000 human-shaped machines."
+   },
+   {
+    "tipo": "p",
+    "testo": "The plan also targets AI agents in 85% of key sectors, more than 3,000 innovative companies and an AI industry exceeding 850 billion yuan. Proposed pilot settings include smart manufacturing, healthcare and elder care, and retail, alongside development work spanning models, operating systems, chips, batteries, joint modules and dexterous hands."
+   },
+   {
+    "tipo": "p",
+    "testo": "These are policy ambitions, not deployment results. The supplied reporting identifies no definition of “real-world use,” counting method or baseline, and does not clarify whether the robot target is cumulative or additional."
+   },
+   {
+    "tipo": "p",
+    "testo": "Those omissions will matter when progress is assessed. A robot installed for a limited pilot and one operating routinely in a productive workflow may both count as deployed, while delivering very different value."
+   },
+   {
+    "tipo": "p",
+    "testo": "For businesses, Shanghai’s ambitions signal potential demand across the supply chain. European firms may find openings in measurement, safety and compliance, as well as integration. But investment decisions will require clearer evidence of operating hours, customer acceptance and economic return."
+   },
+   {
+    "tipo": "p",
+    "testo": "The common thread is a shift from what robots can demonstrate to what organisations can reliably operate. Xiaomi offers performance claims to scrutinise, UBTECH a contract whose execution can be tracked, and Shanghai targets whose definitions need sharpening. The next test is not simply how many robots appear, but how much useful work they consistently complete."
+   }
+  ],
+  "fonti": [],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Good morning from Human Daily! This is today's episode, December thirty-first, twenty twenty-six, and I am Ada!"
+   },
+   {
+    "voce": "Alan",
+    "testo": "And I am Alan! Today, we've got a robotic brain that works for twenty hours straight, a tender worth two hundred and forty-four million yuan, and a city aiming to put twenty thousand robots to work in real-world settings. Ready? Let's go!"
+   },
+   {
+    "voce": "Ada",
+    "testo": "First up, technology. On December thirtieth, Xiaomi unveiled Xiaomi-Robotics-Two, a new general-purpose foundation model for robots. According to the company, using a single set of weights and no additional task-specific training, it completed more than two hundred tasks in environments it had never encountered during training, following natural-language instructions: handling deformable objects, using tools, and operating objects with moving joints."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And then it left the lab. At Xiaomi's electric vehicle factory, two robots powered by the model worked autonomously for twenty consecutive hours at the box-folding station, folding a combined three thousand two hundred and ninety-four boxes. Xiaomi says the system adjusts its trajectory in real time when a box arrives out of alignment, when friction changes, or when its view is partially blocked."
+   },
+   {
+    "voce": "Ada",
+    "testo": "But let's look at the full figures. In a test covering forty-eight tasks, each attempted twice, the success rate was fifty-four point two percent, with average task progress of seventy-eight point one percent. That's an important step toward robots that can adapt, but it's not yet the level of reliability needed for an unsupervised production line. And these are results reported by Xiaomi, not independently verified findings."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Xiaomi plans to make the model open source and offer access through application programming interfaces, but at the time of the announcement, neither the weights nor a release date were available. For European entrepreneurs and developers, the opportunity is clear: if these brains become accessible, the value shifts to integration, industry-specific data, safety, and services. Over the next twelve months, the key question will be: who can turn a general-purpose model into a paid, repeatable, measurable task?"
+   },
+   {
+    "voce": "Ada",
+    "testo": "Second story, industry and contracts. On December twenty-ninth, the result of a tender in Yancheng, in China's Jiangsu province, was published. UBTECH won with a bid of around two hundred and forty-four million yuan, roughly thirty-five million dollars, to build a facility for collective intelligence scenarios. The client is Yancheng Haishu Intelligent Technology, and the contract period is three hundred and sixty-five days."
+   },
+   {
+    "voce": "Alan",
+    "testo": "This isn't just an order for robots. The planned fleet combines industrial bipedal humanoids, heavy- and medium-duty wheeled industrial robots, commercial service robots, and highly lifelike humanoids. Supporting them are dexterous hands, grippers, battery-swapping stations, terminals for collecting and labeling data, simulation workstations, and a platform to coordinate the entire group."
+   },
+   {
+    "voce": "Ada",
+    "testo": "This tells us what many Chinese public bodies are really buying: not just machines, but infrastructure where robots generate data, undergo testing, and learn to work together. The number of robots, the acceptance schedule, and the payment terms haven't been published, so dividing the contract value by the price of a single model would be pure guesswork."
+   },
+   {
+    "voce": "Alan",
+    "testo": "For European companies, the lesson is strategic. The early humanoid market won't be just about sales to end customers. It will also be about datasets, application scenarios, and coordination platforms. Companies that can design workflows, measure results, and provide maintenance can join the value chain without building the robot itself. Over the next twenty-four months, what will matter is batch deliveries, acceptance testing, and genuinely reusable data."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Third story, scale. On December twenty-ninth, Shanghai published a plan for the intelligent economy with an ambitious target: to promote the use of twenty thousand embodied artificial intelligence robots in real-world settings by twenty twenty-eight. The same plan calls for artificial intelligence agents in eighty-five percent of key sectors, more than three thousand new innovative companies, and an artificial intelligence industry worth more than eight hundred and fifty billion yuan."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The plan also identifies where trials should take place: smart manufacturing, healthcare and elder care, and retail. And it calls for work on embodied models, operating systems, chips, high-performance batteries, joint modules, and dexterous hands. This is a comprehensive industrial policy, not a standalone announcement."
+   },
+   {
+    "voce": "Ada",
+    "testo": "But we need to be precise here. The plan doesn't define real-world use, explain how the robots will be counted, provide a baseline, or clarify whether twenty thousand is a cumulative total or an additional number. It also refers to embodied artificial intelligence robots, a broader category than humanoids: not all of them will have two legs and two arms."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And that's exactly why the opportunity for Europe is twofold. On one hand, a city creating real demand accelerates the development of suppliers, integrators, and training. On the other, companies that deliver credible metrics, safety, and compliance can stand out when promotional figures are no longer enough. Over the next twelve to twenty-four months, competition won't just be about how many robots are announced, but how many actually work, for how many hours, and with what financial return."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Let's recap. Xiaomi demonstrates a model that runs for twenty hours but succeeds at just over half of the new tasks. UBTECH wins a contract for a facility where robots and data develop together. Shanghai sets a target of twenty thousand robots in real-world use, without yet defining how that will be measured."
+   },
+   {
+    "voce": "Alan",
+    "testo": "There's one common thread: the humanoid revolution is entering the era of extended trials, infrastructure contracts, and numbers that need checking."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Understanding the humanoid revolution today means taking a leading role in tomorrow's opportunities."
+   },
+   {
+    "voce": "Alan",
+    "testo": "See you tomorrow on Human Daily!"
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-31-en.mp3",
+  "durata": "6:47"
+ },
+ "foto": "digest-foto/2026-12-31.webp",
+ "alt_it": "Un robot umanoide piega scatole di cartone in un magazzino di notte",
+ "alt_en": "A humanoid robot folds cardboard boxes in a warehouse at night"
+}

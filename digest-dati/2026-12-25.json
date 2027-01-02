@@ -1,0 +1,375 @@
+{
+ "data": "2026-12-25",
+ "it": {
+  "titolo": "Umanoidi, la sfida entra in fabbrica: chip su misura, prove nell’auto e fondi per l’adozione",
+  "titolo_audio": "Chip giapponesi per umanoidi, Unitree in linea auto e Israele porta i robot in fabbrica",
+  "sommario": "Renesas e Atom studiano semiconduttori dedicati, Unitree presenta un’applicazione negli interni auto e Israele prepara sperimentazioni industriali. Tre segnali di un settore che cerca risultati produttivi, ma deve ancora dimostrare affidabilità e convenienza.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "Il futuro dei robot umanoidi si misura anche lontano dalle dimostrazioni spettacolari: nella presa su un poggiatesta, nei consumi di un motore, nelle ore di lavoro senza interruzioni. È su questo terreno che si incontrano tre notizie arrivate da Giappone, Cina e Israele: progettare i componenti, sperimentare le applicazioni e aiutare le imprese a introdurle."
+   },
+   {
+    "tipo": "p",
+    "testo": "Gli annunci raccontano un avvicinamento alla produzione industriale, non un’automazione già risolta. Un memorandum non equivale a un ordine, una prova in fabbrica non dimostra la sostenibilità economica su larga scala e un programma pubblico deve ancora tradursi in installazioni e risultati misurabili."
+   },
+   {
+    "tipo": "h",
+    "testo": "Renesas e Atom: l’umanoide si progetta anche nel silicio"
+   },
+   {
+    "tipo": "p",
+    "testo": "Renesas Electronics e la startup Atom hanno annunciato un memorandum per sviluppare insieme semiconduttori destinati ai robot umanoidi. Secondo Reuters, l’intesa comunicata il 24 dicembre comprende anche lo studio dell’impiego dei robot Atom negli stabilimenti di chip Renesas, per attività come il trasporto dei materiali e l’ispezione degli impianti."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il perimetro tecnologico include calcolo per l’intelligenza artificiale, controllo dei motori, sensori e gestione dell’energia. Atom contribuirà con i requisiti dei propri robot e i riscontri delle sperimentazioni; Renesas porterà le competenze in microcontrollori, processori embedded e semiconduttori di potenza."
+   },
+   {
+    "tipo": "p",
+    "testo": "Non sono stati resi noti termini finanziari, ordini o date di produzione. È dunque una collaborazione di studio e sviluppo, non un contratto di fornitura già acquisito."
+   },
+   {
+    "tipo": "p",
+    "testo": "La distinzione conta anche davanti alle ambizioni di Atom, fondata nel novembre 2025: la società indica obiettivi di 200 robot nell’anno fiscale 2027, 10.000 nel 2030 e un milione nel 2040. Sono traguardi dichiarati dall’azienda, non previsioni indipendenti né capacità produttiva dimostrata."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il valore industriale dell’accordo sta nel collegamento tra chi progetta il robot, chi realizza i chip e un possibile ambiente di prova. Consumi, controllo motorio e integrazione dei sensori incidono su autonomia, affidabilità e costi. Per i fornitori italiani ed europei, questo apre uno spazio potenziale nei componenti, nella sensoristica e nei servizi di integrazione e collaudo. Il passaggio decisivo sarà capire se nasceranno prodotti utilizzabili anche da altri costruttori, oltre alla collaborazione con Atom."
+   },
+   {
+    "tipo": "h",
+    "testo": "Unitree nell’auto: il banco di prova è il turno di lavoro"
+   },
+   {
+    "tipo": "p",
+    "testo": "Unitree ha annunciato il 23 dicembre l’impiego del G1-D presso un fornitore di interni automobilistici non identificato. Il robot carica e scarica sedili, poggiatesta e braccioli: operazioni concrete, nelle quali forma dei pezzi, presa e allineamento possono rendere complessa l’automazione."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il G1-D non ha gambe: utilizza due bracci montati su una colonna sollevabile. Ogni braccio dispone di sette gradi di libertà e può adottare una pinza a due dita oppure una mano articolata intercambiabile."
+   },
+   {
+    "tipo": "p",
+    "testo": "Secondo la descrizione riportata da The Robotics Media, il controllo combina due livelli. Un “Code Agent” genera programmi riutilizzabili per sequenze operative, verifiche di posizione e nuovi tentativi dopo un errore; il modello di intelligenza artificiale incorporata gestisce invece presa e allineamento in tempo reale. L’azienda sostiene che adattarsi a un nuovo componente richiederebbe una quantità limitata di dati aggiuntivi sulle azioni principali: una capacità da verificare nelle diverse condizioni produttive."
+   },
+   {
+    "tipo": "p",
+    "testo": "Unitree dichiara prestazioni sostanzialmente compatibili con i requisiti delle postazioni provate, ma riconosce che efficienza di esecuzione e stabilità nel lungo periodo devono migliorare. Non sono pubblicati tempi di ciclo, tassi di successo o numero di robot impiegati. Il caso va quindi letto come un pilota supervisionato, non come la dimostrazione di una linea autonoma senza presidio."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per i fornitori automotive, soprattutto quelli che gestiscono molte varianti e lotti variabili, l’interesse è nella possibilità di cambiare lavorazione senza riprogettare ogni volta un’automazione rigida. Per integratori e professionisti del software, il lavoro riguarda addestramento, cambio formato e monitoraggio. A determinare la replicabilità saranno però disponibilità operativa, difetti e tempi di ciclo misurati su turni interi."
+   },
+   {
+    "tipo": "h",
+    "testo": "Israele finanzia l’introduzione, non l’acquisto dei robot"
+   },
+   {
+    "tipo": "p",
+    "testo": "Il Ministero dell’Economia e dell’Industria israeliano ha presentato un piano con un investimento iniziale superiore a 50 milioni di shekel. Il programma prevede prove con umanoidi in otto-dieci fabbriche del nord nella seconda metà del 2027 e, parallelamente, sostegno all’intelligenza artificiale e all’automazione per circa 200 stabilimenti."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il contesto è una carenza di circa 15.000 lavoratori nella manifattura, secondo il ministero. Il percorso più ampio di supporto all’automazione parte da un pilota già attivo in circa dieci fabbriche: non va confuso con la futura sperimentazione degli umanoidi."
+   },
+   {
+    "tipo": "p",
+    "testo": "Secondo la stampa israeliana citata nelle fonti, le imprese selezionate dovrebbero acquistare autonomamente il proprio robot, mentre lo Stato cofinanzierebbe consulenza, formazione e implementazione. Tra i settori indicati figurano alimentare, mobili ed elettronica. Ripartizione dei fondi e condizioni del bando non sono ancora pubblicate."
+   },
+   {
+    "tipo": "p",
+    "testo": "È questo il punto di interesse anche per l’Italia: intervenire sulle competenze e sull’integrazione, anziché limitarsi a sostenere l’acquisto di macchine. Un robot richiede processi adeguati, tecnici preparati e manutenzione; il prezzo dell’hardware è soltanto una parte del progetto."
+   },
+   {
+    "tipo": "p",
+    "testo": "La selezione degli stabilimenti e l’avvio previsto nel 2027 saranno i primi passaggi da osservare. Poi serviranno risultati confrontabili e indicazioni su un’eventuale estensione."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il filo comune delle tre iniziative è il passaggio dalla macchina dimostrativa al sistema industriale. Chip, software e formazione sono parti della stessa sfida. Per imprenditori e professionisti, la domanda utile non è soltanto che cosa sappia fare un umanoide, ma con quale continuità, a quale costo e con quanto supporto umano."
+   }
+  ],
+  "fonti": [],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Buongiorno da Human Daily. Questa è la puntata di oggi, venticinque dicembre duemilaventisei. Io sono Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E io sono Alan. Tre notizie che raccontano la stessa svolta da tre punti di vista diversi: in Giappone nascono chip pensati per gli umanoidi, in Cina un robot Unitree lavora su una linea di componenti auto, e Israele prepara un piano pubblico per portare gli umanoidi nelle fabbriche del nord."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Partiamo dalla tecnologia. Il ventiquattro dicembre Renesas Electronics e la startup Atom, entrambe di Tokyo, hanno annunciato un accordo per sviluppare insieme semiconduttori per robot umanoidi e per studiare l'uso dei robot di Atom nelle fabbriche di chip di Renesas."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Non è un ordine di acquisto e non ci sono termini finanziari resi noti. È un memorandum: si studieranno chip per il calcolo dell'intelligenza artificiale, il controllo dei motori, i sensori e la gestione dell'energia, con l'obiettivo di migliorare prestazioni, efficienza e affidabilità. Atom fornirà requisiti tecnici e riscontri dai test."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Il punto interessante è chi sono i due partner. Atom è nata nel novembre duemilaventicinque, costruisce un umanoide bipede con due braccia e il modello di intelligenza artificiale fisica che lo comanda, e dichiara obiettivi ambiziosi: duecento robot nell'anno fiscale duemilaventisette, diecimila nel duemilatrenta e un milione nel duemilaquaranta. Sono obiettivi dell'azienda, non previsioni verificate."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E Renesas porta la competenza sui chip e, potenzialmente, una fabbrica dove provarli, per trasportare materiali e ispezionare impianti. Per il mercato il segnale è chiaro: la competizione si sposta dentro la macchina. Chi controlla silicio, controllo dei motori e consumi controlla costi e autonomia. Per le imprese europee e italiane l'opportunità è nella filiera: componenti, sensori, integrazione e test, prima che gli standard si chiudano intorno a pochi fornitori."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Seconda notizia, sul fronte industriale. Il ventitré dicembre Unitree ha detto che il suo G1-D, un umanoide a due braccia senza gambe, montato su una colonna sollevabile, sta caricando e scaricando pezzi presso un fornitore di interni auto non nominato: sedili, poggiatesta e braccioli."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Ogni braccio ha sette gradi di libertà, può montare una pinza a due dita o una mano abile, e lavora da terra fino a due metri di altezza. La parte più nuova è il controllo a due livelli: un agente software scrive la sequenza del lavoro, i controlli di posizione e le regole per riprovare, mentre il modello di intelligenza artificiale incorporata gestisce presa e allineamento in tempo reale, correggendo il polso e verificando la forza della pinza."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Unitree dice che precisione, velocità e durata hanno sostanzialmente soddisfatto i requisiti delle postazioni provate, e che per un nuovo tipo di pezzo serve solo una piccola quantità di nuovi dati sulle azioni chiave. Ma, con una sincerità rara, ammette anche che efficienza di esecuzione e stabilità nel lungo periodo devono ancora migliorare."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E non ha pubblicato tempi di ciclo, percentuale di successo, numero di robot né nome del cliente. Quindi è un progetto pilota credibile, non ancora una linea senza supervisione. La lezione per imprenditori e investitori è proprio questa: il valore non è nella dimostrazione, è nel cambio formato rapido e nei numeri di un turno intero. Nei prossimi dodici o ventiquattro mesi vincerà chi pubblica tempi di funzionamento e difetti, non solo video."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Terza notizia, quella con più potenziale di trasformazione. Israele ha presentato un piano per portare robot umanoidi sulle linee di produzione del nord del Paese, con un investimento iniziale di oltre cinquanta milioni di shekel, circa quindici milioni di dollari."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il programma, annunciato il ventitré dicembre e riportato il ventiquattro, dovrebbe partire nella seconda metà del duemilaventisette in otto o dieci fabbriche, scelte con un bando atteso a breve. In parallelo, circa duecento fabbriche saranno aiutate ad adottare intelligenza artificiale e automazione, partendo da un progetto pilota già attivo in una decina di stabilimenti."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Il contesto è una carenza di circa quindicimila lavoratori nella manifattura, secondo il ministero dell'Economia e dell'Industria. Secondo la stampa israeliana, lo Stato non comprerà i robot: ogni fabbrica selezionata ne installerà uno finanziandolo in proprio, mentre il ministero aiuterà a pagare consulenza, formazione e implementazione. I settori citati sono alimentare, mobili ed elettronica."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Qui il modello è replicabile e interessa anche l'Italia: soldi pubblici non per comprare robot a pioggia, ma per ridurre il rischio di adozione, formare dirigenti e tecnici e creare un banco di prova locale per integratori, visione artificiale e software di addestramento. Il rischio, altrettanto chiaro, è che dieci robot restino una vetrina se dopo il duemilaventisette non arrivano risultati misurati e una seconda fase finanziata."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Ricapitoliamo. Renesas e Atom dicono che il cervello e i muscoli degli umanoidi avranno chip dedicati. Unitree mostra un progetto pilota vero in fabbrica, ma ammette i limiti di efficienza e stabilità. Israele trasforma la carenza di manodopera in politica industriale, con poche fabbriche pilota e duecento imprese accompagnate verso l'intelligenza artificiale."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il filo comune è la maturità: meno promesse, più filiera, più prove sul campo, più incentivi a chi adotta. Chi costruisce competenze oggi, tra componenti, integrazione e formazione, sarà pronto quando i progetti pilota diventeranno ordini."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Grazie per aver ascoltato Human Daily. A domani, con Ada e Alan, per continuare a capire oggi la rivoluzione degli umanoidi ed essere protagonisti delle opportunità di domani."
+   },
+   {
+    "voce": "",
+    "testo": "Frase finale: Meno promesse, più filiera, più prove sul campo: chi costruisce competenze oggi sarà pronto quando i piloti diventeranno ordini."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-25.mp3",
+  "durata": "6:50"
+ },
+ "en": {
+  "titolo": "Humanoid Robots Face the Factory Test: Chips, Auto Parts and the Cost of Adoption",
+  "titolo_audio": "Japanese chips for humanoids, Unitree on the auto line and Israel brings robots to factories",
+  "sommario": "Japan’s Renesas and Atom are exploring dedicated robot chips, Unitree is testing automotive production work, and Israel is preparing publicly supported factory pilots. Together, the initiatives shift attention from impressive demonstrations to the harder questions of reliability, integration and return on investment.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "A humanoid robot does not need to walk across a stage to make industrial progress. It may need better motor-control chips, a reliable grip on an automotive headrest—or a factory team trained to keep it working through a shift."
+   },
+   {
+    "tipo": "p",
+    "testo": "Three developments reported this week highlight those less spectacular but commercially important requirements. In Japan, a semiconductor manufacturer and a robotics startup are looking at designing chips together. Unitree is putting a dual-arm machine through automotive component-handling tasks. In Israel, a government programme aims to help manufacturers introduce humanoids alongside broader AI and automation support."
+   },
+   {
+    "tipo": "p",
+    "testo": "None yet establishes a proven model for large-scale deployment. Each, however, addresses a different obstacle between a robot demonstration and a productive factory installation."
+   },
+   {
+    "tipo": "h",
+    "testo": "Renesas and Atom Move the Competition Inside the Robot"
+   },
+   {
+    "tipo": "p",
+    "testo": "Renesas Electronics and Tokyo robotics startup Atom announced a memorandum on December 24 to jointly develop semiconductors for humanoid robots, according to Reuters. They will also explore using Atom’s machines in Renesas semiconductor factories for tasks including material transport and equipment inspection."
+   },
+   {
+    "tipo": "p",
+    "testo": "The proposed work covers AI processing, motor control, sensors and power management. Atom would contribute operating requirements and testing feedback, while Renesas brings expertise in microcontrollers, embedded processors and power chips."
+   },
+   {
+    "tipo": "p",
+    "testo": "That combination matters because industrial performance depends on more than an AI model’s capabilities. Control electronics and power consumption influence how precisely a robot moves, how long it operates and how much it costs to run. Testing in a chipmaker’s own facilities could also give development teams feedback from a demanding industrial environment."
+   },
+   {
+    "tipo": "p",
+    "testo": "The agreement nevertheless remains preliminary. No financial terms, production date or order were disclosed. It is a development framework, not a supply contract or confirmation that robots are already operating in Renesas factories."
+   },
+   {
+    "tipo": "p",
+    "testo": "Atom, founded in November 2025, is developing a two-armed bipedal humanoid and the physical AI model that controls it. Its stated production targets—200 robots in fiscal 2027, 10,000 in 2030 and one million in 2040—are company ambitions, not demonstrated capacity or independently verified forecasts."
+   },
+   {
+    "tipo": "p",
+    "testo": "For European and Italian component suppliers, the potential opening is in sensors, electronics, integration and testing. The commercial question is whether the collaboration eventually produces components that can serve multiple robot manufacturers, rather than remaining a development effort for one platform."
+   },
+   {
+    "tipo": "h",
+    "testo": "Unitree’s Auto Pilot Puts Flexibility Ahead of Walking"
+   },
+   {
+    "tipo": "p",
+    "testo": "Unitree’s latest automotive application illustrates a practical compromise: a humanoid-style machine does not necessarily need legs to be useful."
+   },
+   {
+    "tipo": "p",
+    "testo": "According to coverage of the company’s December 23 announcement, the G1-D is loading and unloading seats, headrests and armrests at an unnamed automotive interior supplier. Its two arms sit on a lifting column, with a reported vertical range of zero to two metres. Each arm has seven degrees of freedom and can use a two-finger gripper or a dexterous hand."
+   },
+   {
+    "tipo": "p",
+    "testo": "Unitree describes a two-layer control system. A “Code Agent” generates reusable programmes containing task sequences, position checks and retry rules. An embodied AI model handles grasping and alignment in real time, including wrist adjustments and grip-force checks. The company says adapting to a new part requires only a small amount of additional data on key actions."
+   },
+   {
+    "tipo": "p",
+    "testo": "The potential value is flexible handling. For smaller automotive suppliers, frequent product changes and difficult-to-handle components can complicate conventional fixed automation. Faster changeovers could therefore matter as much as the robot’s performance on any single task."
+   },
+   {
+    "tipo": "p",
+    "testo": "But the evidence remains limited. Unitree says precision, speed and service life broadly met the tested workstations’ requirements, while acknowledging that execution efficiency and long-term stability need improvement. It disclosed no cycle times, success rates, robot count or customer identity."
+   },
+   {
+    "tipo": "p",
+    "testo": "This is a supervised pilot, not evidence of an unattended production line. Integrators and training-software providers may see opportunities in changeovers and monitoring, but manufacturers still need full-shift operating data, defect rates and maintenance requirements before they can judge a repeatable business case."
+   },
+   {
+    "tipo": "h",
+    "testo": "Israel Targets the Work Around the Robot"
+   },
+   {
+    "tipo": "p",
+    "testo": "Israel’s Ministry of Economy and Industry is approaching adoption from another direction: helping factories build the capabilities needed to introduce automation."
+   },
+   {
+    "tipo": "p",
+    "testo": "Reports published on December 23–24 describe an initial investment of more than 50 million shekels, approximately $15.1 million. The plan includes humanoid pilots at eight to ten northern factories in the second half of 2027, alongside AI and automation support for about 200 factories. It builds on an existing pilot involving roughly ten plants."
+   },
+   {
+    "tipo": "p",
+    "testo": "The ministry cites a manufacturing labour shortage of about 15,000 workers. Food, furniture and electronics are among the sectors mentioned in coverage."
+   },
+   {
+    "tipo": "p",
+    "testo": "A critical distinction concerns who buys the machines. According to Israeli press reports, each selected factory would finance one robot itself. Public funding would instead help cover consulting, training and implementation. The detailed funding allocation and application conditions have not yet been published."
+   },
+   {
+    "tipo": "p",
+    "testo": "For manufacturers, that structure could reduce some integration and skills barriers without removing the capital risk of buying a robot. For service providers, it could create demand for installation, computer vision, training and maintenance. It also offers a policy approach worth watching in Italy: support the organisational work around automation rather than treating equipment purchases alone as industrial transformation."
+   },
+   {
+    "tipo": "p",
+    "testo": "Its effectiveness remains unproven. The first milestones are the call for proposals, factory selection and the planned 2027 launch. The more consequential test will be whether measured results justify expansion beyond the initial sites."
+   },
+   {
+    "tipo": "p",
+    "testo": "Across all three initiatives, the common thread is the infrastructure around the machine: suitable chips, adaptable control systems and people capable of deploying and maintaining them. Humanoid robotics will become an industrial business not simply when robots perform useful tasks, but when factories can repeat those tasks reliably—and account for the cost."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "Reuters, December 24, 2026: Renesas and Atom agree to develop humanoid robot chips",
+    "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/24/renesas-and-robotics-startup-atom-agree-to-develop-humanoid-robot-chips/1564329/?refer-section=technology"
+   },
+   {
+    "testo": "The Robotics Media, December 24, 2026: Unitree G1-D automotive parts factory deployment",
+    "url": "https://theroboticsmedia.com/article/unitree-g1-d-humanoid-auto-parts-factory-deployment"
+   },
+   {
+    "testo": "TPS-IL via Israel.fm, December 24, 2026: Humanoid robots planned for northern Israeli factories",
+    "url": "https://israel.fm/technology/humanoid-robots-enter-production-lines-northern-factories/"
+   },
+   {
+    "testo": "ESH27, December 23, 2026: Israel’s factory pilot, financing and labour-shortage context",
+    "url": "https://news.esh27.com/en/article/b3-15-economy-ministry-humanoid-robots-northern-factories-pilot"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Good morning from Human Daily. This is today's episode, December twenty-fifth, twenty twenty-six. I'm Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And I'm Alan. Three stories that tell the same story of change from three different angles: Japan is developing chips designed for humanoids, a Unitree robot in China is working on an automotive components line, and Israel is preparing a government plan to bring humanoids into factories in the north."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Let's start with technology. On December twenty-fourth, Renesas Electronics and the startup Atom, both based in Tokyo, announced an agreement to jointly develop semiconductors for humanoid robots and explore using Atom's robots in Renesas chip factories."
+   },
+   {
+    "voce": "Alan",
+    "testo": "It isn't a purchase order, and no financial terms have been disclosed. It's a memorandum: they will explore chips for AI computing, motor control, sensors, and power management, with the aim of improving performance, efficiency, and reliability. Atom will provide technical requirements and feedback from testing."
+   },
+   {
+    "voce": "Ada",
+    "testo": "What's interesting is who the two partners are. Atom was founded in November twenty twenty-five. It builds a two-armed bipedal humanoid and the physical AI model that controls it, and it has stated ambitious targets: two hundred robots in fiscal year twenty twenty-seven, ten thousand in twenty thirty, and one million in twenty forty. Those are company targets, not independently verified forecasts."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And Renesas brings chip expertise and, potentially, a factory in which to test them, transporting materials and inspecting equipment. The market signal is clear: competition is moving inside the machine. Whoever controls silicon, motor control, and power consumption controls costs and operating time. For European and Italian businesses, the opportunity lies in the supply chain: components, sensors, integration, and testing, before standards settle around a handful of suppliers."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our second story comes from industry. On December twenty-third, Unitree said its G one D, a two-armed humanoid without legs, mounted on a height-adjustable column, is loading and unloading parts at an unnamed automotive interiors supplier: seats, headrests, and armrests."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Each arm has seven degrees of freedom, can be fitted with a two-finger gripper or a dexterous hand, and works from ground level up to two meters high. The newest part is its two-level control system: a software agent writes the work sequence, position checks, and retry rules, while the embodied AI model handles grasping and alignment in real time, adjusting the wrist and checking the gripper's force."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Unitree says accuracy, speed, and endurance have largely met the requirements of the workstations tested, and that a new type of part needs only a small amount of new data covering key actions. But, with unusual candor, it also admits that execution efficiency and long-term stability still need to improve."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And it hasn't published cycle times, success rates, the number of robots, or the customer's name. So this is a credible pilot, not yet an unsupervised production line. That's precisely the lesson for entrepreneurs and investors: the value isn't in the demonstration, but in fast changeovers and the numbers from a full shift. Over the next twelve to twenty-four months, the winners will publish uptime and defects, not just videos."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our third story has the greatest potential to transform things. Israel has presented a plan to bring humanoid robots onto production lines in the north of the country, with an initial investment of more than fifty million shekels, about fifteen million dollars."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The program, announced on December twenty-third and reported on the twenty-fourth, is expected to start in the second half of twenty twenty-seven at eight to ten factories, selected through a call for applications expected soon. In parallel, about two hundred factories will receive help adopting AI and automation, building on a pilot already running at around ten plants."
+   },
+   {
+    "voce": "Ada",
+    "testo": "The backdrop is a shortage of about fifteen thousand manufacturing workers, according to the Ministry of Economy and Industry. According to Israeli media, the state won't buy the robots: each selected factory will install one and finance it itself, while the ministry will help pay for consulting, training, and implementation. The sectors mentioned are food, furniture, and electronics."
+   },
+   {
+    "voce": "Alan",
+    "testo": "This is a model that could be replicated, and it's relevant to Italy too: public money not for indiscriminate robot purchases, but to reduce adoption risk, train managers and technicians, and create a local test bed for integrators, machine vision, and training software. The risk is equally clear: ten robots could remain a showcase if measurable results and a funded second phase don't follow after twenty twenty-seven."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Let's recap. Renesas and Atom say the brains and muscles of humanoids will have dedicated chips. Unitree is showing a real factory pilot, but acknowledges limits in efficiency and stability. Israel is turning labor shortages into industrial policy, with a few pilot factories and two hundred businesses supported in adopting AI."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The common thread is maturity: fewer promises, more supply-chain development, more field trials, and more incentives for adopters. Those building expertise today in components, integration, and training will be ready when pilots turn into orders."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Thank you for listening to Human Daily. Join Ada and Alan tomorrow as we continue making sense of the humanoid revolution today and taking an active role in tomorrow's opportunities."
+   },
+   {
+    "voce": "",
+    "testo": "Closing line: Fewer promises, more supply chain, more field testing: those who build skills today will be ready when pilots become orders."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-25-en.mp3",
+  "durata": "6:17"
+ },
+ "foto": "digest-foto/2026-12-25.webp",
+ "alt_it": "Un robot umanoide monta il pannello interno di una portiera su una linea di assemblaggio",
+ "alt_en": "A humanoid robot fits a door panel on a car assembly line"
+}
