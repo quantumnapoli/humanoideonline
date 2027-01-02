@@ -1,0 +1,367 @@
+{
+ "data": "2026-12-28",
+ "it": {
+  "titolo": "Umanoidi, la prova della realtà: NORA cerca il pubblico, BYD punta sui chip, Kawasaki frena sulle fabbriche",
+  "titolo_audio": "NORA, la prima idol umanoide, i chip BYD per i robot e il monito Kawasaki",
+  "sommario": "AGIBOT prepara il debutto di un’idol robotica, mentre BYD investe nella filiera del calcolo per l’intelligenza incarnata. Kawasaki contesta invece la convenienza degli umanoidi nella produzione di massa: tre notizie che separano le promesse del settore dalle condizioni necessarie per farne un’impresa.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "Un volto capace di attirare il pubblico, un chip da portare dall’automobile al robot, una macchina che deve giustificare il proprio posto in fabbrica. Il futuro della robotica umanoide si gioca su tutti e tre questi piani, ma non avanza alla stessa velocità."
+   },
+   {
+    "tipo": "p",
+    "testo": "Le notizie di questi giorni mostrano un settore impegnato a costruire personaggi, infrastrutture tecnologiche e modelli economici ancora da dimostrare. Per imprenditori e professionisti, la distinzione decisiva non è tra chi crede negli umanoidi e chi li considera una moda: è tra ciò che viene annunciato, ciò che funziona e ciò per cui un cliente è disposto a pagare."
+   },
+   {
+    "tipo": "h",
+    "testo": "NORA, l’idol umanoide che deve dimostrare di essere più di un volto"
+   },
+   {
+    "tipo": "p",
+    "testo": "AGIBOT ha pubblicato il 27 dicembre un’anticipazione di NORA, presentata dall’azienda come umanoide iperrealistico di fascia alta e «prima idol con corpo fisico». Il debutto in diretta è annunciato per il 29 dicembre alle 14:30, ora di Pechino, su WeChat Video, Bilibili e Xiaohongshu."
+   },
+   {
+    "tipo": "p",
+    "testo": "La definizione di “prima” resta una rivendicazione promozionale dell’azienda, non un primato accertato. Anche il contenuto tecnologico del progetto è ancora da chiarire: non sono stati resi noti dimensioni, gradi di libertà, batteria, capacità di calcolo, modalità di interazione, prezzo o piano commerciale."
+   },
+   {
+    "tipo": "p",
+    "testo": "AGIBOT ha già esperienza nelle esibizioni robotiche: a febbraio ha portato in scena oltre 200 robot. Per la linea da performance Lingxi X2 dichiara inoltre interazione attraverso vista, voce e tatto, più di 30 effetti facciali e supporto a oltre 20 lingue. Non c’è però conferma che NORA erediti queste caratteristiche."
+   },
+   {
+    "tipo": "p",
+    "testo": "La scommessa è passare dal robot che esegue una coreografia al personaggio con cui il pubblico possa sviluppare un legame. Per media, eventi, turismo, commercio e ospitalità, questo potrebbe aprire spazi nelle apparizioni dal vivo, nelle sponsorizzazioni e nella produzione di contenuti. Sono possibilità commerciali, non ricavi già dimostrati."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il volto realistico alza anche le aspettative. Se conversazione, movimenti ed espressività non risultano coerenti, l’effetto può essere più straniante che coinvolgente: è il rischio comunemente associato all’“uncanny valley”. Nei prossimi 12-24 mesi, gli indicatori utili saranno quindi l’autonomia mostrata in condizioni reali, le formule di acquisto o noleggio e la presenza di clienti paganti. Il debutto potrà attirare attenzione; da solo non dimostrerà la sostenibilità del progetto."
+   },
+   {
+    "tipo": "h",
+    "testo": "BYD e Horizon, il ponte tra automobile e robotica passa dal silicio"
+   },
+   {
+    "tipo": "p",
+    "testo": "Meno visibile di un volto umanoide, ma potenzialmente rilevante per la filiera, è l’operazione tra BYD e Horizon Robotics. L’accordo, firmato il 25 dicembre e reso noto attraverso documenti a Hong Kong il 27 dicembre, prevede che una controllata di BYD sottoscriva, a determinate condizioni, circa 113,4 milioni di nuove azioni Horizon per circa 390 milioni di dollari di Hong Kong, equivalenti a circa 49,8 milioni di dollari statunitensi."
+   },
+   {
+    "tipo": "p",
+    "testo": "I warrant associati potrebbero portare il valore potenziale complessivo a circa 780 milioni di dollari di Hong Kong. L’operazione richiede ancora l’approvazione degli azionisti Horizon e l’autorizzazione alla quotazione delle nuove azioni."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il quadro di collaborazione quinquennale comprende anche l’intelligenza incarnata, cioè sistemi di intelligenza artificiale capaci di percepire e agire attraverso un corpo fisico. Occorre però distinguere questa apertura da un impegno industriale già acquisito: salvo le clausole legali, il quadro non è giuridicamente vincolante. Non costituisce un ordine di robot e non equivale all’annuncio di un umanoide BYD."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il collegamento tecnologico ha comunque basi concrete. BYD e Horizon dichiarano che i chip sono già in produzione su oltre 30 modelli automobilistici. Horizon ha inoltre presentato il 18 dicembre Journey 7P anche per robot generalisti, insieme a Holo World."
+   },
+   {
+    "tipo": "p",
+    "testo": "La prospettiva è trasferire alla robotica competenze e capacità produttive maturate nell’automobile: silicio, percezione, gestione dei volumi, processi di certificazione e localizzazione delle forniture. Questo patrimonio potrebbe contribuire a ridurre costi e tempi di sviluppo, senza rendere automaticamente equivalenti le esigenze di un veicolo e quelle di un robot."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per i fornitori di chip, sensori, attuatori e software, l’opportunità è entrare in una filiera che cerca componenti riproducibili su scala. Il segnale da osservare nei prossimi 12-24 mesi sarà però la comparsa di contratti vincolanti e clienti robotici identificabili, non la sola estensione di un accordo alle applicazioni future."
+   },
+   {
+    "tipo": "h",
+    "testo": "Kawasaki chiede agli umanoidi di superare il confronto con le macchine specializzate"
+   },
+   {
+    "tipo": "p",
+    "testo": "A riportare il dibattito sul lavoro effettivamente svolto è Yasuhiko Hashimoto, amministratore delegato di Kawasaki Heavy Industries. In un’intervista al *Financial Times* pubblicata il 27 dicembre, ha sostenuto che non esiste ancora un esempio di umanoide impiegato in lavoro reale nella produzione di massa e che, nei compiti ripetitivi, le macchine specializzate resteranno superiori ai corpi generalisti."
+   },
+   {
+    "tipo": "p",
+    "testo": "È la valutazione di un protagonista industriale, non una conclusione neutrale sull’intero mercato. Kawasaki vende proprio le macchine specializzate di cui Hashimoto difende la convenienza. Allo stesso tempo, il gruppo non ha abbandonato gli umanoidi: sviluppa Kaleido dal 2015 e ne prospetta l’ingresso nei luoghi di lavoro intorno al 2030, con supervisione remota e possibili applicazioni nella manutenzione di diversa natura."
+   },
+   {
+    "tipo": "p",
+    "testo": "Su un orizzonte più vicino, Kawasaki sta sviluppando un robot specializzato a quattro zampe per saldare e verniciare scafi. Le prove a Sakaide sono previste nel 2027, mentre l’impiego pratico è un obiettivo per il 2028. Anche in questo caso si tratta di tappe programmate, non di risultati già raggiunti."
+   },
+   {
+    "tipo": "p",
+    "testo": "I dati attribuiti a Counterpoint Research aiutano a contestualizzare il confronto: nel primo semestre del 2026 sarebbero stati spediti oltre 22.000 umanoidi, circa il 13% destinato alla manifattura e oltre il 60% a intrattenimento, raccolta dati e ricerca. Le spedizioni non dimostrano, da sole, un impiego produttivo continuativo né la convenienza economica delle installazioni."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per un’impresa che valuta un investimento, la domanda utile diventa allora quale compito affidare al robot. Attività variabili, irregolari o pericolose possono offrire ragioni per considerare una macchina versatile; nelle operazioni ripetitive, il confronto con una soluzione specializzata resta indispensabile. Le misure decisive sono il costo per compito riuscito, i fermi, la sicurezza e il bisogno di supervisione."
+   },
+   {
+    "tipo": "p",
+    "testo": "In questa fase, integrazione, manutenzione, gestione dei dati e assistenza remota possono creare valore prima che maturi un robot davvero generalista. È il filo comune delle tre notizie: NORA deve trasformare l’attenzione in una relazione commerciale, BYD e Horizon devono tradurre la convergenza tecnologica in forniture, gli umanoidi industriali devono dimostrare di svolgere un lavoro meglio delle alternative. Il corpo attira lo sguardo; l’utilità deve ancora guadagnarsi il contratto."
+   }
+  ],
+  "fonti": [],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Buongiorno da Human Daily. Questa è la puntata di oggi, ventotto dicembre duemilaventisei. Io sono Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E io sono Alan. Tre segnali molto diversi: AGIBOT prepara NORA, un umanoide pensato come idol dell'intrattenimento; BYD mette nuovo capitale in Horizon Robotics e porta i chip delle auto verso i robot; e il vertice di Kawasaki avverte che, nelle fabbriche, gli umanoidi generalisti rischiano di essere quasi privi di senso."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Partiamo da NORA. Il ventisette dicembre AGIBOT ha pubblicato un teaser e ha annunciato il debutto per domani, ventinove dicembre, alle quattordici e trenta ora di Pechino, in diretta sui suoi canali video, su Bilibili e su Xiaohongshu. L'azienda la descrive come un robot iperrealistico di fascia alta e come la prima idol con un corpo fisico, cioè una personalità dell'intrattenimento che non vive solo su uno schermo."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il poster mostra un volto molto simile a quello umano, capelli fino alle spalle e una gamba aperta che lascia vedere giunto dell'anca e attuatore. Ma attenzione: per ora non ci sono altezza, peso, gradi di libertà, batteria, potenza di calcolo, capacità di interazione, prezzo o piano commerciale. Quindi la notizia è reale, ma il prodotto non è ancora valutabile."
+   },
+   {
+    "voce": "Ada",
+    "testo": "AGIBOT però non parte da zero nello spettacolo. A febbraio ha portato in scena più di duecento robot e la sua linea Lingxi X2 per le performance commerciali dichiara interazione con vista, voce e tatto, più di trenta effetti di espressione facciale e oltre venti lingue. Non sappiamo se NORA erediti queste capacità."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Strategicamente, il salto è dal robot che esegue una coreografia al personaggio con cui il pubblico crea un legame. Se funzionasse, i ricavi potrebbero venire da apparizioni, sponsorizzazioni, contenuti, eventi e turismo, non soltanto dalla vendita di unità. È un'opportunità concreta per media, parchi, retail e hospitality, ma anche un rischio: più il volto sembra umano, più mani rigide o movimenti telecomandati deludono. Domani le domande decisive saranno autonomia, espressività e modello di prezzo o noleggio."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Seconda notizia, capitale e chip. Il ventisette dicembre, documenti depositati a Hong Kong hanno reso noto un accordo firmato il venticinque dicembre: una controllata di BYD sottoscriverà circa centotredici milioni e quattrocentomila nuove azioni Horizon Robotics per circa trecentonovanta milioni di dollari di Hong Kong, pari a circa quarantanove milioni e ottocentomila dollari americani."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Ci sono anche warrant che, se esercitati interamente, potrebbero portare l'investimento potenziale a circa settecentottanta milioni di dollari di Hong Kong. Ma non è denaro già versato: servono approvazione degli azionisti Horizon e autorizzazione alla quotazione. Accanto al capitale c'è un quadro di cooperazione quinquennale su guida intelligente, abitacolo e semiconduttori per auto."
+   },
+   {
+    "voce": "Ada",
+    "testo": "La novità è la clausola sull'intelligenza incarnata, cioè sistemi di intelligenza artificiale che percepiscono e agiscono nel mondo fisico, inclusi i robot. Horizon ha però chiarito che il quadro, salvo durata, riservatezza e legge applicabile, non è giuridicamente vincolante: ogni progetto richiederà un accordo separato. Non è un ordine di acquisto e non annuncia un robot BYD."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Perché conta? BYD e Horizon dicono che i loro chip sono già in produzione su più di trenta modelli di auto, e il diciotto dicembre Horizon ha presentato Journey 7P, pensato anche per robot generalisti, insieme a Holo World, un framework aperto di modelli del mondo. La scommessa è riusare silicio, percezione e filiera automobilistica per abbassare costi e tempi dei robot. Nei prossimi dodici o ventiquattro mesi, l'opportunità sarà per fornitori di chip, sensori, attuatori e software che sanno passare dai volumi auto alla robotica, ma il valore si vedrà solo con contratti vincolanti e clienti robotici reali."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Terza notizia, il richiamo alla realtà. In un'intervista al Financial Times pubblicata il ventisette dicembre, Yasuhiko Hashimoto, amministratore delegato di Kawasaki Heavy Industries, ha definito gli umanoidi quasi privi di senso per la produzione di massa in fabbrica. Secondo lui non esiste ancora un esempio di umanoide usato per un lavoro reale nella produzione di massa, e una macchina specializzata batterà un corpo generalista in un compito ripetitivo."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Hashimoto non è neutrale, perché Kawasaki vende macchine specializzate. La sua alternativa è un robot a quattro zampe, lungo circa sessanta centimetri, che si aggrappa con elettromagneti allo scafo di una nave per saldare e verniciare, con prove nel cantiere di Sakaide nel duemilaventisette e uso pratico mirato al duemilaventotto."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Eppure Kawasaki sviluppa dal duemilaquindici l'umanoide Kaleido, nato per le emergenze, e punta a usarlo nei luoghi di lavoro intorno al duemilatrenta per ronde e trasporto di componenti con supervisione remota. Hashimoto vede un possibile ruolo nella manutenzione varia, per esempio cambiare sostanze chimiche o pulire camere in impianti di chip e auto."
+   },
+   {
+    "voce": "Alan",
+    "testo": "I dati citati gli danno in parte ragione: Counterpoint Research conta più di ventiduemila umanoidi spediti nel mondo nella prima metà del duemilaventisei, ma solo circa il tredici per cento è andato alla manifattura, mentre più del sessanta per cento è andato a intrattenimento, raccolta dati e ricerca. Questo collega le tre notizie di oggi: lo spettacolo e i chip avanzano, ma il lavoro produttivo affidabile ed economico resta la prova da superare."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Per imprenditori e investitori, la lezione non è abbandonare gli umanoidi. È scegliere compiti irregolari, pericolosi o molto variabili, misurare costo per compito riuscito, tempi di fermo e sicurezza, e confrontarsi sempre con la macchina specializzata. Chi vende integrazione, manutenzione, dati e supervisione può creare valore anche prima che il robot generalista sia maturo."
+   },
+   {
+    "voce": "Alan",
+    "testo": "In sintesi: NORA ci dirà se un umanoide può diventare un personaggio; BYD e Horizon mostrano che la filiera auto vuole entrare nella robotica, ma con clausole ancora da rendere vincolanti; Kawasaki ci ricorda che ballare bene non significa lavorare bene. Comprendere oggi la rivoluzione degli umanoidi significa distinguere il palcoscenico, il capitale e il lavoro vero, per essere protagonisti delle opportunità di domani. A domani, con Human Daily."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-28.mp3",
+  "durata": "7:42"
+ },
+ "en": {
+  "titolo": "Humanoids Face a Reality Check: An Idol, a Chip Deal and a Factory Warning",
+  "titolo_audio": "NORA the humanoid idol, BYD chips for robots and Kawasaki's warning",
+  "sommario": "AGIBOT is preparing a humanoid designed to attract an audience, while BYD is backing a chipmaker with robotics ambitions. Kawasaki’s chief executive offers the counterweight: a human-shaped machine still has to prove it is the right tool for the job.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "The next test for humanoid robots may come on a livestream rather than a production line. AGIBOT plans to unveil NORA on December 29, presenting the machine as an “embodied idol”—a character audiences might follow, not simply a robot they watch perform."
+   },
+   {
+    "tipo": "p",
+    "testo": "That announcement sits alongside two developments pointing toward a more demanding phase for the industry: a proposed BYD investment in Horizon Robotics, and a warning from Kawasaki Heavy Industries that specialized machines remain better suited to repetitive factory work."
+   },
+   {
+    "tipo": "p",
+    "testo": "Together, they expose the gap between attracting attention, building the underlying technology and delivering a service someone will pay for."
+   },
+   {
+    "tipo": "h",
+    "testo": "NORA Puts the Humanoid’s Personality on Trial"
+   },
+   {
+    "tipo": "p",
+    "testo": "AGIBOT teased NORA on December 27, describing it as a hyper-realistic, high-end humanoid and the first “embodied idol.” That first-of-its-kind designation is the company’s claim, not an independently established category milestone."
+   },
+   {
+    "tipo": "p",
+    "testo": "The debut is scheduled for December 29 at 2:30 p.m. Beijing time on WeChat Video, Bilibili and Xiaohongshu. Ahead of the presentation, AGIBOT has not disclosed NORA’s dimensions, degrees of freedom, battery specifications, computing hardware, interaction capabilities, price or commercialization plan."
+   },
+   {
+    "tipo": "p",
+    "testo": "The company has experience putting robots before an audience: it staged more than 200 robots in February. Its Lingxi X2 performance line also advertises vision, voice and touch interaction, more than 30 facial effects and support for more than 20 languages. None of those capabilities has been confirmed for NORA."
+   },
+   {
+    "tipo": "p",
+    "testo": "The commercial proposition is nevertheless clear. A robot that audiences recognize as a character could support appearances, sponsorships and content across entertainment, tourism, retail and hospitality. Its value would depend not only on movement, but on whether people want to engage with it repeatedly."
+   },
+   {
+    "tipo": "p",
+    "testo": "For event producers and venue operators, however, a realistic face raises expectations. Limited interaction or conspicuous human control could make the mismatch more noticeable. Over the next 12 to 24 months, demonstrated autonomy, operating requirements, purchase or rental terms and paying customers will reveal more than promotional imagery."
+   },
+   {
+    "tipo": "h",
+    "testo": "BYD’s Chip Investment Opens a Door, Not a Robot Order Book"
+   },
+   {
+    "tipo": "p",
+    "testo": "BYD’s proposed investment in Horizon Robotics points to another route into humanoid robotics: adapting technology and supply chains developed for cars."
+   },
+   {
+    "tipo": "p",
+    "testo": "According to the reported Hong Kong disclosures, an agreement signed on December 25 and disclosed on December 27 would see a BYD subsidiary conditionally subscribe for approximately 113.4 million new Horizon shares for about HK$390 million, or US$49.8 million. Warrants could bring the total investment to approximately HK$780 million. Horizon shareholder and listing approvals are still required."
+   },
+   {
+    "tipo": "p",
+    "testo": "The accompanying five-year cooperation framework extends to embodied intelligence. But, apart from specified legal provisions, it is not legally binding. It is neither a robot purchase order nor an announcement that BYD is launching a humanoid."
+   },
+   {
+    "tipo": "p",
+    "testo": "BYD and Horizon say their chips are already in production across more than 30 vehicle models. Horizon also unveiled Journey 7P, aimed in part at general-purpose robots, and Holo World on December 18."
+   },
+   {
+    "tipo": "p",
+    "testo": "Automotive technology offers robotics developers a potentially useful foundation in computing, perception and high-volume manufacturing. Established supply chains could help reduce development time and component costs. That possibility is not proof that automotive hardware will transfer unchanged into a commercially viable robot."
+   },
+   {
+    "tipo": "p",
+    "testo": "For chipmakers, sensor suppliers, actuator businesses and software developers, the opportunity lies in meeting concrete robotics requirements. Binding contracts, integration milestones and identifiable robot customers will be stronger evidence of a market than a broad cooperation framework."
+   },
+   {
+    "tipo": "h",
+    "testo": "Kawasaki Asks Whether the Human Shape Earns Its Keep"
+   },
+   {
+    "tipo": "p",
+    "testo": "Kawasaki chief executive Yasuhiko Hashimoto offers a sharper challenge to the sector’s industrial ambitions."
+   },
+   {
+    "tipo": "p",
+    "testo": "In a Financial Times interview published on December 27, he said there was not yet a single example of a humanoid performing actual mass-production work, arguing that specialized machines would outperform general-purpose bodies on repetitive tasks. That is his assessment, rather than a conclusion established by shipment figures alone."
+   },
+   {
+    "tipo": "p",
+    "testo": "Counterpoint Research counted more than 22,000 humanoid shipments in the first half of 2026. About 13% went to manufacturing, while more than 60% went to entertainment, data collection and research. Shipment destinations do not, by themselves, demonstrate sustained production work."
+   },
+   {
+    "tipo": "p",
+    "testo": "Kawasaki’s own plans illustrate the distinction. It is developing a specialized four-legged robot for ship-hull welding and painting, with trials in Sakaide planned for 2027 and practical use targeted for 2028. It has also developed the Kaleido humanoid since 2015, with workplace applications envisaged around 2030 under remote supervision, potentially including varied maintenance tasks."
+   },
+   {
+    "tipo": "p",
+    "testo": "Hashimoto is not a disinterested observer: Kawasaki sells the specialized machines he defends. Yet its continued humanoid development suggests a debate about appropriate applications and timing, rather than a simple rejection of the form."
+   },
+   {
+    "tipo": "p",
+    "testo": "For business buyers, the useful comparison is cost per successfully completed task, including downtime, supervision, maintenance and safety requirements. Variable, hazardous or irregular work may justify flexibility that a repetitive production step does not."
+   },
+   {
+    "tipo": "p",
+    "testo": "NORA, the BYD–Horizon agreement and Kawasaki’s warning describe different parts of the same commercial test. Attention can establish a character, investment can strengthen a technology platform, and engineering can produce an impressive machine. None substitutes for proving that a robot delivers enough value to keep a customer."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "The Robot Daily: AGIBOT’s NORA announcement, December 27, 2026",
+    "url": "https://therobotdaily.com/agibot-nora-embodied-idol-humanoid-debut-december-29"
+   },
+   {
+    "testo": "Robot Today: AGIBOT sets December 29 debut for NORA, December 28, 2026",
+    "url": "https://robottoday.com/industry-briefing/agibot-sets-december-29-debut-for-nora-its-ultra-humanoid-intelligent-robot/23271"
+   },
+   {
+    "testo": "The Robot Daily: BYD–Horizon Robotics investment and cooperation framework, December 27, 2026",
+    "url": "https://therobotdaily.com/byd-horizon-robotics-390-million-hkd-embodied-intelligence-pact"
+   },
+   {
+    "testo": "NarrowIt: BYD–Horizon share subscription and warrants, December 27, 2026",
+    "url": "https://www.narrowit.com/news/byd-horizon-robotics-390-million-hkd-share-subscription-warrants-2026-12-27"
+   },
+   {
+    "testo": "The Robot Daily: Reporting on Kawasaki’s chief executive and the Financial Times interview, December 27, 2026",
+    "url": "https://therobotdaily.com/kawasaki-ceo-hashimoto-factory-humanoids-almost-meaningless"
+   },
+   {
+    "testo": "Dealroom News: Kawasaki chief executive’s assessment of factory humanoids, December 27, 2026",
+    "url": "https://dealroom.co/news/184998-kawasaki-ceo-calls-factory-humanoids-almost-meaningless/"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Good morning from Human Daily. This is today's episode, December twenty-eighth, twenty twenty-six. I'm Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And I'm Alan. Three very different signals: AGIBOT is preparing NORA, a humanoid designed as an entertainment idol; BYD is putting new capital into Horizon Robotics and bringing automotive chips toward robotics; and Kawasaki's chief warns that general-purpose humanoids risk making almost no sense in factories."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Let's start with NORA. On December twenty-seventh, AGIBOT released a teaser and announced its debut for tomorrow, December twenty-ninth, at two thirty in the afternoon Beijing time, live on its video channels, Bilibili, and Xiaohongshu. The company describes it as a high-end hyperrealistic robot and the first idol with a physical body: an entertainment personality that doesn't exist only on a screen."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The poster shows a very humanlike face, shoulder-length hair, and an opened-up leg revealing the hip joint and actuator. But remember: for now, there are no details on height, weight, degrees of freedom, battery, computing power, interaction capabilities, price, or commercial plans. So the announcement is real, but we can't assess the product yet."
+   },
+   {
+    "voce": "Ada",
+    "testo": "AGIBOT isn't starting from scratch in entertainment, though. In February, it put more than two hundred robots onstage, and its Lingxi X two line for commercial performances claims interaction through sight, voice, and touch, more than thirty facial expression effects, and over twenty languages. We don't know whether NORA will inherit these capabilities."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Strategically, the leap is from a robot performing choreography to a character the public forms a bond with. If it works, revenue could come from appearances, sponsorships, content, events, and tourism, not just unit sales. It's a concrete opportunity for media, parks, retail, and hospitality, but also a risk: the more human the face looks, the more disappointing stiff hands or remote-controlled movements become. Tomorrow, the decisive questions will be autonomy, expressiveness, and the pricing or rental model."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our second story is about capital and chips. On December twenty-seventh, filings in Hong Kong disclosed an agreement signed on December twenty-fifth: a BYD subsidiary will subscribe for about one hundred and thirteen million four hundred thousand new Horizon Robotics shares for approximately three hundred and ninety million Hong Kong dollars, equivalent to about forty-nine million eight hundred thousand US dollars."
+   },
+   {
+    "voce": "Alan",
+    "testo": "There are also warrants that, if fully exercised, could bring the potential investment to about seven hundred and eighty million Hong Kong dollars. But this isn't money already paid: Horizon shareholder approval and listing authorization are still required. Alongside the capital is a five-year cooperation framework covering intelligent driving, vehicle cockpits, and automotive semiconductors."
+   },
+   {
+    "voce": "Ada",
+    "testo": "The new element is the clause on embodied intelligence: AI systems that perceive and act in the physical world, including robots. Horizon has clarified, however, that apart from its duration, confidentiality, and governing law, the framework is not legally binding: each project will require a separate agreement. This isn't a purchase order, and it doesn't announce a BYD robot."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Why does it matter? BYD and Horizon say their chips are already in production in more than thirty car models, and on December eighteenth Horizon unveiled Journey seven P, designed for general-purpose robots too, alongside Holo World, an open world-model framework. The bet is to reuse silicon, perception, and the automotive supply chain to reduce robot costs and development times. Over the next twelve to twenty-four months, the opportunity will be for chip, sensor, actuator, and software suppliers that can move from automotive volumes into robotics. But the value will only become clear with binding contracts and real robotics customers."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our third story is a reality check. In an interview published by the Financial Times on December twenty-seventh, Yasuhiko Hashimoto, chief executive of Kawasaki Heavy Industries, described humanoids as almost pointless for factory mass production. In his view, there is still no example of a humanoid doing real work in mass production, and a specialized machine will beat a general-purpose body at a repetitive task."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Hashimoto isn't neutral, because Kawasaki sells specialized machines. His alternative is a four-legged robot, about sixty centimeters long, that clings to a ship's hull using electromagnets to weld and paint, with trials at the Sakaide shipyard in twenty twenty-seven and practical use targeted for twenty twenty-eight."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Yet Kawasaki has been developing its Kaleido humanoid since twenty fifteen. Originally intended for emergencies, it's targeted for workplace use around twenty thirty, carrying out patrols and transporting components under remote supervision. Hashimoto sees a possible role in varied maintenance tasks, such as changing chemicals or cleaning chambers in chip and automotive plants."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The figures cited partly support his view: Counterpoint Research counts more than twenty-two thousand humanoids shipped worldwide in the first half of twenty twenty-six, but only about thirteen percent went into manufacturing, while more than sixty percent went into entertainment, data collection, and research. That connects today's three stories: entertainment and chips are moving forward, but reliable, economical productive work remains the test to pass."
+   },
+   {
+    "voce": "Ada",
+    "testo": "For entrepreneurs and investors, the lesson isn't to abandon humanoids. It's to choose irregular, dangerous, or highly variable tasks, measure cost per successful task, downtime, and safety, and always compare them with a specialized machine. Those selling integration, maintenance, data, and supervision can create value even before the general-purpose robot is mature."
+   },
+   {
+    "voce": "Alan",
+    "testo": "In short: NORA will tell us whether a humanoid can become a character; BYD and Horizon show that the automotive supply chain wants to enter robotics, but with clauses that have yet to become binding; and Kawasaki reminds us that dancing well doesn't mean working well. Understanding the humanoid revolution today means distinguishing the stage, the capital, and the real work, so we can take an active role in tomorrow's opportunities. See you tomorrow, on Human Daily."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-28-en.mp3",
+  "durata": "7:13"
+ },
+ "foto": "digest-foto/2026-12-28.webp",
+ "alt_it": "Un robot umanoide canta al microfono su un palco davanti al pubblico",
+ "alt_en": "A humanoid robot sings at a microphone on stage in front of an audience"
+}

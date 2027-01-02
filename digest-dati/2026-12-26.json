@@ -1,0 +1,292 @@
+{
+ "data": "2026-12-26",
+ "it": {
+  "titolo": "Il modello cambia corpo, XPeng punta sulla fabbrica: per gli umanoidi arriva la prova dei costi",
+  "titolo_audio": "Modelli che cambiano corpo, XPeng accelera su IRON e un negozio gestito da robot",
+  "sommario": "Il trasferimento delle competenze tra robot, la produzione di IRON e un negozio di tè automatizzato raccontano tre frontiere della robotica umanoide.  \nTra risultati dichiarati e aperture annunciate, la domanda per le imprese è la stessa: quanto lavoro utile possono svolgere queste macchine, con quanta assistenza umana?",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "Far muovere un robot non basta più. La sfida è insegnargli un mestiere, costruirlo in serie e inserirlo in un’attività senza trasformare ogni imprevisto in un intervento tecnico. Le notizie su LatentVerse, XPeng e UBTECH mettono a fuoco questi tre passaggi, ma anche la distanza che separa una dimostrazione convincente da un investimento sostenibile."
+   },
+   {
+    "tipo": "h",
+    "testo": "Versal prova a trasferire le competenze da un robot all’altro"
+   },
+   {
+    "tipo": "p",
+    "testo": "LatentVerse ha rilasciato Versal, una famiglia di modelli per la manipolazione disponibile in tre taglie, con pesi scaricabili e accesso tramite API. Secondo i dati aziendali riportati da DroidHunt, il pre-addestramento utilizza esclusivamente dati pubblici, ripuliti fino a ottenere un insieme di 21.446 ore."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il risultato più significativo riguarda il trasferimento tra piattaforme fisiche diverse. L’azienda dichiara un successo del 92,7% su un robot già noto al modello e del 52,5% su due robot mai incontrati durante l’addestramento, contro il 33,4% attribuito a Poke Aurora. La valutazione riportata comprende 22 compiti e 2.640 tentativi. Sono risultati aziendali, non verificati indipendentemente."
+   },
+   {
+    "tipo": "p",
+    "testo": "Anche il ruolo dell’intervento umano resta centrale. Nei compiti di precisione, LatentVerse riferisce un passaggio dallo 0% al 38,8% di successo con dieci dimostrazioni, fino al 91,3% con quaranta correzioni umane. Questi numeri non dimostrano un’autonomia universale: indicano piuttosto quanto l’adattamento possa incidere sulle prestazioni."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per fabbriche e magazzini, la prospettiva è ridurre la necessità di ricominciare da zero quando cambia il robot. Se il trasferimento si confermasse sul campo, una quota maggiore del valore potrebbe concentrarsi nel software e nei servizi di integrazione. Per chi acquista, però, la domanda decisiva resta concreta: quanto tempo, quante correzioni e quale costo servono per insegnare un nuovo lavoro?"
+   },
+   {
+    "tipo": "h",
+    "testo": "XPeng porta IRON sul terreno della produzione industriale"
+   },
+   {
+    "tipo": "p",
+    "testo": "XPeng rafforza l’impegno sull’umanoide IRON affidando al vicepresidente Gu Jie un incarico a tempo pieno nella robotica, con responsabilità sull’hardware e sulla produzione di massa. Il gruppo di ricerca e sviluppo è atteso oltre le mille persone nel 2027: si tratta di un’espansione prevista, non di un organico già raggiunto."
+   },
+   {
+    "tipo": "p",
+    "testo": "Va distinta anche l’ambizione industriale dal calendario effettivamente confermato. La notizia non ribadisce il precedente obiettivo di produzione hardware a gennaio 2027. Non offre quindi una base per considerare quella scadenza acquisita."
+   },
+   {
+    "tipo": "p",
+    "testo": "L’interesse per imprenditori e investitori sta nel passaggio dalla progettazione alla ripetibilità industriale. Un umanoide destinato al mercato deve poter essere assemblato, collaudato, riparato e assistito con continuità. Il contributo di un produttore automobilistico andrà misurato su questi aspetti, non soltanto sulle capacità mostrate nelle dimostrazioni."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per le imprese europee si apre un possibile spazio nella componentistica, nei sensori, nelle mani robotiche e nell’integrazione locale. Ma la valutazione economica richiederà dati sulle unità consegnate, sui costi e sui guasti: elementi che gli annunci organizzativi, da soli, non forniscono."
+   },
+   {
+    "tipo": "h",
+    "testo": "A Shenzhen il tè diventa un test di automazione ibrida"
+   },
+   {
+    "tipo": "p",
+    "testo": "L’apertura è annunciata per il 28 dicembre, dunque successiva a questa edizione di Human Daily: nell’edificio UBTECH a Shenzhen, un punto vendita Molly Tea dovrebbe combinare robot di servizio, bracci fissi e personale umano."
+   },
+   {
+    "tipo": "p",
+    "testo": "La distribuzione dei compiti è il dettaglio più interessante. Walker C1 è destinato all’accoglienza, U1 Pro alla conversazione e Cruzr 1S alla gestione dell’ingresso e degli annunci. Tre bracci fissi prepareranno le bevande, mentre alle persone resteranno rifornimenti, manutenzione e gestione delle eccezioni. Non è quindi un negozio senza esseri umani, ma un sistema che assegna funzioni diverse a macchine diverse."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per commercio e ospitalità, questa configurazione suggerisce una strada più circoscritta rispetto al robot capace di fare tutto: una presenza robotica a contatto con il pubblico e automazione specializzata dietro il banco. Restano però sconosciuti i costi e gli obiettivi economici dell’iniziativa."
+   },
+   {
+    "tipo": "p",
+    "testo": "Una futura replica fuori dalla sede UBTECH sarebbe un banco di prova più significativo della sola apertura iniziale. È lo stesso filo che unisce le tre notizie: la robotica umanoide dovrà dimostrare non soltanto di funzionare, ma di poter essere adattata, prodotta e gestita a condizioni sostenibili."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "DroidHunt, *Humanoid Robotics Morning Brew*, 25 dicembre 2026",
+    "url": "https://droidhunt.com/news/2026-12-25/"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Buongiorno da Human Daily. Questa è la puntata di oggi, ventisei dicembre duemilaventisei. Io sono Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E io sono Alan. Tre segnali arrivati il giorno di Natale: un modello di intelligenza artificiale che passa da un robot all'altro, XPeng che prepara la produzione in grande serie del suo umanoide IRON, e un negozio di tè a Shenzhen dove accoglienza e preparazione saranno affidate ai robot."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Partiamo dalla tecnologia. La cinese LatentVerse ha rilasciato Versal, una famiglia di modelli per la manipolazione robotica, con pesi scaricabili in tre dimensioni e un'interfaccia per gli sviluppatori. Il dato che conta è questo: l'azienda dichiara un successo medio del cinquantadue virgola cinque per cento su due robot mai visti in addestramento, contro il trentatré virgola quattro per cento di un modello rivale. Sul robot già conosciuto, invece, il successo dichiarato sale al novantadue virgola sette per cento."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E la cosa sorprendente è la materia prima: solo dati pubblici, ripuliti fino a circa ventunomilaquattrocento ore di dimostrazioni. Le prove dichiarate sono ventidue compiti reali e duemilaseicentoquaranta tentativi. Ma attenzione ai limiti: nei compiti di precisione, come inserire una spina, il modello partiva da zero. Con dieci dimostrazioni arrivava quasi al trentanove per cento, e con quaranta correzioni umane superava il novantuno per cento. Sono numeri dell'azienda, non verificati in modo indipendente."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Perché conta? Se il trasferimento tra corpi diversi regge fuori dal laboratorio, il valore si sposta dall'hardware al modello: un imprenditore potrebbe comprare robot diversi senza ricominciare da zero con il software. Ma la lezione pratica è doppia: servono ancora correzioni sul posto, quindi nasce lavoro per gli integratori capaci di adattare il modello alla singola fabbrica, al singolo magazzino, al singolo compito. Nei prossimi dodici o ventiquattro mesi, chi vende umanoidi dovrà dimostrare non solo che il robot si muove, ma quanto costa insegnargli un lavoro nuovo."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Seconda notizia, sul fronte industriale. XPeng, il produttore cinese di auto elettriche, ha spostato il vicepresidente Gu Jie a tempo pieno sui robot: sarà lui a guidare hardware e produzione in grande serie dell'umanoide IRON. Secondo la stampa cinese, il team di ricerca e sviluppo robotico dovrebbe superare le mille persone nel duemilaventisette, e l'obiettivo dichiarato in precedenza era avviare la produzione hardware di IRON già a gennaio. Non è confermato che quella data tenga ancora."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Il segnale strategico è chiaro: XPeng tratta IRON come un problema di fabbrica, non solo di intelligenza artificiale. Mettere un uomo dei propulsori, abituato a linee, costi e qualità, al comando dei robot dice che la partita si gioca su volumi, affidabilità e prezzo. Per le aziende europee e italiane è un avvertimento e un'opportunità: avvertimento, perché chi produce auto sa crescere di scala; opportunità, perché componenti, sensori, mani robotiche, manutenzione e integrazione locale resteranno spazi aperti lungo la filiera."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E per gli investitori la domanda cambia: non più chi mostra il video più spettacolare, ma chi consegna le prime unità prodotte in serie, a che costo e con quale tasso di guasto. Le prime unità IRON, se arriveranno nei tempi annunciati, saranno il vero esame. Fino ad allora, distinguiamo i fatti: la riorganizzazione è riportata da fonti giornalistiche, i volumi restano una promessa."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Terza notizia, quella con più potenziale di trasformazione per i servizi. Il ventotto dicembre a Shenzhen, nell'edificio robotico di UBTECH, aprirà un negozio di tè della catena Molly Tea gestito con i robot. L'umanoide Walker C1 accoglierà i clienti, un altro modello converserà con loro, un terzo gestirà ingresso e annunci. Ma le bevande le prepareranno tre bracci robotici fissi, non gli umanoidi. E le persone resteranno per rifornimenti, manutenzione, eccezioni e problemi complessi."
+   },
+   {
+    "voce": "Alan",
+    "testo": "È una divisione del lavoro molto istruttiva: gli umanoidi attirano e parlano, i bracci fissi producono, gli umani coprono gli imprevisti. UBTECH parla di un modello replicabile per le catene commerciali, ma costi e obiettivi di vendita non sono stati dichiarati. E il primo negozio è dentro la sede dell'azienda: una vetrina, prima ancora che una prova di mercato. Il secondo punto vendita, fuori casa UBTECH, dirà molto di più."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Per gli imprenditori del commercio al dettaglio, dell'accoglienza e della ristorazione, anche in Italia, la lezione non è sostituire il personale domani mattina. È progettare esperienze in cui il robot è interfaccia e attrazione, mentre l'automazione vera sta dietro il banco. Chi saprà disegnare questi formati, mantenerli e misurarne il ritorno avrà un vantaggio concreto nei prossimi due anni."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Ricapitoliamo: modelli che cambiano corpo, fabbriche che si preparano a produrre umanoidi in serie e negozi che sperimentano il robot come volto del servizio. Tre facce della stessa svolta: il valore si sposta dal prototipo all'uso reale."
+   },
+   {
+    "voce": "Ada",
+    "testo": "E la frase di oggi è questa: il futuro degli umanoidi non si misurerà in applausi davanti a una demo, ma in turni completati, clienti serviti e costi ripagati. Grazie per aver ascoltato Human Daily, a domani."
+   },
+   {
+    "voce": "",
+    "testo": "**Frase finale:** Il futuro degli umanoidi non si misurerà in applausi davanti a una demo, ma in turni completati, clienti serviti e costi ripagati."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-26.mp3",
+  "durata": "6:15"
+ },
+ "en": {
+  "titolo": "Humanoid Robotics Faces Its Next Test: Beyond the Demo",
+  "titolo_audio": "Models that change bodies, XPeng accelerates IRON and a robot-run shop",
+  "sommario": "A robot that learns a task is impressive. A robot that can carry that skill into a different body, survive production at scale or serve customers reliably is a business proposition. The gap between those achievements is where humanoid robotics faces its next test.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "Three developments highlighted in DroidHunt’s December 25 industry roundup bring that gap into focus. LatentVerse is targeting the cost of teaching robots, XPeng is strengthening the organization behind manufacturing them, and UBTECH is preparing a retail setting where several kinds of automation work alongside people. The reported milestones are distinct from the commercial outcomes they might eventually enable."
+   },
+   {
+    "tipo": "h",
+    "testo": "LatentVerse Bets on Skills That Travel Between Robots"
+   },
+   {
+    "tipo": "p",
+    "testo": "LatentVerse has released Versal, a family of manipulation models available through downloadable weights in three sizes and an API. According to the report, the models were pretrained exclusively on public data, cleaned into a dataset totaling 21,446 hours."
+   },
+   {
+    "tipo": "p",
+    "testo": "The company reports a 92.7% success rate on a familiar robot and 52.5% across two robots absent from training, compared with 33.4% for Poke Aurora. The evaluation covered 22 tasks and 2,640 trials. In precision tasks, reported performance rose from 0% to 38.8% with 10 demonstrations, reaching 91.3% with 40 human corrections."
+   },
+   {
+    "tipo": "p",
+    "testo": "These are company-reported results, not independently verified findings. They suggest progress in transferring manipulation capabilities between robot bodies, but do not establish that a model can move freely between machines or industrial settings without further adaptation."
+   },
+   {
+    "tipo": "p",
+    "testo": "For entrepreneurs and automation professionals, the commercial question is how much work remains after downloading the model. If cross-body transfer proves dependable, a larger share of value could accrue to software that works across hardware platforms. Yet the reported gains from human corrections also underline the continuing importance of local expertise."
+   },
+   {
+    "tipo": "p",
+    "testo": "Over the next 12 to 24 months, integrators could find opportunities in adapting such systems to particular factories and warehouses. Buyers will need more than a benchmark score: they will need a clear account of the demonstrations, corrections and engineering hours required to teach each new job."
+   },
+   {
+    "tipo": "h",
+    "testo": "XPeng Brings Manufacturing Discipline to IRON"
+   },
+   {
+    "tipo": "p",
+    "testo": "XPeng vice president Gu Jie has moved full-time into robotics to lead IRON’s hardware and mass-production efforts, according to the roundup. The company’s robotics research and development team is expected to exceed 1,000 people in 2027."
+   },
+   {
+    "tipo": "p",
+    "testo": "The personnel move is a concrete organizational development. The staffing figure remains an expectation, while an earlier January 2027 hardware-production target is not confirmed in the report. None of those points, on its own, establishes production volume, unit cost or operational reliability."
+   },
+   {
+    "tipo": "p",
+    "testo": "Still, the emphasis matters. An automaker approaching humanoids as a manufacturing program brings attention to questions that demonstrations cannot answer: whether machines can be assembled consistently, serviced efficiently and delivered at a commercially viable price."
+   },
+   {
+    "tipo": "p",
+    "testo": "For European manufacturers and suppliers, that creates both competitive pressure and potential business. Components, sensors, robotic hands, maintenance and local integration could all become opportunities if production expands. The opportunity remains conditional on actual orders and deployments, rather than staffing ambitions alone."
+   },
+   {
+    "tipo": "p",
+    "testo": "Investors and prospective customers should therefore distinguish organizational commitment from delivery. The useful measures will be production units shipped, their cost and their failure rates in service."
+   },
+   {
+    "tipo": "h",
+    "testo": "UBTECH’s Tea Shop Divides the Work"
+   },
+   {
+    "tipo": "p",
+    "testo": "A Molly Tea shop is scheduled to open on December 28 inside Shenzhen’s UBTECH Robot Building. As of this article’s publication, the opening is still ahead."
+   },
+   {
+    "tipo": "p",
+    "testo": "The reported setup assigns different jobs to different machines. Walker C1 will host, U1 Pro will handle conversation, and Cruzr 1S will manage entrance duties and announcements. Three fixed robotic arms will prepare drinks, while people remain responsible for supplies, maintenance and exceptions. Costs and operating targets have not been disclosed."
+   },
+   {
+    "tipo": "p",
+    "testo": "The division of labor is more revealing than the image of a fully robot-run shop. Humanoid and service robots provide the customer-facing presence; fixed automation performs drink preparation; people keep the operation supplied and respond when routines break down."
+   },
+   {
+    "tipo": "p",
+    "testo": "For retail and hospitality operators, that could be a more relevant template than expecting one humanoid to do everything. Its business value, however, cannot yet be assessed from the disclosed information. An installation inside UBTECH’s own building does not establish that the same format will be economical elsewhere. A second location outside that setting would offer a stronger market test, if one follows."
+   },
+   {
+    "tipo": "p",
+    "testo": "The common thread is not the disappearance of human work. It is the effort to make robot capabilities transferable, manufacturable and operationally useful. For businesses considering adoption, the decisive evidence will be what happens beyond the demonstration: the adaptation required, the reliability delivered and the full cost of keeping the system working."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "DroidHunt, “Humanoid Robotics Morning Brew,” December 25, 2026",
+    "url": "https://droidhunt.com/news/2026-12-25/"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Good morning from Human Daily. This is today's episode, December twenty-sixth, twenty twenty-six. I'm Ada."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And I'm Alan. Three signals that arrived on Christmas Day: an AI model that moves from one robot to another, XPeng preparing high-volume production of its IRON humanoid, and a tea shop in Shenzhen where robots will handle the welcome and the preparation."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Let's start with technology. China's LatentVerse has released Versal, a family of models for robotic manipulation, with downloadable weights in three sizes and a developer interface. Here's the figure that matters: the company claims an average success rate of fifty-two point five percent on two robots never seen during training, against thirty-three point four percent for a rival model. On the robot already familiar to the model, the claimed success rate rises to ninety-two point seven percent."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And the surprising part is the raw material: only public data, cleaned down to about twenty-one thousand four hundred hours of demonstrations. The reported tests cover twenty-two real-world tasks and two thousand six hundred and forty attempts. But watch the limitations: on precision tasks, such as inserting a plug, the model started at zero. With ten demonstrations it reached almost thirty-nine percent, and with forty human corrections it exceeded ninety-one percent. These are company figures, not independently verified."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Why does it matter? If transfer between different bodies holds up outside the lab, value shifts from the hardware to the model: a business owner could buy different robots without starting the software from scratch. But there's a second practical lesson: on-site corrections are still needed, creating work for integrators who can adapt the model to each factory, warehouse, and task. Over the next twelve to twenty-four months, humanoid sellers will have to demonstrate not just that their robot moves, but how much it costs to teach it a new job."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Our second story comes from industry. XPeng, the Chinese electric carmaker, has moved vice president Gu Jie onto robotics full-time: he will lead hardware and high-volume production for the IRON humanoid. According to Chinese media, the robotics research and development team is expected to exceed one thousand people in twenty twenty-seven, and the previously stated goal was to begin IRON hardware production as early as January. It isn't confirmed that this date still holds."
+   },
+   {
+    "voce": "Ada",
+    "testo": "The strategic signal is clear: XPeng is treating IRON as a manufacturing challenge, not just an AI challenge. Putting a powertrain executive, accustomed to production lines, costs, and quality, in charge of robots tells us the contest is about volumes, reliability, and price. For European and Italian companies, it's both a warning and an opportunity: a warning because carmakers know how to scale up; an opportunity because components, sensors, robotic hands, maintenance, and local integration will remain openings along the supply chain."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And for investors, the question changes: no longer who shows the most spectacular video, but who delivers the first mass-produced units, at what cost, and with what failure rate. The first IRON units, if they arrive on the announced schedule, will be the real test. Until then, let's keep the facts separate: the reorganization has been reported by news sources; the volumes remain a promise."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our third story has the greatest potential to transform services. On December twenty-eighth, a robot-operated Molly Tea shop will open in Shenzhen, in UBTECH's robotics building. The Walker C one humanoid will welcome customers, another model will chat with them, and a third will manage the entrance and announcements. But three fixed robotic arms will make the drinks, not the humanoids. And people will remain responsible for restocking, maintenance, exceptions, and complex problems."
+   },
+   {
+    "voce": "Alan",
+    "testo": "It's a very instructive division of labor: humanoids attract and talk, fixed arms produce, and humans handle the unexpected. UBTECH describes a model that retail chains could replicate, but costs and sales targets haven't been disclosed. And the first shop is inside the company's headquarters: a showcase before it's a market test. The second outlet, outside UBTECH's home territory, will tell us much more."
+   },
+   {
+    "voce": "Ada",
+    "testo": "For entrepreneurs in retail, hospitality, and food service, including in Italy, the lesson isn't to replace staff tomorrow morning. It's to design experiences where the robot is the interface and the attraction, while the real automation happens behind the counter. Those who can design these formats, maintain them, and measure their return will have a concrete advantage over the next two years."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Let's recap: models that change bodies, factories preparing to mass-produce humanoids, and shops experimenting with robots as the face of service. Three sides of the same shift: value is moving from the prototype to real-world use."
+   },
+   {
+    "voce": "Ada",
+    "testo": "And today's takeaway is this: the future of humanoids won't be measured in applause at a demo, but in shifts completed, customers served, and costs recovered. Thank you for listening to Human Daily. See you tomorrow."
+   },
+   {
+    "voce": "",
+    "testo": "**Closing line:** The future of humanoids will not be measured in applause in front of a demo, but in shifts completed, customers served and costs repaid."
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2026-12-26-en.mp3",
+  "durata": "5:46"
+ },
+ "foto": "digest-foto/2026-12-26.webp",
+ "alt_it": "Due robot umanoidi di corporatura diversa compiono lo stesso gesto su un banco di laboratorio",
+ "alt_en": "Two humanoid robots of different build perform the same gesture at a lab bench"
+}

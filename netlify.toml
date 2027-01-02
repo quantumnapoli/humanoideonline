@@ -25,6 +25,12 @@
     Cache-Control = "public, max-age=300, must-revalidate"
 
 [[headers]]
+  for = "/digest/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "public, max-age=300, must-revalidate"
+
+[[headers]]
   for = "/digest.html"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
@@ -45,8 +51,7 @@
 [[redirects]]
   from = "/digest/*"
   to = "/digest.html"   # non "/digest": Netlify lo prenderebbe per un giro infinito e ignorerebbe la regola
-  status = 302
-  force = true
+  status = 302          # senza force: le pagine delle puntate (digest/DATA.html) vengono prima
 
 [[redirects]]
   from = "/en/digest"

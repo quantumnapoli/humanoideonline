@@ -1,0 +1,384 @@
+{
+ "data": "2027-01-01",
+ "it": {
+  "titolo": "Umanoidi, il 2027 comincia dalla prova del lavoro: Tesla, Samsung e Dyno oltre la dimostrazione",
+  "titolo_audio": "Optimus gioca e sposta un divano, Samsung punta sulle mani e Dyno entra in servizio",
+  "sommario": "Tesla mostra Optimus Gen 3 e rivendica la piena autonomia; Samsung prepara il debutto al CES puntando sulla precisione delle mani.  \nAd Hanoi, intanto, Dyno comincia turni quotidiani nei centri commerciali: tre segnali di una competizione che si sposta dalle acrobazie all’affidabilità.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "Un divano da spostare in due, una lampadina da cambiare, un’uscita di emergenza da controllare. All’inizio del 2027, il futuro dei robot umanoidi passa da gesti apparentemente ordinari. È qui che si misura la distanza tra una macchina capace di impressionare e una capace di lavorare: ripetere un compito, riconoscere un errore, operare in sicurezza e produrre un risultato verificabile. Le tre notizie che aprono l’anno per Human Daily raccontano altrettante tappe di questo percorso, con una distinzione essenziale: ciò che viene mostrato, ciò che viene promesso e ciò che è già impiegato sotto supervisione non sono ancora la stessa cosa."
+   },
+   {
+    "tipo": "h",
+    "testo": "Tesla Optimus Gen 3: l’autonomia dichiarata incontra la prova dell’affidabilità"
+   },
+   {
+    "tipo": "p",
+    "testo": "Il 31 dicembre 2026 Tesla ha pubblicato un video di due minuti e 39 secondi dedicato a Optimus Gen 3, a tre anni dalla Gen 2. La rivendicazione centrale dell’azienda è netta: tutte le attività mostrate sarebbero autonome, senza teleoperazione, con sole telecamere e calcolo a bordo e senza sensori o telecamere esterne impiegati nell’addestramento."
+   },
+   {
+    "tipo": "p",
+    "testo": "Le sequenze mostrano due robot giocare uno contro uno a calcio a Palo Alto, compreso un tunnel all’avversario, attraversare corridoi e affrontare una salita di terra e trucioli. Ma la scena più significativa per un possibile impiego lavorativo è meno spettacolare: due unità sollevano e spostano insieme un divano blu a tre posti, coordinando altezza e velocità. Nel filmato resta anche un errore: un robot manca una pallina rossa, corregge la postura e la raccoglie da terra."
+   },
+   {
+    "tipo": "p",
+    "testo": "Cooperazione e recupero dagli errori sono capacità rilevanti per il lavoro reale, dove oggetti, percorsi e condizioni non si presentano sempre nello stesso modo. Ashok Elluswamy, vicepresidente AI di Tesla, afferma che il modello genera azioni in tempo reale, non pixel, e che le versioni recenti possono giocare per un’ora o più senza rompersi."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il limite delle evidenze disponibili resta però chiaro: si tratta di materiale selezionato da Tesla, senza verifica indipendente delle prestazioni. Il video documenta le sequenze pubblicate, non la loro ripetibilità durante un turno. Mancano metriche sulla produttività, come gli oggetti movimentati all’ora, e sulla frequenza degli interventi umani."
+   },
+   {
+    "tipo": "p",
+    "testo": "Anche il calendario industriale va distinto dalle prestazioni mostrate. Secondo il materiale diffuso, la produzione è stata avviata a Fremont, mentre vendite e forniture esterne sono obiettivi per la fine del 2027. Musk ha dichiarato che raggiungere 20.000 unità alla settimana richiederà almeno un anno, forse di più: non è dunque un ritmo produttivo già acquisito."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per imprenditori e professionisti, le opportunità riguardano integrazione, sicurezza, manutenzione e individuazione di compiti misurabili in magazzini e servizi. Prima di costruire piani economici sulle promesse, però, servirà accesso effettivo alle macchine. Nei prossimi 12-24 mesi conteranno soprattutto affidabilità senza un ingegnere accanto, costi, assistenza e rispetto delle prime scadenze commerciali."
+   },
+   {
+    "tipo": "h",
+    "testo": "Samsung punta sulle mani: al CES la sfida è la precisione industriale"
+   },
+   {
+    "tipo": "p",
+    "testo": "Samsung ha confermato il debutto al CES 2027 del suo primo umanoide sviluppato in casa. La manifestazione aprirà il 6 gennaio a Las Vegas, ma il terreno scelto per distinguersi è già evidente: la manipolazione fine, più che la sola capacità di camminare."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il modello industriale Human Reference è alto 176 centimetri, pesa 75 chilogrammi ed è dotato di Nvidia Jetson Thor. Il modello di ricerca Humanoid Extreme è invece alto 138 centimetri ed è privo di mani. Per le mani di Human Reference sono indicati 20 motori ciascuna, 40 complessivi, con tecniche di precisione derivate dalle cerniere dei telefoni pieghevoli Galaxy Z Fold e Z Flip. Le dimostrazioni previste comprendono il cambio di una lampadina e il movimento delle dita una alla volta."
+   },
+   {
+    "tipo": "p",
+    "testo": "L’applicazione immaginata è coerente con questa scelta: compiti di precisione come l’assemblaggio di smartphone. Ma una dimostrazione riuscita non equivale alla disponibilità per una linea produttiva. Kris Hauser, responsabile del laboratorio di robotica, riassume la distanza osservando che un successo nell’80% dei casi farebbe ridere un operatore di fabbrica e che per una linea serve il 99,99%. È una soglia indicata come requisito, non un risultato già dimostrato dal robot."
+   },
+   {
+    "tipo": "p",
+    "testo": "I test in fabbriche e logistica sono previsti nella seconda metà del 2027, con una linea pilota a Gumi. Saranno questi passaggi, più delle esibizioni al CES, a chiarire quanto la precisione dichiarata possa tradursi in continuità operativa."
+   },
+   {
+    "tipo": "p",
+    "testo": "Samsung non si muove da sola. Hyundai porta un Atlas di Boston Dynamics aggiornato, con 56 gradi di libertà, vita rotante a 360 gradi e mani a 13 gradi di libertà. Le capacità di carico indicate sono di 30 chilogrammi in continuo e 50 a tratti. Il programma prevede il sequenziamento dei pezzi in Georgia dal 2028 e l’assemblaggio completo dal 2030: anche in questo caso, obiettivi futuri e non impieghi già consolidati. LG, a sua volta, ha in programma per il 5 gennaio la presentazione di CLOiD, bipede con Jetson Thor e modello EXAONE."
+   },
+   {
+    "tipo": "p",
+    "testo": "L’arrivo congiunto dei tre gruppi coreani porta l’attenzione su mani, attuatori, componenti e integrazione industriale. Per i fornitori di precisione e i professionisti del controllo qualità si apre uno spazio concreto, ma subordinato ai risultati delle prove. La domanda decisiva non sarà quante operazioni riesca a eseguire un prototipo, bensì con quale costanza e con quali conseguenze sul processo produttivo."
+   },
+   {
+    "tipo": "h",
+    "testo": "Dyno ad Hanoi: il turno quotidiano comincia con i tecnici al fianco"
+   },
+   {
+    "tipo": "p",
+    "testo": "Ad Hanoi il passaggio è diverso: non una presentazione in fiera, ma l’annuncio di un servizio quotidiano in spazi aperti al pubblico. Il 31 dicembre 2026 VinDynamics, nell’ecosistema Vingroup, ha comunicato l’entrata in operatività di Dyno nei Vincom Mega Mall Times City e Royal City."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il servizio annunciato prevede due robot per centro, ogni giorno dalle 9 alle 17. I due complessi hanno superfici rispettivamente di circa 200.000 e 230.000 metri quadrati; questi dati descrivono l’estensione dei centri, non dimostrano da soli quanto spazio i robot riescano effettivamente a controllare durante un turno."
+   },
+   {
+    "tipo": "p",
+    "testo": "I compiti iniziali comprendono pattugliamento di sicurezza, controllo della segnaletica e segnalazione dei rischi. Tra gli esempi indicati ci sono una luce di uscita di emergenza spenta o un cartello inclinato di almeno 10 gradi, condizioni per le quali il sistema prevede un avviso e una scadenza per il ripristino. A gennaio 2027 sono previste anche la ricerca di bambini smarriti e le indicazioni vocali in vietnamita: funzioni annunciate, da distinguere da quelle iniziali."
+   },
+   {
+    "tipo": "p",
+    "testo": "La supervisione umana è parte esplicita del servizio. Nella fase iniziale i tecnici VinDynamics accompagnano sempre i robot, mentre il personale di sicurezza programma i percorsi e verifica le segnalazioni. Non si tratta quindi di pattuglie autonome lasciate a gestire da sole i centri commerciali, ma di un impiego assistito con responsabilità operative ancora affidate alle persone."
+   },
+   {
+    "tipo": "p",
+    "testo": "Dyno arriva da un’esperienza precedente: da maggio 2026 svolgeva attività di guida a bordo degli autobus al Vinpearl Safari Phú Quốc. Secondo l’azienda, quel servizio ha coinvolto 77.000 visitatori, con più di 2.800 viaggi e oltre 1.100 ore. Sono dati aziendali utili a descrivere l’esperienza dichiarata, non una verifica indipendente dell’efficacia del nuovo impiego nei centri commerciali."
+   },
+   {
+    "tipo": "p",
+    "testo": "Per gestori di grandi spazi, hotel e ospedali, anche europei, il caso suggerisce un approccio concreto: partire da controlli ripetitivi, esiti verificabili e procedure chiare di intervento umano. Le opportunità non riguardano soltanto la macchina, ma anche manutenzione e integrazione con i processi esistenti. La sostenibilità del servizio dipenderà dalle ore effettivamente coperte, dalla qualità delle segnalazioni e dal lavoro richiesto al personale di supporto."
+   },
+   {
+    "tipo": "p",
+    "testo": "Il filo comune delle tre notizie è il passaggio dalla capacità dimostrata al valore operativo. Tesla mette in scena autonomia, cooperazione e recupero dall’errore; Samsung porta al centro la precisione richiesta dalla fabbrica; Dyno comincia da mansioni circoscritte e supervisione continua. Per chi deve investire o scegliere una tecnologia, il criterio resta lo stesso: non quanto un umanoide assomigli a un lavoratore, ma quanto lavoro affidabile riesca davvero a svolgere."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "BigGo Finance — Tesla presenta Optimus Gen 3 senza teleoperazione, video del 31 dicembre 2026",
+    "url": "https://finance.biggo.com/news/146fdfb2-58c1-4a66-a3d4-62cbfdb7ed7d"
+   },
+   {
+    "testo": "The Robotics Media — Il primo umanoide Samsung al CES 2027 con 40 motori nelle mani, 31 dicembre 2026, aggiornato il 1 gennaio 2027",
+    "url": "https://theroboticsmedia.com/article/samsung-first-humanoid-robot-ces-2027-40-hand-motors"
+   },
+   {
+    "testo": "Stockbiz — Dyno di VinDynamics inizia a lavorare nei Vincom Mega Mall, 31 dicembre 2026",
+    "url": "https://stockbiz.vn/en/news/billionaire-pham-nhat-vuongs-humanoid-robot-officially-starts-working-at-vincom-mall/43373886"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Buongiorno da Human Daily! Questa è la puntata di oggi, primo gennaio duemilaventisette, e io sono Ada!"
+   },
+   {
+    "voce": "Alan",
+    "testo": "E io sono Alan! Oggi Optimus gioca a calcio e sposta un divano in due, Samsung entra in gara con mani da quaranta motori e un umanoide vietnamita comincia a lavorare in due grandi centri commerciali. Pronti? Si parte!"
+   },
+   {
+    "voce": "Ada",
+    "testo": "Prima notizia, la tecnologia. Il trentuno dicembre Tesla ha pubblicato un video di due minuti e trentanove secondi dedicato a Optimus Gen 3, la terza generazione del suo umanoide, a tre anni dalla seconda. La frase chiave è: tutto autonomo, nessuna teleoperazione. Secondo Tesla, i robot usano solo le telecamere e la potenza di calcolo a bordo, senza sensori o telecamere esterne durante l'addestramento."
+   },
+   {
+    "voce": "Alan",
+    "testo": "E che cosa fanno? Due Optimus si sfidano uno contro uno a calcio a Palo Alto, e uno fa passare il pallone tra le gambe dell'avversario. Poi vediamo corridoi d'ufficio, una salita di terra e trucioli, e soprattutto due robot che sollevano insieme un divano blu a tre posti, coordinando altezza e velocità perché non si inclini. È collaborazione fisica, non solo camminata."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Molto importante: Tesla ha lasciato nel video anche un errore. Un ingegnere lascia cadere una pallina rossa, Optimus prova a prenderla, fallisce, corregge la postura e la raccoglie da terra. Altri robot spostano limoni, bottiglie, scatole e mele. Il vicepresidente per l'intelligenza artificiale, Ashok Elluswamy, dice che il modello non genera pixel, ma genera in tempo reale le azioni del robot, e che le versioni più recenti possono giocare per un'ora o più senza rompersi."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Ma distinguiamo i fatti dalle promesse. È un video scelto da Tesla, non una verifica indipendente, e non ci sono numeri su oggetti spostati all'ora o interventi umani necessari. Tesla ha iniziato a produrre Optimus a Fremont e punta a vendite e forniture esterne verso la fine del duemilaventisette; Elon Musk ha detto che arrivare a ventimila unità a settimana richiederà almeno un anno, forse di più. Per imprenditori e investitori il segnale è enorme, ma la prova decisiva nei prossimi dodici mesi sarà l'affidabilità ripetuta, senza ingegnere accanto."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Seconda notizia, industria e competizione. Samsung ha confermato che al CES duemilaventisette, che apre il sei gennaio a Las Vegas, presenterà il suo primo umanoide sviluppato in casa. Il modello industriale si chiama Human Reference: centosettantasei centimetri, settantacinque chili, piattaforma Nvidia Jetson Thor. C'è anche un modello di ricerca più piccolo, Humanoid Extreme, alto centotrentotto centimetri e senza mani."
+   },
+   {
+    "voce": "Alan",
+    "testo": "La vera scommessa sono le mani: venti motori per mano, quaranta in totale, con tecniche di precisione nate dalle cerniere dei telefoni pieghevoli Galaxy Z Fold e Z Flip. Al CES Samsung vuole mostrare il robot che cambia una lampadina e muove le dita una a una. Il primo lavoro immaginato non è ballare, ma compiti precisi come assemblare smartphone, ruotando e posando componenti minuscoli senza danneggiarli."
+   },
+   {
+    "voce": "Ada",
+    "testo": "E qui c'è la frase che ogni imprenditore dovrebbe ricordare. Kris Hauser, responsabile del laboratorio di robotica Samsung, dice che un successo dell'ottanta per cento farebbe ridere un operatore di fabbrica: per una linea di produzione serve il novantanove virgola novantanove per cento. Samsung prevede test in fabbriche e logistica nella seconda metà del duemilaventisette e una linea pilota a Gumi."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Non è sola. Hyundai porta un Atlas di Boston Dynamics aggiornato: cinquantasei gradi di libertà, vita che ruota di trecentosessanta gradi, mano con tredici gradi di libertà, trenta chili trasportati in continuo e cinquanta a tratti. Obiettivo: sequenziamento dei pezzi nella fabbrica di veicoli elettrici in Georgia dal duemilaventotto e assemblaggio completo dal duemilatrenta. LG, il cinque gennaio, presenterà invece CLOiD in versione bipede, con Jetson Thor e il modello EXAONE. La Corea del Sud entra in massa: il valore si sposta su mani, attuatori, componenti e integrazione nelle fabbriche."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Terza notizia, il lavoro vero fuori dai laboratori. Il trentuno dicembre VinDynamics, parte dell'ecosistema Vingroup, ha annunciato che il suo umanoide Dyno ha iniziato a operare in due grandi centri commerciali Vincom Mega Mall ad Hanoi, Times City e Royal City. Due robot per centro, ogni giorno dalle nove alle diciassette, su superfici di circa duecentomila e duecentotrentamila metri quadrati."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il compito iniziale è concreto e un po' umile, ed è proprio questo il punto: pattugliare, controllare la segnaletica e segnalare rischi. Se la luce di un'uscita di emergenza è spenta o un cartello è inclinato di dieci gradi o più, Dyno avvisa il reparto responsabile con una scadenza per sistemarlo. In gennaio duemilaventisette sono previste anche ricerca di bambini smarriti e indicazioni vocali in vietnamita."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Attenzione alla trasparenza: all'inizio tecnici VinDynamics accompagnano sempre i robot, e il personale di sicurezza programma percorsi e verifica le segnalazioni. Quindi non è autonomia totale senza supervisione. Però Dyno non nasce dal nulla: da maggio duemilaventisei ha fatto da guida su autobus turistici a Vinpearl Safari Phú Quốc, servendo secondo l'azienda settantasettemila visitatori in più di duemilaottocento viaggi e oltre millecento ore di funzionamento."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Per chi gestisce centri commerciali, hotel, ospedali e grandi spazi in Europa, l'opportunità è già leggibile: iniziare da controlli ripetitivi e misurabili, come segnaletica, sicurezza e orientamento, con dati anonimi sui flussi per migliorare servizi e negozi. Nei prossimi dodici o ventiquattro mesi vincerà chi sa vendere non il robot spettacolare, ma ore di servizio affidabili, manutenzione e risultati verificabili."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Riassumiamo. Tesla mostra autonomia e coordinazione, ma senza metriche indipendenti. Samsung, Hyundai e LG portano la Corea del Sud al centro della gara, con le mani come campo di battaglia. Dyno, in Vietnam, comincia un turno quotidiano in due centri commerciali, supervisionato ma reale."
+   },
+   {
+    "voce": "Alan",
+    "testo": "Il duemilaventisette si apre così: meno promesse generiche, più mani precise, più turni di lavoro e più numeri da chiedere a chi vende."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Comprendere oggi la rivoluzione degli umanoidi significa essere protagonisti delle opportunità di domani."
+   },
+   {
+    "voce": "Alan",
+    "testo": "A domani, con Human Daily!"
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2027-01-01.mp3",
+  "durata": "7:28"
+ },
+ "en": {
+  "titolo": "Humanoids, 2027 begins with the work test: Tesla, Samsung and Dyno move beyond demonstrations",
+  "titolo_audio": "Optimus plays soccer and moves a sofa, Samsung bets on hands and Dyno starts work",
+  "sommario": "Tesla showcases Optimus Gen 3 and claims full autonomy; Samsung prepares for its CES debut with a focus on hand precision.  \nMeanwhile, in Hanoi, Dyno begins daily shifts in shopping malls: three signs of a competition shifting from acrobatics to reliability.",
+  "corpo": [
+   {
+    "tipo": "p",
+    "testo": "A sofa that takes two to move, a light bulb to change, an emergency exit to check. At the start of 2027, the future of humanoid robots hinges on seemingly ordinary tasks. This is where the gap between a machine that can impress and one that can work becomes measurable: repeating a task, recognizing an error, operating safely and delivering a verifiable result. The three stories opening the year for Human Daily describe three stages along this path, with one essential distinction: what is demonstrated, what is promised and what is already deployed under supervision are not yet the same thing."
+   },
+   {
+    "tipo": "h",
+    "testo": "Tesla Optimus Gen 3: claimed autonomy faces the reliability test"
+   },
+   {
+    "tipo": "p",
+    "testo": "On 31 December 2026, Tesla released a video lasting two minutes and 39 seconds featuring Optimus Gen 3, three years after Gen 2. The company’s central claim is unequivocal: all the activities shown are said to be autonomous, without teleoperation, using only onboard cameras and computing, with no external sensors or cameras used in training."
+   },
+   {
+    "tipo": "p",
+    "testo": "The footage shows two robots playing one-on-one soccer in Palo Alto, including a nutmeg past an opponent, walking through corridors and tackling a slope of dirt and wood chips. But the scene most relevant to potential workplace use is less spectacular: two units lift and move a blue three-seater sofa together, coordinating height and speed. The video also includes a mistake: a robot misses a small red ball, adjusts its posture and picks it up from the ground."
+   },
+   {
+    "tipo": "p",
+    "testo": "Cooperation and error recovery are important capabilities in real work, where objects, routes and conditions are not always the same. Ashok Elluswamy, Tesla’s vice president of AI, says the model generates actions in real time, not pixels, and that recent versions can play for an hour or more without breaking down."
+   },
+   {
+    "tipo": "p",
+    "testo": "The limits of the available evidence remain clear, however: this is footage selected by Tesla, without independent verification of performance. The video documents the published sequences, not their repeatability over a shift. There are no productivity metrics, such as objects moved per hour, or figures on the frequency of human intervention."
+   },
+   {
+    "tipo": "p",
+    "testo": "The manufacturing timetable must also be distinguished from the performance shown. According to the released material, production has begun in Fremont, while sales and external deliveries are targets for the end of 2027. Musk has said that reaching 20.000 units a week will take at least a year, perhaps longer: this is therefore not a production rate already achieved."
+   },
+   {
+    "tipo": "p",
+    "testo": "For entrepreneurs and professionals, the opportunities lie in integration, safety, maintenance and identifying measurable tasks in warehouses and services. Before building business plans around the promises, however, they will need actual access to the machines. Over the next 12-24 months, the main considerations will be reliability without an engineer standing nearby, costs, support and whether the first commercial deadlines are met."
+   },
+   {
+    "tipo": "h",
+    "testo": "Samsung focuses on hands: at CES, the challenge is industrial precision"
+   },
+   {
+    "tipo": "p",
+    "testo": "Samsung has confirmed that its first in-house humanoid will debut at CES 2027. The event opens on 6 January in Las Vegas, but the area in which the company hopes to stand out is already clear: fine manipulation, rather than simply the ability to walk."
+   },
+   {
+    "tipo": "p",
+    "testo": "The industrial Human Reference model is 176 centimeters tall, weighs 75 kilograms and is equipped with Nvidia Jetson Thor. The Humanoid Extreme research model, meanwhile, is 138 centimeters tall and has no hands. Each of Human Reference’s hands is specified as having 20 motors, 40 in total, using precision techniques derived from the hinges of Galaxy Z Fold and Z Flip foldable phones. Planned demonstrations include changing a light bulb and moving the fingers one at a time."
+   },
+   {
+    "tipo": "p",
+    "testo": "The intended application is consistent with this choice: precision tasks such as smartphone assembly. But a successful demonstration does not mean readiness for a production line. Kris Hauser, head of the robotics laboratory, sums up the gap by observing that an 80% success rate would make a factory operator laugh, and that a production line needs 99,99%. That figure is presented as a requirement, not a result the robot has already demonstrated."
+   },
+   {
+    "tipo": "p",
+    "testo": "Tests in factories and logistics are planned for the second half of 2027, with a pilot line in Gumi. These steps, more than the CES demonstrations, will establish how far the claimed precision can translate into sustained operation."
+   },
+   {
+    "tipo": "p",
+    "testo": "Samsung is not acting alone. Hyundai is bringing an updated Boston Dynamics Atlas, with 56 degrees of freedom, a waist that rotates 360 degrees and hands with 13 degrees of freedom. The stated payload capacities are 30 kilograms continuously and 50 intermittently. The program calls for parts sequencing in Georgia from 2028 and full assembly from 2030: here, too, these are future targets rather than established deployments. LG, in turn, plans to unveil CLOiD on 5 January, a biped equipped with Jetson Thor and the EXAONE model."
+   },
+   {
+    "tipo": "p",
+    "testo": "The joint arrival of the three Korean groups puts the spotlight on hands, actuators, components and industrial integration. A tangible opportunity is opening up for precision suppliers and quality-control professionals, but it remains contingent on test results. The decisive question will not be how many operations a prototype can perform, but how consistently it can perform them and with what consequences for the production process."
+   },
+   {
+    "tipo": "h",
+    "testo": "Dyno in Hanoi: daily shifts begin with technicians alongside"
+   },
+   {
+    "tipo": "p",
+    "testo": "In Hanoi, the transition is different: not a trade-show presentation, but the announcement of a daily service in spaces open to the public. On 31 December 2026, VinDynamics, part of the Vingroup ecosystem, announced that Dyno had entered service at Vincom Mega Mall Times City and Royal City."
+   },
+   {
+    "tipo": "p",
+    "testo": "The announced service provides for two robots per mall, every day from 9 to 17. The two complexes cover approximately 200.000 and 230.000 square meters respectively; these figures describe the size of the malls, but do not in themselves demonstrate how much space the robots can actually monitor during a shift."
+   },
+   {
+    "tipo": "p",
+    "testo": "Initial tasks include security patrols, checking signage and reporting hazards. Examples given include an emergency exit light that is out or a sign tilted by at least 10 degrees, conditions for which the system provides an alert and a deadline for corrective action. Searching for lost children and giving spoken directions in Vietnamese are also planned for January 2027: announced functions that should be distinguished from the initial ones."
+   },
+   {
+    "tipo": "p",
+    "testo": "Human supervision is an explicit part of the service. During the initial phase, VinDynamics technicians always accompany the robots, while security staff program routes and verify reports. These are therefore not autonomous patrols left to manage the malls on their own, but an assisted deployment in which operational responsibility still rests with people."
+   },
+   {
+    "tipo": "p",
+    "testo": "Dyno brings prior experience: since May 2026, it had been serving as a guide aboard buses at Vinpearl Safari Phú Quốc. According to the company, that service reached 77.000 visitors, with more than 2.800 trips and over 1.100 hours. These company figures help describe its claimed experience, but do not constitute independent verification of the effectiveness of its new shopping-mall deployment."
+   },
+   {
+    "tipo": "p",
+    "testo": "For operators of large venues, hotels and hospitals, including those in Europe, the case suggests a practical approach: start with repetitive checks, verifiable outcomes and clear procedures for human intervention. The opportunities extend beyond the machine itself to maintenance and integration with existing processes. The service’s sustainability will depend on the hours actually covered, the quality of its reports and the workload required of support staff."
+   },
+   {
+    "tipo": "p",
+    "testo": "The common thread across the three stories is the transition from demonstrated capability to operational value. Tesla showcases autonomy, cooperation and error recovery; Samsung puts the precision required by factories at the center; Dyno starts with narrowly defined tasks and continuous supervision. For those deciding whether to invest or which technology to choose, the criterion remains the same: not how closely a humanoid resembles a worker, but how much reliable work it can actually do."
+   }
+  ],
+  "fonti": [
+   {
+    "testo": "BigGo Finance — Tesla unveils Optimus Gen 3 without teleoperation, video dated 31 December 2026",
+    "url": "https://finance.biggo.com/news/146fdfb2-58c1-4a66-a3d4-62cbfdb7ed7d"
+   },
+   {
+    "testo": "The Robotics Media — Samsung’s first humanoid at CES 2027 with 40 hand motors, 31 December 2026, updated 1 January 2027",
+    "url": "https://theroboticsmedia.com/article/samsung-first-humanoid-robot-ces-2027-40-hand-motors"
+   },
+   {
+    "testo": "Stockbiz — VinDynamics’ Dyno starts working at Vincom Mega Mall, 31 December 2026",
+    "url": "https://stockbiz.vn/en/news/billionaire-pham-nhat-vuongs-humanoid-robot-officially-starts-working-at-vincom-mall/43373886"
+   }
+  ],
+  "trascrizione": [
+   {
+    "voce": "Ada",
+    "testo": "Good morning from Human Daily! This is today’s episode, January first, twenty twenty-seven, and I am Ada!"
+   },
+   {
+    "voce": "Alan",
+    "testo": "And I am Alan! Today, Optimus plays soccer and teams up to move a sofa, Samsung joins the race with forty motors powering its robot’s hands, and a Vietnamese humanoid starts work in two major shopping malls. Ready? Let's go!"
+   },
+   {
+    "voce": "Ada",
+    "testo": "First up, technology. On December thirty-first, Tesla released a two-minute, thirty-nine-second video featuring Optimus Gen Three, the third generation of its humanoid, three years after the second. The key message: fully autonomous, no teleoperation. According to Tesla, the robots use only their cameras and onboard computing power, with no external sensors or cameras during training."
+   },
+   {
+    "voce": "Alan",
+    "testo": "So what do they do? Two Optimus robots play one-on-one soccer in Palo Alto, and one slips the ball between the other’s legs. Then we see office corridors, an uphill stretch of dirt and wood chips, and, most notably, two robots lifting a blue three-seater sofa together, coordinating their lifting height and speed to keep it level. This is physical collaboration, not just walking."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Importantly, Tesla also left a mistake in the video. An engineer drops a small red ball. Optimus tries to catch it, misses, adjusts its posture, and picks it up off the floor. Other robots move lemons, bottles, boxes, and apples. Vice President of Artificial Intelligence Ashok Elluswamy says the model doesn’t generate pixels: it generates the robot’s actions in real time. He also says the latest versions can play for an hour or more without breaking down."
+   },
+   {
+    "voce": "Alan",
+    "testo": "But let’s separate facts from promises. This is footage selected by Tesla, not an independent assessment, and there are no figures for objects moved per hour or the number of human interventions needed. Tesla has started producing Optimus in Fremont and is targeting sales and deliveries to outside customers toward the end of twenty twenty-seven. Elon Musk has said reaching twenty thousand units a week will take at least a year, perhaps longer. For entrepreneurs and investors, this is a major signal, but the decisive test over the next twelve months will be consistent reliability, without an engineer standing by."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our second story: industry and competition. Samsung has confirmed that at CES twenty twenty-seven, which opens on January sixth in Las Vegas, it will unveil its first humanoid developed in-house. The industrial model is called Human Reference: one hundred seventy-six centimeters tall, weighing seventy-five kilograms, and running on the Nvidia Jetson Thor platform. There’s also a smaller research model, Humanoid Extreme, which stands one hundred thirty-eight centimeters tall and has no hands."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The big bet is on the hands: twenty motors per hand, forty in total, using precision techniques developed for the hinges in Galaxy Z Fold and Z Flip foldable phones. At CES, Samsung plans to show the robot changing a light bulb and moving its fingers individually. Its first intended job isn’t dancing, but precision tasks such as assembling smartphones, turning and placing tiny components without damaging them."
+   },
+   {
+    "voce": "Ada",
+    "testo": "And here’s a statement every entrepreneur should remember. Kris Hauser, head of Samsung’s robotics lab, says a success rate of eighty percent would make a factory operator laugh: a production line needs ninety-nine point nine nine percent. Samsung plans tests in factories and logistics in the second half of twenty twenty-seven, along with a pilot line in Gumi."
+   },
+   {
+    "voce": "Alan",
+    "testo": "And it’s not alone. Hyundai is bringing an updated Atlas from Boston Dynamics: fifty-six degrees of freedom, a waist that rotates three hundred sixty degrees, a hand with thirteen degrees of freedom, and the ability to carry thirty kilograms continuously and fifty intermittently. The goal: parts sequencing at its electric vehicle factory in Georgia starting in twenty twenty-eight, and full assembly from twenty thirty. LG, meanwhile, will unveil a bipedal version of CLOiD on January fifth, featuring Jetson Thor and the EXAONE model. South Korea is entering the race in force: value is shifting toward hands, actuators, components, and factory integration."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Our third story: real work outside the lab. On December thirty-first, VinDynamics, part of the Vingroup ecosystem, announced that its humanoid Dyno had started operating at two major Vincom Mega Mall shopping centers in Hanoi: Times City and Royal City. There are two robots at each mall, working every day from nine a.m. to five p.m., across sites covering around two hundred thousand and two hundred thirty thousand square meters."
+   },
+   {
+    "voce": "Alan",
+    "testo": "The initial job is practical and a little humble, and that’s exactly the point: patrolling, checking signs, and reporting hazards. If an emergency exit light is out or a sign is tilted by ten degrees or more, Dyno alerts the department responsible and gives it a deadline to fix the problem. Searching for lost children and providing spoken directions in Vietnamese are also planned for January twenty twenty-seven."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Let’s be clear about the supervision: initially, VinDynamics technicians always accompany the robots, while security staff program their routes and verify their reports. So this is not full, unsupervised autonomy. But Dyno isn’t starting from scratch: since May twenty twenty-six, it has served as a guide on tour buses at Vinpearl Safari Phú Quốc. According to the company, it has served seventy-seven thousand visitors across more than two thousand eight hundred trips and over one thousand one hundred operating hours."
+   },
+   {
+    "voce": "Alan",
+    "testo": "For anyone managing shopping malls, hotels, hospitals, and large spaces in Europe, the opportunity is already clear: start with repetitive, measurable checks, covering areas such as signage, safety, and wayfinding, and use anonymous foot-traffic data to improve services and stores. Over the next twelve to twenty-four months, the winners will be those who know how to sell not a spectacular robot, but reliable service hours, maintenance, and verifiable results."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Let’s recap. Tesla is showing autonomy and coordination, but without independent metrics. Samsung, Hyundai, and LG are putting South Korea at the center of the race, with hands as the battleground. In Vietnam, Dyno is starting a daily shift at two shopping malls: supervised, but real."
+   },
+   {
+    "voce": "Alan",
+    "testo": "That’s how twenty twenty-seven begins: fewer sweeping promises, more precise hands, more work shifts, and more numbers to ask vendors for."
+   },
+   {
+    "voce": "Ada",
+    "testo": "Understanding the humanoid revolution today means taking an active role in tomorrow’s opportunities."
+   },
+   {
+    "voce": "Alan",
+    "testo": "See you tomorrow on Human Daily!"
+   }
+  ],
+  "audio": "https://human-daily.netlify.app/human-daily-2027-01-01-en.mp3",
+  "durata": "7:20"
+ },
+ "foto": "digest-foto/2027-01-01.webp",
+ "alt_it": "Due robot umanoidi trasportano insieme un divano in un salotto",
+ "alt_en": "Two humanoid robots carry a sofa together through a living room"
+}
