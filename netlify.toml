@@ -44,7 +44,7 @@
 
 [[redirects]]
   from = "/digest/*"
-  to = "/digest"
+  to = "/digest.html"   # non "/digest": Netlify lo prenderebbe per un giro infinito e ignorerebbe la regola
   status = 302
   force = true
 
